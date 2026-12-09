@@ -1,0 +1,35 @@
+.venv/
+.uv-cache/
+__pycache__/
+*.py[cod]
+/data/features/
+/data/baselines/
+/.jupyter/
+/data/models/
+/.cuda-cache/
+/.hf-cache/
+/.torch-cache/
+/.joblib/
+/.matplotlib/
+/data/features_v2/
+/data/baselines_v2/
+/data/features_v3/
+/data/baselines_v3/
+/experiments/results/
+/.venv-research/
+
+# Corpus originales, etiquetas y datos procesados locales
+/data/*.csv
+/data/processed/
+/data/processed_v2/
+/data/processed_v3/
+/data/audits/
+
+# Material de entrada y metadatos de Windows
+/docs/material.zip
+*:Zone.Identifier
+
+# Credenciales locales
+.env
+.env.*
+!.env.example

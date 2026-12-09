@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1c2929">
+  <title>Entre líneas · Explorador del corpus</title>
+  <meta name="description" content="Explora los posts, autores y rasgos de personalidad de tu corpus local.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%231c2929'/%3E%3Cpath d='M10 12h20M10 20h13M10 28h20' stroke='%23edaa72' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+  <aside class="rail">
+    <a href="#posts" class="brand" aria-label="Entre líneas, inicio"><span class="brand-symbol"><i></i><i></i><i></i></span><span>entre<br><b>líneas.</b></span></a>
+    <div class="rail-caption">EXPLORADOR DEL CORPUS</div>
+    <nav aria-label="Vistas principales">
+      <button class="nav-item active" data-view="posts"><span data-icon="posts"></span>Posts<span class="nav-count" id="nav-posts">—</span></button>
+      <button class="nav-item" data-view="authors"><span data-icon="authors"></span>Autores<span class="nav-count" id="nav-authors">—</span></button>
+      <button class="nav-item" data-view="overview"><span data-icon="chart"></span>Vista general</button>
+      <button class="nav-item" data-view="saved"><span data-icon="bookmark"></span>Guardados<span class="nav-count" id="nav-saved">0</span></button>
+    </nav>
+    <div class="rail-bottom"><div class="local-label"><span data-icon="database"></span>Tu espacio local</div><p>Los datos se quedan<br>en tu ordenador.</p><button class="guide-button" id="guide-open"><span data-icon="help"></span>Sobre estos datos</button></div>
+  </aside>
+
+  <div class="workspace">
+    <header class="topbar"><div>TECLIN <span>/</span> Laboratorio de lenguaje</div><span class="dataset-label">posts_v2 <span class="muted">· CSV</span></span></header>
+    <main id="main" tabindex="-1">
+      <section class="page-heading"><div><div class="eyebrow" id="eyebrow">EL TEXTO, EN CONTEXTO</div><h1 id="page-title">Un corpus, muchas voces.</h1><p id="page-subtitle">Lee los posts. Conoce a sus autores. Encuentra conexiones.</p></div><button class="button outline" id="export-button"><span data-icon="download"></span>Exportar selección</button></section>
+
+      <div id="loading" class="loading-panel" role="status"><span class="loading-ring"></span><h2>Preparando tu biblioteca</h2><p id="loading-phase">Conectando con los archivos…</p><p class="muted">El índice se crea una vez. Las siguientes aperturas serán más rápidas.</p></div>
+
+      <div id="app" hidden>
+        <section class="metrics" id="metrics" aria-label="Cifras del corpus"></section>
+        <div id="explorer">
+          <div class="explore-layout">
+            <aside class="filters" aria-label="Filtros de exploración">
+              <div class="filter-heading"><h2>Afina la mirada</h2><button class="text-button" id="reset-filters">Restablecer</button></div>
+              <div class="field"><label for="split-filter">Conjunto</label><select id="split-filter"><option value="">Todos los autores</option value="train">Train · con etiquetas</option><option value="test">Test · sin etiquetas</option><option value="unlisted">Fuera de train / test</option></select></div>
+              <div class="field" id="author-field"><label for="author-filter">Autor</label><input id="author-filter" placeholder="Buscar un nombre…" autocomplete="off" list="author-options"><datalist id="author-options"></datalist><span class="field-hint">Nombre exacto para filtrar posts.</span></div>
+              <fieldset id="length-field"><legend>Longitud del post</legend><div class="length-choices"><button class="chip selected" data-length="">Todas</button><button class="chip" data-length="short">Breves <span>&lt; 50 palabras</span></button><button class="chip" data-length="medium">Medios <span>50–249</span></button><button class="chip" data-length="long">Largos <span>250 o más</span></button></div></fieldset>
+              <fieldset><legend>Rasgo de personalidad</legend><select id="trait-filter" aria-label="Rasgo de personalidad"><option value="">Sin filtro de rasgo</option value="openness">Apertura</option><option value="conscientiousness">Responsabilidad</option><option value="extraversion">Extraversión</option><option value="agreeableness">Amabilidad</option><option value="neuroticism">Neuroticismo</option></select><div class="trait-range" id="trait-range" hidden><div class="range-fields"><label>Desde<input id="trait-min" type="number" min="0" max="100" value="0"></label><span>–</span><label>Hasta<input id="trait-max" type="number" min="0" max="100" value="100"></label></div><span class="field-hint">Valores originales de 0 a 100.<br>Solo autores con el rasgo disponible.</span></div></fieldset>
+              <div class="filter-note"><span data-icon="info"></span><p>Un post no tiene su propia etiqueta. Los rasgos pertenecen a su <b>autor</b>.</p></div>
+            </aside>
+
+            <section class="results-area" aria-label="Resultados">
+              <div class="search-wrap"><span data-icon="search"></span><input type="search" id="search" placeholder="Busca una palabra, una idea…" aria-label="Buscar en el texto de los posts"><kbd>/</kbd><button class="icon-button" id="clear-search" aria-label="Borrar búsqueda" hidden>×</button></div>
+              <div class="search-hint" id="search-hint">Búsqueda por palabras, sin distinguir mayúsculas ni acentos. Se buscan todos los términos.</div>
+              <div class="results-toolbar"><div><strong id="result-count">—</strong><span class="muted" id="result-type"> posts</span><span id="active-filter-label"></span></div><label class="sort-label">Ordenar<select id="sort"><option value="original">Orden del archivo</option><option value="longest">Más largos primero</option><option value="shortest">Más breves primero</option></select></label></div>
+              <div id="results" class="post-grid" aria-live="polite"></div>
+              <div class="pagination" id="pagination"><p id="page-info"></p><div><button class="button outline" id="prev-page">Anterior</button><button class="button outline" id="next-page">Siguiente</button></div></div>
+            </section>
+          </div>
+        </div>
+        <section id="overview" hidden></section>
+      </div>
+      <footer class="footer"><span>Entre líneas <span class="footer-dot">·</span> Exploración del corpus <span class="footer-dot">·</span> <button class="text-button" id="guide-footer">Sobre los datos</button></span><span>Texto original. Datos sin inferencias.</span></footer>
+    </main>
+  </div>
+
+  <div id="compare-tray" class="compare-tray" hidden><div><strong id="compare-count"></strong><span id="compare-names"></span></div><button class="text-button" id="compare-clear">Vaciar</button><button class="button primary" id="compare-open">Comparar perfiles</button></div>
+  <div class="modal-backdrop" id="modal" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1"><header class="modal-top"><span id="modal-context">LECTURA DEL POST</span><button class="icon-button" id="modal-close" aria-label="Cerrar ventana"><span data-icon="close"></span></button></header><div id="modal-content"></div></section></div>
+  <div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>

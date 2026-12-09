@@ -1,0 +1,51 @@
+{
+  "raw_posts_sha256": "3b6133f094f1aef12cb7442e41afc02047d0e37b937a21da7428bed30a661ae0",
+  "filter_sha256": "1703c5d9f6085ca508934b6bdccc76575af3bb491b2f27443a23618049bbf77f",
+  "reviewed_source_post_ids": [
+    60539,
+    191152,
+    191548,
+    191691,
+    427755,
+    535441,
+    545050,
+    557642,
+    772221,
+    772477,
+    1053953,
+    1160778,
+    1324800,
+    1519749,
+    1645589,
+    1653687,
+    1962757,
+    1968969,
+    1987932,
+    2087379,
+    2089451,
+    2441500,
+    2592039,
+    2604635,
+    2733687
+  ],
+  "reviewed_posts": 25,
+  "general_discussion_false_positives_retained": [
+    2088901,
+    2092941
+  ],
+  "target_labels_used_for_review": false,
+  "scope": "explicit Big Five disclosures only; keep MBTI/enneagram",
+  "previous_11_source_post_ids": [
+    191548,
+    427755,
+    772221,
+    772477,
+    1160778,
+    1324800,
+    1519749,
+    1645589,
+    1653687,
+    2604635,
+    2733687
+  ]
+}
