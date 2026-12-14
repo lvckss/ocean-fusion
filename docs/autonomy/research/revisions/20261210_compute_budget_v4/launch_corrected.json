@@ -1,0 +1,9 @@
+{
+  "time": 1796925092.2249932,
+  "plan": "docs/autonomy/research/AUTONOMOUS_COMPUTE_V4_CORRECTED.md",
+  "plan_sha256": "5f832beb123a10034337aceec4d58fa5fe1262badb6dcb1a72efde6d872eb71f",
+  "PHASES_sha256": "a96c1489a5acc8b154febec0a1e826159bb7188b7a90fcd2dab6ac9f1e3367ac",
+  "native_manifest_sha256": "ae8fc7aeacc89d563ac92438760757f1a69137b1f0478557fdde1a22128703d6",
+  "accepted_available_metrics": "experiments/results/research_bigfive_v1/autonomous_compute_v4/existing_nested_metrics.json",
+  "prior_goal_control_blocked_but_native_supervisor_running": true
+}

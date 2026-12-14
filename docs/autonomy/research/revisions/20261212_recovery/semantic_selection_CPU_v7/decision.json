@@ -1,0 +1,15 @@
+{
+  "created": 1797100334.3825083,
+  "scope": "prospective_CPU_two_architecture_control_not_full_P05",
+  "plan": "docs/autonomy/research/SEMANTIC_SELECTION_CPU_V7.md",
+  "plan_sha256": "60ebc0ba9ce5e2431e2f83aff8251c5ec601ba2604bf8de99b6f2cf913bcf567",
+  "job_source_sha256": "12663689f9dfcfa1ac20cc7635f209353a36076626ac92272d9eff1464e528b1",
+  "original_supervisor_unchanged": true,
+  "original_full_goal_preserved": true,
+  "source_admissible_no_MBTI": true,
+  "new_post_embeddings": false,
+  "new_primitive_training": false,
+  "original_global_or_phase_limits_changed": false,
+  "previous_prelaunch_plan_sha256": "0a8dbd4b7ba2d3397f4679a2396fd6528d7877ea571a958eaef8019afe740449",
+  "prelaunch_correction": "lowercase native task id and inherited original supervisor time allowance; no run/metrics existed"
+}

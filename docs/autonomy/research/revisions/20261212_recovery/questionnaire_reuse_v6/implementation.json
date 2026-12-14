@@ -1,0 +1,22 @@
+{
+  "created": 1797094662.0298824,
+  "source": "experiments/research/jobs/questionnaire_reuse.py",
+  "source_sha256": "d1f3ab70605a80178b902fff995cf4d6bf71c4eb3ce1d7e13f5fb08067f58243",
+  "tests_sha256": "ef364fb94e09575439249059d4e64bf284bd505229b32d2dd6292ec53826f0f9",
+  "actual_test_log_sha256": "43fab39f8c33e88e7042348e40ae404a86a4e2238202f6910c28e3e53bbd64d2",
+  "actual_tests_passed": 2,
+  "scope": "formal_P09_adapter_prepared_not_executed",
+  "canonical_generation_created": false,
+  "teacher_regeneration": false,
+  "existing_original_support_threshold": 0.9,
+  "original_balanced_audit_pairs": 200,
+  "train_pair_allocation": {
+    "rome-mbti60": 67,
+    "ipip50": 67,
+    "bfi2-60": 66
+  },
+  "test_pairs_in_audit": 0,
+  "negative_gate_preserved": true,
+  "existing_supervisor_unchanged": true,
+  "source_must_be_frozen_in_future_full_hybrid_contract": true
+}

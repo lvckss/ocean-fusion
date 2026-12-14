@@ -1,0 +1,17 @@
+{
+  "created": 1797098698.165602,
+  "new_plan": "docs/autonomy/research/EVIDENCE_GENERATION_V6.md",
+  "new_plan_sha256": "d7890ed0ce50f2e56763b59c8dcdb301ba97bbcda0029540d5356cbe87258058",
+  "new_producer_sha256": "b0e9b90b1b97e3f8d9962b0147a34c967b6427592b01216d66ff5e0bb99cbf2f",
+  "new_consumer_sha256": "762327cb51ceaa268d00136a7b9ed84ca4b9f1680718262ad5cf56eaece93481",
+  "actual_producer_tests_passed": 2,
+  "actual_producer_test_log_sha256": "d2478bd610cae31ff5416cc964e0d42423e245e3404ddd0a0b150aba1d12439e",
+  "actual_reuse_tests_passed": 2,
+  "actual_reuse_test_log_sha256": "2ecf0203b1437d0fd05ae38cfd7543e388a4ac55e4f6c4a648bb0798eac7dd97",
+  "LLM_generation_started": false,
+  "CPU_preparation_started": true,
+  "original_generator_prompts_backend_schema_and_retry_unchanged": true,
+  "original_support_threshold": 0.9,
+  "original_nested_evaluation_unchanged": true,
+  "current_source_file_not_to_be_modified_during_CPU_preparation": true
+}

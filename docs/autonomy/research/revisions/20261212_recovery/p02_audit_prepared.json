@@ -1,0 +1,12 @@
+{
+  "updated": 1797075881.4704256,
+  "plan": "docs/autonomy/research/P02_EXTRACTION_AUDIT_V5.md",
+  "sha256": "53ea3e71e3ac2ce13ba798acbcf1aedce823a5666297f59a4e55199b01a1237b",
+  "started": false,
+  "actual_existing_verification_counts_inline": true,
+  "no_new_scientific_gate": true,
+  "wait_until_teacher06_GPU_terminal": true,
+  "then_resume_teacher07": true,
+  "labels_and_test_text_used": false,
+  "quality_threshold_unchanged": 0.9
+}

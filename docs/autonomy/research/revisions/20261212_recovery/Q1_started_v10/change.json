@@ -1,0 +1,78 @@
+{
+  "created": 1797086237.379758,
+  "before": {
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "2792dcce11b1effbe7e41d4b0fc998956cf14b5f7ba4d342e439d50821d4da70",
+    "experiments/results/research_bigfive_v1/execution_status.json": "8467ee2d21d22627ffd3597e75ad459d5e7d62eb9fbf5b7684fb6ec64546114c",
+    "experiments/results/research_bigfive_v1/live_scientific_v5.json": "075d33e8d7175eea5fe564daad482b111f6646c97e5ca761cd81276d55c5d72f",
+    "docs/autonomy/research/EXECUTION_STATUS.md": "f12ca5acdf02e677d1afca7600d68939da71087a1de80db55cbdce16b905cc7e"
+  },
+  "after": {
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "87b87ec19eacb518352aec361674dd38ae0ada2d714c8221d8e97a5d2a08e5b6",
+    "experiments/results/research_bigfive_v1/execution_status.json": "4a18c4521b87535968f175beb4ccfa92a84a4ab740547fa175611de7a45eeda6",
+    "experiments/results/research_bigfive_v1/live_scientific_v5.json": "22f26811eb97d31c0976769c70dbf03486724245539ddac541c7e390c4acccb8",
+    "docs/autonomy/research/EXECUTION_STATUS.md": "9b780bd51254eb3f157ec4bed84e5bf1d51b375c9c541faa7d09c11c4ad8726c"
+  },
+  "actual_live_runs": [
+    {
+      "run": "autonomous_core_v6",
+      "status": "running",
+      "current": "attempts/p01-01",
+      "accepted": [
+        "p00"
+      ],
+      "actual_live_command_handles": [
+        {
+          "pid": 378215,
+          "identity": [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "1450376"
+          ],
+          "record": "experiments/results/research_bigfive_v1/autonomous_core_v6/attempts/p01-01/command.json",
+          "state": "R",
+          "started": 1797086105.5940342
+        }
+      ],
+      "reports": 12
+    },
+    {
+      "run": "q1_bfi2_first_v10",
+      "status": "running",
+      "current": "attempts/q1-bfi2-first-01",
+      "accepted": [],
+      "actual_live_command_handles": [
+        {
+          "pid": 378287,
+          "identity": [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "1451668"
+          ],
+          "record": "experiments/results/research_bigfive_v1/q1_bfi2_first_v10/attempts/q1-bfi2-first-01/command.json",
+          "state": "R",
+          "started": 1797086118.5116613
+        }
+      ],
+      "reports": 4
+    },
+    {
+      "run": "teacher_bfi2_v5_chunk09_test_remainder",
+      "status": "running",
+      "current": "attempts/teacher-bfi2-chunk-01",
+      "accepted": [],
+      "actual_live_command_handles": [
+        {
+          "pid": 378292,
+          "identity": [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "1451675"
+          ],
+          "record": "experiments/results/research_bigfive_v1/teacher_bfi2_v5_chunk09_test_remainder/attempts/teacher-bfi2-chunk-01/command.json",
+          "state": "R",
+          "started": 1797086118.5830646
+        }
+      ],
+      "reports": 0
+    }
+  ],
+  "Q1_started_not_finished": true,
+  "entire_research_complete": false
+}

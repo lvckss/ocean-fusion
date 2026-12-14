@@ -1,0 +1,27 @@
+{
+  "time": 1796872652.5061007,
+  "reason": "Previously unmetered MBTI auxiliary Ridge training now debits the existing locked fit budget before each nonempty-axis estimator fit. Missing axes debit zero; recursive crossfit is fully counted. No candidates, folds, masks or thresholds changed.",
+  "before": {
+    "experiments/research/auxiliary.py": "b18388f005951825a576bbb24f056bc5b1687baeca61ad17bc6d1c42390c0a80",
+    "experiments/research/methods.py": "818fc0ff4f219f2ad4f4deeaf68ec5e477b6fe54caad511a6106d7fe2b2ef9b9",
+    "tests/test_research_adapters.py": "6339b8dd8fcd68b1182d37d68c6b8f55250d64b3a829de3f9bc8f358c629f6d8",
+    "tests/test_quality_dependencies.py": "33c9f4a090894124b30bf7fc450fb16e28fde10a159ccb82bc4ce686a676d47d"
+  },
+  "after": {
+    "experiments/research/auxiliary.py": "d9960e1cbe16e6cecdcfb78ffa611e9534ae44c20bd083bf5d0ac7c64fe00f53",
+    "experiments/research/methods.py": "00b23f0a85dce8f46df3e72cce6b5982dde348f97bca974b09721798c10f7bf4",
+    "tests/test_research_adapters.py": "302b8ee785ee5b0db804b2ece3c40afb4953af93c0911071858b48f3b7e4ed93",
+    "tests/test_quality_dependencies.py": "8ce28c9625ac757c87002b101463e553bf45565be547ccb09af3a716231193e6"
+  },
+  "validation": {
+    "affected_tests_passed": 14,
+    "quality_tests_repeated_after_budget_binding_assertion": 6,
+    "full_auxiliary_nested_fit_count": 160,
+    "real_research_models_fit": 0,
+    "scientific_training_resumed": false,
+    "pilot_frozen_sources_verified": true,
+    "kernel_builder_AST_unchanged": true
+  },
+  "budget_limits_changed": false,
+  "human_intervention_required": false
+}

@@ -1,0 +1,19 @@
+{
+  "created": "2026-12-10T03:59:22.347392+01:00",
+  "reason": "Propagate the accepted P02 LLM quality exclusion to P04 auxiliary and explicit/both controls; prior P04 construction ignored that source gate. No thresholds, predictive grids, folds, masks or evaluation rules change.",
+  "before": {
+    "experiments/research/pipeline.py": "db297227d2389baa666e59ffdd6754b245e4ddf64c4b605ba64adf66f026fc47",
+    "experiments/research/methods.py": "5963a93aa888e6bcf441591a47862d0afb66e90f205573153a2afbc5249a6d82"
+  },
+  "source_issue": "experiments/results/research_bigfive_v1/pending_dependency_checks.json",
+  "scientific_training_resumed": false,
+  "pilot_sources_modified": false,
+  "after": {
+    "experiments/research/pipeline.py": "f505491645114b489603f490fde924d2d37f95599738d9301ca4bc86dd79c44a",
+    "experiments/research/methods.py": "818fc0ff4f219f2ad4f4deeaf68ec5e477b6fe54caad511a6106d7fe2b2ef9b9",
+    "tests/test_quality_dependencies.py": "33c9f4a090894124b30bf7fc450fb16e28fde10a159ccb82bc4ce686a676d47d"
+  },
+  "closed": "2026-12-10T04:03:49.481552+01:00",
+  "tests_passed": 8,
+  "kernel_builder_AST_unchanged": true
+}

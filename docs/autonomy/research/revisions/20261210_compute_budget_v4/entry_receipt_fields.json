@@ -1,0 +1,7 @@
+{
+  "time": 1796925238.527321,
+  "issue": "Native analyst sees only evidence JSON. Actual checks passed but P00 receipt omitted original resource limits/memory readings/reference hashes.",
+  "change": "Include existing limits/spent, actual RSS/GPU allocation, and matched original fold/mask hashes. No tests, criteria or budgets added or relaxed.",
+  "source_sha256": "34afee337727c97cca842fd979060b30611938b441b2bf7fe34b75060d99579f",
+  "previous_veto_preserved": true
+}

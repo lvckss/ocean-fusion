@@ -1,0 +1,75 @@
+{
+  "created": 1797107291.9537885,
+  "classification": "progress",
+  "before_sha256": {
+    "experiments/results/research_bigfive_v1/execution_status.json": "3b6d029af5ebe63e9acf7dc94f2d337a3bdc002374335b5a458853bd01af3efe",
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "40f6eac1efd5553b32e27b84999b7c024e24bcd8d6031a4bf45acd5b1984e444",
+    "docs/autonomy/research/EXECUTION_STATUS.md": "f09c929e67f14752ca2ce549d6025bc82e76c62e5bad4a63e6f3e658b27b91d4"
+  },
+  "after_sha256": {
+    "experiments/results/research_bigfive_v1/execution_status.json": "2e2ee6ea885279f091c4cafa2061690d78c1aa16342541b67271ee19fedb3afe",
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "6229c77c10d4538087823829aa49d7817607c4995e961516cc54a166e58805ee",
+    "docs/autonomy/research/EXECUTION_STATUS.md": "9363890c71203ced2849538ea702003b8af53d0f562909d2fe26ae7e27307647"
+  },
+  "actual_live_waiting_runs": {
+    "teacher_ipip50_test_v7": {
+      "run": "teacher_ipip50_test_v7",
+      "status": "running",
+      "current": "attempts/teacher-inventory-01",
+      "accepted": [],
+      "actual_live_command_handles": [
+        {
+          "pid": 1999519,
+          "identity": [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "3558325"
+          ],
+          "started": 1797107185.0781686,
+          "step": 0
+        }
+      ],
+      "resource_state": "waiting_for_gpu",
+      "no_new_generation_while_waiting": true
+    },
+    "teacher_rome_mbti60_test_v7": {
+      "run": "teacher_rome_mbti60_test_v7",
+      "status": "running",
+      "current": "attempts/teacher-inventory-01",
+      "accepted": [],
+      "actual_live_command_handles": [
+        {
+          "pid": 2001701,
+          "identity": [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "3561449"
+          ],
+          "started": 1797107216.323504,
+          "step": 0
+        }
+      ],
+      "resource_state": "waiting_for_gpu",
+      "no_new_generation_while_waiting": true
+    },
+    "evidence_generation_v6": {
+      "run": "evidence_generation_v6",
+      "status": "running",
+      "current": "attempts/evidence-generation-01",
+      "accepted": [],
+      "actual_live_command_handles": [
+        {
+          "pid": 2004205,
+          "identity": [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "3564021"
+          ],
+          "started": 1797107242.036327,
+          "step": 0
+        }
+      ],
+      "resource_state": "waiting_for_gpu",
+      "no_new_generation_while_waiting": true
+    }
+  },
+  "existing_supervisor_modified": false,
+  "scientific_or_budget_sources_changed": false
+}

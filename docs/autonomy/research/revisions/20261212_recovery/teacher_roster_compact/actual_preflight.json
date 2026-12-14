@@ -1,0 +1,31 @@
+{
+  "updated": 1797079584.8821647,
+  "action": "Preflight128 already accepted responses and original corpus bodies; reject SHA/context/callback mutations; no LLM generation or supervised fitting",
+  "source_evidence_sha256": "7d05578215a37b54bb75f7b5a681f0ccc8a8ee3261e548d66e79574fff99463e",
+  "verified": {
+    "actual_certified_response_files": 128,
+    "actual_source_fragments_rechecked": 3356,
+    "source_body_hashes_offsets_and_owner_IDs_recomputed": true,
+    "all_model_prompt_batch_author_and_decoder_signatures_recomputed": true,
+    "all_response_file_and_context_hashes_recomputed": true,
+    "minimum_positive_grammar_callbacks": 422
+  },
+  "mutations_rejected": [
+    {
+      "field": "sha256",
+      "actual_rejection": "Actual cached response file changed or moved"
+    },
+    {
+      "field": "context_sha256",
+      "actual_rejection": "Source author/context differs"
+    },
+    {
+      "field": "callbacks",
+      "actual_rejection": "Response token/mask/callback metadata differs from actual file"
+    }
+  ],
+  "seconds": 9.927032472000064,
+  "source_sha256": "2e961d2831ae4f644ac9a8111a37f14e6b76cac34c5071b086780f9bbeb4877c",
+  "accepted_author_count_checked": 796,
+  "not_a_new_Q1_or_teacher_acceptance": true
+}

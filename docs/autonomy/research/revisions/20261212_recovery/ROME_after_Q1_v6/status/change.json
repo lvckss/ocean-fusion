@@ -1,0 +1,112 @@
+{
+  "created": 1797093371.3407786,
+  "before": {
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "c6cc242b65c5be55df525d4838db61ff84a67c715e5895df71e6e621ddd0dd0a",
+    "experiments/results/research_bigfive_v1/execution_status.json": "43e39dfa42d004c21f5c7be8970ed9e326d382a3f8da229c13db7895bddc262c",
+    "experiments/results/research_bigfive_v1/live_scientific_v5.json": "1357119bb1d22d7482022e3dff9d0cdcd00f606e2855e3aaaa850a5fd1754b6d",
+    "docs/autonomy/research/EXECUTION_STATUS.md": "cebe4208005a36aa4873edc5281bf0b4636362cd339212271381aaa2f3c61bed"
+  },
+  "after": {
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "d1f9f6886cde86c0ff3330c7278e4250bc0339e0cd622e486fb8430220427af9",
+    "experiments/results/research_bigfive_v1/execution_status.json": "0517e10cb2d9448057a65b55689b33fbac3357ef5b2cb0ad49c55325f9171660",
+    "experiments/results/research_bigfive_v1/live_scientific_v5.json": "0fd7d4d309110d4a0fb1e73e70abccd244c737b2c7dc8514c8e34dcb94006ae4",
+    "docs/autonomy/research/EXECUTION_STATUS.md": "caeff51b442b0fc570058512edeee029594545a592456bce96a87cf9e2a8bae3"
+  },
+  "actual_runs": [
+    {
+      "run": "autonomous_core_v6",
+      "status": "running",
+      "current": "attempts/p03-01",
+      "accepted": [
+        "p00",
+        "p01",
+        "p02"
+      ],
+      "actual_live_command_handles": [
+        {
+          "pid": 398921,
+          "identity": [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "1483099"
+          ],
+          "record": "experiments/results/research_bigfive_v1/autonomous_core_v6/attempts/p03-01/command.json",
+          "started": 1797086432.816436
+        }
+      ],
+      "reports": 17
+    },
+    {
+      "run": "q1_bfi2_first_v10",
+      "status": "complete",
+      "current": null,
+      "accepted": [
+        "q1-bfi2-first"
+      ],
+      "actual_live_command_handles": [],
+      "reports": 19
+    },
+    {
+      "run": "autodescription_audit_v6",
+      "status": "running",
+      "current": "attempts/p04-autodescription-audit-01",
+      "accepted": [],
+      "actual_live_command_handles": [
+        {
+          "pid": 769680,
+          "identity": [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "1923143"
+          ],
+          "record": "experiments/results/research_bigfive_v1/autodescription_audit_v6/attempts/p04-autodescription-audit-01/command.json",
+          "started": 1797090833.2649562
+        }
+      ],
+      "reports": 0,
+      "actual_LLM_votes_completed": 268,
+      "required_LLM_votes": 300
+    },
+    {
+      "run": "rome_bfi2_v6",
+      "status": "running",
+      "current": "attempts/rome-bfi2-continuous-01",
+      "accepted": [],
+      "actual_live_command_handles": [
+        {
+          "pid": 972036,
+          "identity": [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "2136317"
+          ],
+          "record": "experiments/results/research_bigfive_v1/rome_bfi2_v6/attempts/rome-bfi2-continuous-01/command.json",
+          "started": 1797092964.999565
+        }
+      ],
+      "reports": 0,
+      "GPU_resource_status": {
+        "time": 1797093364.5446439,
+        "predecessor": [
+          769680,
+          [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "1923143"
+          ]
+        ],
+        "predecessor_verified_live": true,
+        "actual_GPU_processes": [
+          769680
+        ],
+        "status": "waiting_for_gpu",
+        "waiting_is_not_GPU_compute": true,
+        "original_one_GPU_job_preserved": true
+      }
+    }
+  ],
+  "implementation_contract_sha256": "947c1341ce6f9e629c27dbf7a28fdc1b770a38744ef56b82833688ec9c6d9014",
+  "actual_independent_test_log_sha256": "141af7a3192302147d905397a16f671090e9d81709c80f30595eec73689cd763",
+  "future_formal_hook_source_sha256": "170141046fcdfd0325b8ed31bd27645a9b7604706a8c6f38ed1f987511fb9f44",
+  "future_formal_hook_test_sha256": "07b8756d2d1b88168b9952a69ab14b5df585e5c3d36c786c9e8019daad374de2",
+  "future_formal_hook_actual_test_log_sha256": "f4b8d389ad88a4e0768136aa92be4084c2cbd26efe5c259d8aa3f7b1a14cd0fa",
+  "formal_hook_used_by_current_independent_contract": false,
+  "research_complete": false,
+  "source_protecting_contracts_checked_unchanged": true
+}

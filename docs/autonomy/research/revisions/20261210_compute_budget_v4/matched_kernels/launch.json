@@ -1,0 +1,7 @@
+{
+  "time": 1796932848.4323823,
+  "pid": 1884345,
+  "run": "experiments/results/research_bigfive_v1/matched_kernel_late_v5",
+  "previous_mbti_native_accepted": true,
+  "CPU_slot_reused": true
+}

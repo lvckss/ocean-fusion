@@ -1,0 +1,17 @@
+{
+  "status": "running",
+  "done": {},
+  "attempts": {
+    "evidence-generation": 1
+  },
+  "codex_calls": 0,
+  "current": "attempts/evidence-generation-01",
+  "stage": "execute",
+  "reviews": 0,
+  "updated": 1797107241.9963543,
+  "controller_pid": 2004203,
+  "controller_identity": [
+    "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+    "3563988"
+  ]
+}

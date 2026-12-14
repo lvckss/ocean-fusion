@@ -1,0 +1,34 @@
+{
+  "time": 1797073810.5922515,
+  "empty_author_repairs_available": [
+    {
+      "author": 502,
+      "file": "experiments/results/research_bigfive_v1/teacher_bfi2_v5/responses/69dd435f24638b8d09b0e5d6f0b9d1e9fde6c6140e2fe42ef0146ef01dff1c32.json",
+      "sha256": "01e608c3b9b825df53dbedc5bad1dc92567b19068b18b6c9015b8e6c11c061f1",
+      "saved_author_matches": true,
+      "exact_60_valid_abstentions": true,
+      "grammar_callbacks": 422
+    },
+    {
+      "author": 503,
+      "file": "experiments/results/research_bigfive_v1/teacher_bfi2_v5/responses/762a3fa6631bdd8d286d2c2db466cb0f3f3e259b743194b541a9787a4db39098.json",
+      "sha256": "a0428c2a22ff640ae07d268e4a2c3d448c31e88cba541ee6b9945454b36b6ea5",
+      "saved_author_matches": true,
+      "exact_60_valid_abstentions": true,
+      "grammar_callbacks": 422
+    }
+  ],
+  "old_ambiguous_entries_preserved_and_ignored": [
+    {
+      "file": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/teacher_bfi2_v5/responses/cf83baf1961ce0a2d478433390129dea320c685a4d339997dd6802d3ce69e604.json",
+      "sha256": "ff7f2f90b92790b103656a05c004da8c5ca1e4267b060cc3527da4d2bd52e437",
+      "author": 502,
+      "reason": "legacy empty key is ambiguous or superseded"
+    }
+  ],
+  "effective_cached_authors_current": 668,
+  "producer05_native_acceptance_still_required_for_certificate": true,
+  "codex_chatgpt_session": true,
+  "api_key_authentication": false,
+  "economic_spending_authorized": false
+}

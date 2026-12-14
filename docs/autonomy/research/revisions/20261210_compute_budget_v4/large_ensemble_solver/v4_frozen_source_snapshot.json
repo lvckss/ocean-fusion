@@ -1,0 +1,302 @@
+{
+  "time": 1796936334.6158164,
+  "original_execution_sources_verified_and_preserved": [
+    {
+      "file": "bigfive/__init__.py",
+      "sha256": "87f0bcf3e268d44fcd697646f09762396693421856e8bc58340ade0c5d73bfd3",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/bigfive/__init__.py"
+    },
+    {
+      "file": "bigfive/_estilo.py",
+      "sha256": "35ced6d72ceef4dc8af2b583ce7d9046f0e7e2db34906560d9857cb356d33880",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/bigfive/_estilo.py"
+    },
+    {
+      "file": "bigfive/corpus.py",
+      "sha256": "34fe1e1f8fb7995a171bb6bce2e48649ad598379ed2dd5364c0706ac4ff20681",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/bigfive/corpus.py"
+    },
+    {
+      "file": "bigfive/features.py",
+      "sha256": "f15602cb03bd18fe7abbe74ad0b67f9b31a05ce92f4a2cddcfff958eebc2720a",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/bigfive/features.py"
+    },
+    {
+      "file": "bigfive/fusion.py",
+      "sha256": "5ac3874d9ec17e8c9ba5689fa76e24a8d875960349f6cfb05858574311ea6c27",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/bigfive/fusion.py"
+    },
+    {
+      "file": "bigfive/mil.py",
+      "sha256": "9a86452eeeda9cc576228f0ed6d6755edd6187fc7256b948eae007882526f663",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/bigfive/mil.py"
+    },
+    {
+      "file": "bigfive/models.py",
+      "sha256": "a6ec525ddfc105fc08ecd34d066d2df7cc3ccb44bd02a56b99c248221cb8c492",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/bigfive/models.py"
+    },
+    {
+      "file": "bigfive/pipeline.py",
+      "sha256": "12f5b10bb1c112f8f713fa542c6a90f40029e38401b780da879fb98518520a7d",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/bigfive/pipeline.py"
+    },
+    {
+      "file": "bigfive/post_embeddings.py",
+      "sha256": "9c1548f0a33d48bf3ea9dac675042bbca0a0c5fe61e0124884ae70e9b12deb13",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/bigfive/post_embeddings.py"
+    },
+    {
+      "file": "docs/autonomy/research/revisions/20261210_compute_budget_v4/before/experiments/research/tabular.py",
+      "sha256": "4f9985323ecb6eb87aa7c995cd52f28bdefce1d0710298f3c4a38e7fe7aba5c4",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/docs/autonomy/research/revisions/20261210_compute_budget_v4/before/experiments/research/tabular.py"
+    },
+    {
+      "file": "experiments/autonomy/__init__.py",
+      "sha256": "a20c0cb8fc48c04479a15cb97da7b02204ebcecdf9300edb44e4335fec443436",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/experiments/autonomy/__init__.py"
+    },
+    {
+      "file": "experiments/autonomy/run.py",
+      "sha256": "d7a8c01bfd737fccb906cf223113fc0d987b45141c9483bc871f7ca01f1bc064",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/experiments/autonomy/run.py"
+    },
+    {
+      "file": "experiments/autonomy/smoke.py",
+      "sha256": "d7882e87b8ccf9c6df38c6a0a1ba3351e569c1c8b5d169f51c9f13c5eab63707",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/experiments/autonomy/smoke.py"
+    },
+    {
+      "file": "experiments/autonomy/validate.py",
+      "sha256": "e10cf5b4c8a4931d030f3a62074b6381ecf3026850e2f48f59649d229094ced4",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/experiments/autonomy/validate.py"
+    },
+    {
+      "file": "experiments/joint_fusion/__init__.py",
+      "sha256": "9d7d03b1625f9aff35dd82c9b6d99cea789553793da75cd890a85449e6d5e149",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/experiments/joint_fusion/__init__.py"
+    },
+    {
+      "file": "experiments/joint_fusion/compare_references.py",
+      "sha256": "cdea0442ebb5151d9889776b3d64f03f44c038a3653d0fc1b4acb67a61fef58e",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/experiments/joint_fusion/compare_references.py"
+    },
+    {
+      "file": "experiments/joint_fusion/run.py",
+      "sha256": "f1d843a4d09a515c89b869685947b1ac80028b6d23be8e9c8ae9f9d97a60aeb0",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/experiments/joint_fusion/run.py"
+    },
+    {
+      "file": "experiments/research/__init__.py",
+      "sha256": "73cb4df6c74495ea7e4d3f7a2d7cd8f3485a4bc16647d59a22b0d4776d7b676e",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/experiments/research/__init__.py"
+    },
+    {
+      "file": "experiments/research/audits.py",
+      "sha256": "95e87fa38b9176915c5b17597930f20c8cfee6fb81db26a805fd3b2815f63ace",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/experiments/research/audits.py"
+    },
+    {
+      "file": "experiments/research/auxiliary.py",
+      "sha256": "d9960e1cbe16e6cecdcfb78ffa611e9534ae44c20bd083bf5d0ac7c64fe00f53",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/experiments/research/auxiliary.py"
+    },
+    {
+      "file": "experiments/research/composition.py",
+      "sha256": "81ded8e18bceaef69b06b5a75b3ab5301ac8a4f2bff2a4c964f89f0ec6db18d0",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/experiments/research/composition.py"
+    },
+    {
+      "file": "experiments/research/corpus_variant.py",
+      "sha256": "72cf81ea9047b500eeacd1f3985598527f544ce03319a1dd9b434d60766c69c9",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/experiments/research/corpus_variant.py"
+    },
+    {
+      "file": "experiments/research/features.py",
+      "sha256": "2320edddc46a50b2a63be2f94163385ea509bbae568e849290aba038af5f2bd3",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/experiments/research/features.py"
+    },
+    {
+      "file": "experiments/research/generation.py",
+      "sha256": "723c9cce43a3ac487b5f723b9df734fcbaec9257a37508f906d65eefe04dd032",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/experiments/research/generation.py"
+    },
+    {
+      "file": "experiments/research/methods.py",
+      "sha256": "00b23f0a85dce8f46df3e72cce6b5982dde348f97bca974b09721798c10f7bf4",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/experiments/research/methods.py"
+    },
+    {
+      "file": "experiments/research/native.py",
+      "sha256": "d47ee0661228a62555ef03d8c077f9b681da1a6f9dcce29d4b7aeb3a45171a5f",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/experiments/research/native.py"
+    },
+    {
+      "file": "experiments/research/pipeline.py",
+      "sha256": "34afee337727c97cca842fd979060b30611938b441b2bf7fe34b75060d99579f",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/experiments/research/pipeline.py"
+    },
+    {
+      "file": "experiments/research/protocol.py",
+      "sha256": "c07be4a49d04756047b79659db158f2537bee30f3864a69f86b53772232a4560",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/experiments/research/protocol.py"
+    },
+    {
+      "file": "experiments/research/questionnaires.py",
+      "sha256": "12575766c3e3ecbe2de121d858b21f7744eaca5c7efa72aceeca3555bddbf79b",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/experiments/research/questionnaires.py"
+    },
+    {
+      "file": "experiments/research/selection.py",
+      "sha256": "fd8b18ed487b5f90fae57e53df9ecbfdac5b38d6d3a9fac14d6a678e85375fc0",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/experiments/research/selection.py"
+    },
+    {
+      "file": "experiments/research/tabular.py",
+      "sha256": "38150bd04815df6032bebaeb822b001fadc9b421a0561e92dfc4cfbd45a40e6c",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/experiments/research/tabular.py"
+    },
+    {
+      "file": "experiments/research/verify.py",
+      "sha256": "124f94fa62f9e1e888304741110d3185d88d8dfb602e94d7ef1545ad8343688b",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/experiments/research/verify.py"
+    },
+    {
+      "file": "experiments/results/research_bigfive_v1/inputs/alejandro_autodesc_source.py",
+      "sha256": "9309e76fae75dc85476bb6fd476bb7c2e5833e2518909a1a7025269864aa03e2",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/experiments/results/research_bigfive_v1/inputs/alejandro_autodesc_source.py"
+    },
+    {
+      "file": "experiments/semantic_mil/__init__.py",
+      "sha256": "39de42af141fb7e27c1b5cb2bc653df44b6af576fa9278b8a01f713322e30236",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/experiments/semantic_mil/__init__.py"
+    },
+    {
+      "file": "experiments/semantic_mil/analysis.py",
+      "sha256": "79f545e9e6916168fa26e3421e7ae03abdb8134ad3330518819a898686cc3100",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/experiments/semantic_mil/analysis.py"
+    },
+    {
+      "file": "experiments/semantic_mil/engine.py",
+      "sha256": "0043374455194d3b5b97dd42005cc1f5a33498bda693ef8368e3f1fdd4cd0e0a",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/experiments/semantic_mil/engine.py"
+    },
+    {
+      "file": "experiments/semantic_mil/launch.py",
+      "sha256": "b1e85b368435cf9e63049143cecf20342caa2ed74cb5791c0104d2c3ce8118d7",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/experiments/semantic_mil/launch.py"
+    },
+    {
+      "file": "experiments/semantic_mil/report.py",
+      "sha256": "8087c6e2d84e42b6ae809fa8af5fb95b987edbcc25a419d778cfec8c9cddd7b0",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/experiments/semantic_mil/report.py"
+    },
+    {
+      "file": "experiments/semantic_mil/run.py",
+      "sha256": "a896b5b65bd1d4b689a8b21e6a9f7a154e4225a153927c260bbfbdeb48bc95ed",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/experiments/semantic_mil/run.py"
+    },
+    {
+      "file": "tests/test_architecture.py",
+      "sha256": "3550ca66d490cb4f7aa706c6f73b8f12fe535e53d94fcdcf02ac4cb52dbb54a4",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/tests/test_architecture.py"
+    },
+    {
+      "file": "tests/test_automatic_audits.py",
+      "sha256": "be60818e668068ce2896af642811a889213a0c63951f9592444078384ee2cd71",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/tests/test_automatic_audits.py"
+    },
+    {
+      "file": "tests/test_autonomy.py",
+      "sha256": "b40443555582af828c8b4d656597971eaafa6a84e090775c9e25f5e2a8b3bc6a",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/tests/test_autonomy.py"
+    },
+    {
+      "file": "tests/test_budget_stop.py",
+      "sha256": "1869b74279ad2f99bab5433713175dd87af8e59b5a64b54529e4c05678bbeed8",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/tests/test_budget_stop.py"
+    },
+    {
+      "file": "tests/test_composition.py",
+      "sha256": "21cfb69535c8bd1019b61da8ac748aa4d4b1cb7001d45b40a13e03a2ceb63a35",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/tests/test_composition.py"
+    },
+    {
+      "file": "tests/test_context_budget.py",
+      "sha256": "dd72b080b14b399a58affa954ff5940277041b24063f5657a63b776604904dd5",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/tests/test_context_budget.py"
+    },
+    {
+      "file": "tests/test_joint_fusion.py",
+      "sha256": "429587b71f565450780952572c367aedffc729a34a59fd5eb7e4aa53c4516043",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/tests/test_joint_fusion.py"
+    },
+    {
+      "file": "tests/test_pipeline.py",
+      "sha256": "b00f0970c234e09affc5d8a31c9a0553080fc7a0a2eb36cb703b6aa3bedd7a92",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/tests/test_pipeline.py"
+    },
+    {
+      "file": "tests/test_post_embeddings.py",
+      "sha256": "fc4bb899e9aa351849f3455aba53d1a23d547f3f49aa4cf10d0d73b28334a608",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/tests/test_post_embeddings.py"
+    },
+    {
+      "file": "tests/test_prompt_binding.py",
+      "sha256": "8ec90401d800b5cfd66e9ed25634a9fb1978ebfafbe68357a6bafefb31c8efa3",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/tests/test_prompt_binding.py"
+    },
+    {
+      "file": "tests/test_quality_dependencies.py",
+      "sha256": "8ce28c9625ac757c87002b101463e553bf45565be547ccb09af3a716231193e6",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/tests/test_quality_dependencies.py"
+    },
+    {
+      "file": "tests/test_relocation.py",
+      "sha256": "ab89fcfabf96f00cee50c024448c571a553af0e8a479feb01a62c9595e7d070a",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/tests/test_relocation.py"
+    },
+    {
+      "file": "tests/test_research.py",
+      "sha256": "5d051bcd0a4ba73438b0fdce5f94a0f3f4a3ba01f75c80b82d8f84d613408467",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/tests/test_research.py"
+    },
+    {
+      "file": "tests/test_research_adapters.py",
+      "sha256": "7905f0289a23f246011e551cc6f09f2a9de14d9d772d2965dd31a968c31027d0",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/tests/test_research_adapters.py"
+    },
+    {
+      "file": "tests/test_research_corpus.py",
+      "sha256": "c9149b32220a63e475fbda24145ceecb0795855a13f422aa1a9770d32f33d07f",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/tests/test_research_corpus.py"
+    },
+    {
+      "file": "tests/test_research_methods.py",
+      "sha256": "b0f0c8bbf80b3fcf0e7d2bf58306b7e99e7b57003f0b98f04cdaac816dd7c31f",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/tests/test_research_methods.py"
+    },
+    {
+      "file": "tests/test_research_optimization.py",
+      "sha256": "d3362edaa5a073fe1b41b206f5f5fdd8198af7d17ece81eb07c5db3b6d424508",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/tests/test_research_optimization.py"
+    },
+    {
+      "file": "tests/test_research_questionnaires.py",
+      "sha256": "7cd678a00df2fc9493f390bf053aa07408c222106c3551482e4daf1c1da86a50",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/tests/test_research_questionnaires.py"
+    },
+    {
+      "file": "tests/test_semantic_mil.py",
+      "sha256": "3291c8386bf65c59dbf50298d335358f2cca4e11c68881668cb6ff20baf1e678",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/tests/test_semantic_mil.py"
+    },
+    {
+      "file": "tests/test_structured_questionnaires.py",
+      "sha256": "888810c1a00feab864555cac52b35d275f17bda8bc6ea217c113e15c488213a8",
+      "snapshot": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/frozen_inputs/tests/test_structured_questionnaires.py"
+    }
+  ],
+  "still_running_P01_sources_unchanged": true,
+  "source_changes_applied": false
+}

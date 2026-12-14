@@ -1,0 +1,93 @@
+{
+  "created": 1796858587.6563814,
+  "limits": {
+    "cpu_job_hours_max": 160,
+    "cpu_threads_max": 4,
+    "cpu_core_hours_upper_bound": 640,
+    "gpu_hours_max": 60,
+    "active_wall_hours_max": 200,
+    "new_disk_gib_max": 60,
+    "elapsed_seconds_max": 2419200,
+    "rss_gib_max": 16,
+    "vram_gib_absolute_max": 10,
+    "vram_capacity_fraction_max": 0.85,
+    "gpu_processes_max": 1,
+    "codex_calls_max": 64,
+    "review_attempts": 2,
+    "codex_timeout_seconds": 180,
+    "api_spend_eur_max": 0,
+    "llm_input_tokens_max": 24000000,
+    "llm_output_tokens_max": 6000000,
+    "author_context_tokens_max": 16384,
+    "output_tokens_per_call_max": 1024,
+    "local_llm_tokens_advisory": true
+  },
+  "spent": {
+    "active_wall_hours": 19.974570120208362,
+    "cpu_job_hours": 13.319569883221693,
+    "input_tokens": 4464036,
+    "output_tokens": 1257911,
+    "gpu_hours": 6.655000236986943,
+    "fits": 260128
+  },
+  "phase_spent": {
+    "P08": {
+      "input_tokens": 439514,
+      "output_tokens": 38495,
+      "active_wall_hours": 1.0161756133461104,
+      "gpu_hours": 1.0161756133461104
+    },
+    "P01": {
+      "active_wall_hours": 5.47944325100342,
+      "cpu_job_hours": 5.47944325100342,
+      "fits": 177030
+    },
+    "P00": {
+      "active_wall_hours": 0.007864752243888991,
+      "cpu_job_hours": 0.007864752243888991
+    },
+    "P07": {
+      "active_wall_hours": 2.9263099142407345,
+      "gpu_hours": 0.0011157420300070143,
+      "cpu_job_hours": 2.9251941722107277,
+      "fits": 8652
+    },
+    "P09": {
+      "active_wall_hours": 5.764893852841943,
+      "gpu_hours": 5.577420222759169,
+      "input_tokens": 4016759,
+      "output_tokens": 1215407,
+      "cpu_job_hours": 0.18747363008277448
+    },
+    "P06": {
+      "fits": 31458,
+      "active_wall_hours": 1.2774582755518433,
+      "cpu_job_hours": 1.2774582755518433
+    },
+    "P10": {
+      "active_wall_hours": 3.789158944629081e-05,
+      "cpu_job_hours": 3.789158944629081e-05
+    },
+    "P02": {
+      "fits": 2730,
+      "active_wall_hours": 0.02886714496517269,
+      "cpu_job_hours": 0.02886714496517269
+    },
+    "P03": {
+      "fits": 33917,
+      "active_wall_hours": 0.8823740391607371,
+      "cpu_job_hours": 0.8823740391607371
+    },
+    "P04": {
+      "fits": 4601,
+      "active_wall_hours": 2.4205724412698943,
+      "cpu_job_hours": 2.4205724412698943
+    },
+    "P05": {
+      "fits": 1740,
+      "active_wall_hours": 0.02235454095138746,
+      "cpu_job_hours": 0.02235454095138746
+    }
+  },
+  "budget_amendment": "docs/autonomy/research/revisions/20261210_compute_budget_v4/before.json"
+}

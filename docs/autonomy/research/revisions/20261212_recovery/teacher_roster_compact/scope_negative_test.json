@@ -1,0 +1,8 @@
+{
+  "updated": 1797079847.0876553,
+  "test": "reject real128-response subset presented as complete1288train checkpoint",
+  "rejected": true,
+  "actual_error": "Original complete train/test checkpoint scope reduced or changed",
+  "LLM_generation_or_training": false,
+  "fixture_is_not_native_acceptance": true
+}

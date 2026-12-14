@@ -1,0 +1,30 @@
+{
+  "created": 1797108860.192869,
+  "plan": "docs/autonomy/research/JOINT_CPU_ALL28_V10_CERTIFICATE.md",
+  "old_plan_sha256": "58824b42938c63301df11822d5e906a717347a27a0b6b9fed85ce37defbf166c",
+  "new_plan_sha256": "88e3139b5ecc9e8f5839719ec007abb6696afb1972319b1c282b2e1dc829824a",
+  "source_sha256": "fdc241674a4e3c0117a055b209369f5b5deaa8d28cf29ed3c6b287700b105f3b",
+  "prior_V9_rejected_evidence_sha256": "f4b53fddf89fcefcfb79698b0441a533e80f906eb375c38faff3bc4741655df5",
+  "controller_pid": 2101700,
+  "controller_identity": [
+    "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+    "3725836"
+  ],
+  "protected_files": 2543,
+  "argv": [
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/.venv/bin/python",
+    "-u",
+    "-m",
+    "experiments.autonomy.run",
+    "run",
+    "--plan",
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/docs/autonomy/research/JOINT_CPU_ALL28_V10_CERTIFICATE.md",
+    "--output",
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/joint_cpu_v10_certificate",
+    "--codex",
+    "codex"
+  ],
+  "new_primitive_fits": 0,
+  "scientific_or_budget_sources_changed": false,
+  "original_supervisor_unchanged": true
+}

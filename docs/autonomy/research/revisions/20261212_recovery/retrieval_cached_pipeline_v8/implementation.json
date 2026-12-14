@@ -1,0 +1,24 @@
+{
+  "created": 1797103297.7760375,
+  "scope": "full_P06_P07_and_final_lineage_integration_prepared_not_executed",
+  "sources": {
+    "experiments/research/jobs/retrieval_cached_study.py": "f8ceb6fbe44a1d55b7797ac9968fe3774a9efa9fd3ed5f873f1984257d6d503f",
+    "experiments/research/diagnostics/test_retrieval_cached_study.py": "af67ff880900e6050ebfe713b6b6329a9c020c54cc31661097156fd22eb76043"
+  },
+  "actual_synthetic_tests_passed": 4,
+  "actual_test_log_sha256": "81f990c91acff291175670d4252aff2163a632aa1a63083e534d42e88ba2feef",
+  "actual_P06_graph_components": 8,
+  "actual_P06_procedures": 27,
+  "actual_P05_primitive_branches_retained": 16,
+  "actual_ancestor_prediction_path_resolution_without_copying_states_tested": true,
+  "actual_fixed_primitive_prediction_replay_NoNewFits_tested": true,
+  "changed_feature_source_rejected": true,
+  "actual_questionnaire_parent_reuse_without_new_votes_tested": true,
+  "fresh_P09a_explicit_quality_boolean_export_corrected": true,
+  "full_production_run_started": false,
+  "supervisor_changed": false,
+  "original_global_or_local_limits_changed": false,
+  "plan": "docs/autonomy/research/AUTONOMOUS_POOLING_RETRIEVAL_V8.md",
+  "plan_sha256": "1da75021e4bde87999c7512f77a25f1a198336f5a455e3847a2000f7c924786b",
+  "accepted_questionnaire_reader_has_no_new_audit_method": true
+}

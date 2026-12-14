@@ -1,0 +1,43 @@
+{
+  "created": 1797110187.5767567,
+  "plan": "docs/autonomy/research/EVIDENCE_GENERATION_V8.md",
+  "old_plan_sha256": "6b63b0c1a8ef7cc80b7f8921f3df9189876d5024bb08049a6a51980f1a6b4831",
+  "new_plan_sha256": "8e0e255fe6db1b7399dceda932e189212c366eec4c059b60e5bb63bfece06fbe",
+  "predecessor_whole_worker": {
+    "pid": 2197640,
+    "identity": [
+      "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+      "3856206"
+    ]
+  },
+  "controller_pid": 2199216,
+  "controller_identity": [
+    "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+    "3858575"
+  ],
+  "protected_files": 41,
+  "argv": [
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/.venv/bin/python",
+    "-u",
+    "-m",
+    "experiments.autonomy.run",
+    "run",
+    "--plan",
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/docs/autonomy/research/EVIDENCE_GENERATION_V8.md",
+    "--output",
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/evidence_generation_v8",
+    "--codex",
+    "codex"
+  ],
+  "waiting_accounting": "original global active_wall only, phase=None",
+  "producer_compute_phase": "P08",
+  "past_spending_or_caps_or_producer_sources_changed": false,
+  "original_supervisor_unchanged": true,
+  "existing_reader_source_sha256": "762327cb51ceaa268d00136a7b9ed84ca4b9f1680718262ad5cf56eaece93481",
+  "actual_reader_tests_log_sha256": "d5a83ee2259d7c1e556f0082f7b601c194086d588dc712850bd8e6885a428a7e",
+  "existing_historical_reader_source_sha256": "762327cb51ceaa268d00136a7b9ed84ca4b9f1680718262ad5cf56eaece93481",
+  "future_reader_extension": "experiments/research/jobs/evidence_reuse_v8.py",
+  "future_reader_extension_sha256": "ec852a703e6cc3f83941c64b788be8fe51fd9020cc20f32caeffb04325c03bf0",
+  "actual_reader_and_integration_tests_executed": 9,
+  "actual_reader_and_integration_tests_log_sha256": "8aac0d4ceb1abdde77d66d38bb5197a4b140cffb32ea43cac471f47271825fb0"
+}

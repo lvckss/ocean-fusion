@@ -1,0 +1,10 @@
+{
+  "time": 1796872572.8117526,
+  "files": {
+    "experiments/research/auxiliary.py": "b18388f005951825a576bbb24f056bc5b1687baeca61ad17bc6d1c42390c0a80",
+    "experiments/research/methods.py": "818fc0ff4f219f2ad4f4deeaf68ec5e477b6fe54caad511a6106d7fe2b2ef9b9",
+    "tests/test_research_adapters.py": "6339b8dd8fcd68b1182d37d68c6b8f55250d64b3a829de3f9bc8f358c629f6d8"
+  },
+  "active_pilot_protects_or_imports_edited_sources": false,
+  "numerical_run_stopped": true
+}

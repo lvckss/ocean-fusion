@@ -1,0 +1,34 @@
+{
+  "created": 1797092964.859132,
+  "argv": [
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/.venv/bin/python",
+    "-u",
+    "-m",
+    "experiments.autonomy.run",
+    "run",
+    "--plan",
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/docs/autonomy/research/ROME_BFI2_V6.md",
+    "--output",
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/rome_bfi2_v6",
+    "--codex",
+    "codex"
+  ],
+  "controller_pid": 971986,
+  "controller_identity": [
+    "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+    "2136303"
+  ],
+  "plan_sha256": "68f03bb653375c76682c62c5b2e14639d703a57b0635016465450bb952ac1914",
+  "actual_resources_before_launch": {
+    "seconds": 2184831,
+    "codex_calls": 59,
+    "gpu_hours": 51.762988856849724,
+    "cpu_job_hours": 143.48696652756843,
+    "fits_recorded": 367501,
+    "disk_bytes": 34691207100,
+    "input_tokens": 18549925,
+    "output_tokens": 4455407
+  },
+  "old_active_contracts_frozen_checks_passed": true,
+  "original_supervisor_unchanged": true
+}

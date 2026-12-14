@@ -1,0 +1,43 @@
+{
+  "created": 1797089636.6250942,
+  "purpose": "Run original pending mean-MLP semantic and LUAR pooling controls on spareCPU, existing native trainer unchanged. No new ROME architecture or supervisor.",
+  "new_execution_variant": "CPU_FP32_explicit_not_CUDA_BF16_equivalent",
+  "models_or_hyperparameters_changed": false,
+  "original_post_embeddings_and_author_moments_reused": true,
+  "CPU_device_and_adapter_bound_in_fit_and_context_caches": true,
+  "native_fit_paths_not_CPU_CUDA_aliased": true,
+  "existing_trainer_includes_device_but_semantic_fold_signature_omits_device_so_CPU_context_directory_explicitly_bound": true,
+  "actual_successful_tests": {
+    "created": 1797089372.8731744,
+    "tests_run": 3,
+    "failures": [],
+    "errors": [],
+    "skipped": [],
+    "passed": true,
+    "actual_log_sha256": "7f535b76604483b29add7fd8b009314b3e5236e6312f9cd79f9fcbce696be384",
+    "source_sha256": "2677c6461d8ab6b81314cc207b938e48f7c079a762786a94ab3742fc6be574ba",
+    "verifier_source_sha256": "3fb06d6cf4821fe291c5097a04079f562cc4fb0ae0a7acdbb41ca0d823180834",
+    "tests_source_sha256": "2d0fd0e238b1d124114ff7f87230f39a0bc52fb524a1530bf7e46e29d8ba3c05"
+  },
+  "actual_input_preflight_sha256": "0116a483d141a76f769079db2250f59a29b4f8d9494146dc9c47786f54f45603",
+  "actual_input_components": 8,
+  "actual_authors_each_component": 1611,
+  "scientific_preregistered_mean_MLP_variants": "all4encoders andall4poolings,2originaloptimizerchoices each;13procedures perrun withindividual/global/trait complements",
+  "actual_checkpoint_verifier": "reconstruct native3inner folds/train-stop/normalizers/priors/masks/optimizer/epochs/replica; hashedfullmodelsidecar andactualcontext summaries; no new model training/inference",
+  "root_numerical_and_supervisor_files_modified": false,
+  "global_or_phase_limits_reset_or_changed": false,
+  "Q1_native_acceptance_before_ROMЕ_implementation_unchanged": true,
+  "all_failures_and_prelaunch_source_revisions_retained": true,
+  "plans": [
+    {
+      "family": "semantic",
+      "plan": "docs/autonomy/research/SEMANTIC_MEAN_MLP_CPU_V6.md",
+      "sha256": "f5aa7ad50939707e502033846864554653b515d0bd672d418bef1d2dcfc46f61"
+    },
+    {
+      "family": "pooling",
+      "plan": "docs/autonomy/research/POOLING_MEAN_MLP_CPU_V6.md",
+      "sha256": "f7e57549fa894272a36b6bf4f741dcff51a9d8818a20576d3285890230084798"
+    }
+  ]
+}

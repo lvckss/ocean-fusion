@@ -1,0 +1,12 @@
+{
+  "time": 1797075926.6539583,
+  "retrieval_plan": "docs/autonomy/research/INDEPENDENT_RETRIEVAL_V9_CERTIFICATE.md",
+  "sha256": "ae67b4a3cbd77ebcc907b81ba9a7377d418f902dd1662396686ab6f8c1544379",
+  "commands_compiled_successfully": [
+    "retrieval_copy_command",
+    "p02_audit_command"
+  ],
+  "training_or_predictions_changed": false,
+  "original_operational_failure_retained": true,
+  "new_model_fits": 0
+}

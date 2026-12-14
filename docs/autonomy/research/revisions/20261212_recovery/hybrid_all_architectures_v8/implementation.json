@@ -1,0 +1,24 @@
+{
+  "created": 1797101102.0247269,
+  "scope": "full_P05_all_architecture_forward_pool_prospective_not_executed",
+  "plan": "docs/autonomy/research/AUTONOMOUS_HYBRID_ALL_ARCHITECTURES_V8.md",
+  "plan_sha256": "9e7b41246864a9fb4e707c841ee22da76b178fe387da1ca19ad6837e8c9fc1e9",
+  "sources": {
+    "experiments/research/jobs/hybrid_all_architectures.py": "a2b095bfe7febb3c7b7fabd53369fcee9e64116de831747c4dc187350894264b",
+    "experiments/research/diagnostics/test_hybrid_all_architectures.py": "1a9d6d09e083697a33aa63f2c2dbd056c79e5544179541b71acf8a59448562dd"
+  },
+  "actual_production_graph_test_passed": true,
+  "actual_original_contrast_names_preserved": 51,
+  "actual_total_contrasts": 67,
+  "actual_forward_semantic_primitives": 16,
+  "actual_group_ablations": 4,
+  "actual_additional_single_architecture_ablations": 16,
+  "individual_RMSE_architecture_pruning": false,
+  "per_encoder_selectors_diagnostics_only": true,
+  "actual_test_log_sha256": "28335487a1623a31666a5be020815f58b4d7d721e818ab7f19f32db6fe232e9c",
+  "native_engine_or_supervisor_changed": false,
+  "global_or_local_limits_changed": false,
+  "production_run_started": false,
+  "previous_prelaunch_plan_sha256": "fb245de93f9d71fc16f5a1b47bdf5f4e37a240cebb8c5ea471b0a9b8f9845c32",
+  "all12_nonlinear_families_native_context_audit_in_verifier": true
+}

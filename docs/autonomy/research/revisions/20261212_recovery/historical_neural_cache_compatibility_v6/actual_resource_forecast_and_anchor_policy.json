@@ -1,0 +1,677 @@
+{
+  "created": 1797091542.6580002,
+  "scope": "historical_real_GPU_resource_forecast_not_new_predictive_experiment",
+  "families": [
+    {
+      "encoder": "big5_mpnet",
+      "architecture": "mean_mlp",
+      "actual_original_five_fold_training_seconds": 76.99041178205516,
+      "actual_original_inference_seconds": 0.6295336679759203,
+      "conservative_remaining15_meta_scope_training_seconds": 230.97123534616549,
+      "original_outer_training_reusable_when_signatures_match": true,
+      "folds": [
+        {
+          "outer_fold": 0,
+          "seed": 20261126,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 20.500897908990737,
+          "inference_seconds": 0.1379358720005257,
+          "peak_vram_bytes": 69206016
+        },
+        {
+          "outer_fold": 1,
+          "seed": 20261127,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 10.80293398599315,
+          "inference_seconds": 0.1219104239862645,
+          "peak_vram_bytes": 69206016
+        },
+        {
+          "outer_fold": 2,
+          "seed": 20261128,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 17.41473123601463,
+          "inference_seconds": 0.12187343400728423,
+          "peak_vram_bytes": 69206016
+        },
+        {
+          "outer_fold": 3,
+          "seed": 20261129,
+          "fit_authors": 1031,
+          "heldout_authors": 257,
+          "training_seconds": 12.473368710023351,
+          "inference_seconds": 0.1218539909896208,
+          "peak_vram_bytes": 69206016
+        },
+        {
+          "outer_fold": 4,
+          "seed": 20261130,
+          "fit_authors": 1031,
+          "heldout_authors": 257,
+          "training_seconds": 15.798479941033293,
+          "inference_seconds": 0.125959946992225,
+          "peak_vram_bytes": 69206016
+        }
+      ]
+    },
+    {
+      "encoder": "big5_mpnet",
+      "architecture": "shared",
+      "actual_original_five_fold_training_seconds": 1021.6250073700066,
+      "actual_original_inference_seconds": 49.46452953199332,
+      "conservative_remaining15_meta_scope_training_seconds": 3064.87502211002,
+      "original_outer_training_reusable_when_signatures_match": true,
+      "folds": [
+        {
+          "outer_fold": 0,
+          "seed": 20261126,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 281.30107989598764,
+          "inference_seconds": 9.55326034798054,
+          "peak_vram_bytes": 5878317056
+        },
+        {
+          "outer_fold": 1,
+          "seed": 20261127,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 166.85101316098007,
+          "inference_seconds": 9.832707214023685,
+          "peak_vram_bytes": 5792333824
+        },
+        {
+          "outer_fold": 2,
+          "seed": 20261128,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 170.73993566700665,
+          "inference_seconds": 10.12187650501437,
+          "peak_vram_bytes": 6681526272
+        },
+        {
+          "outer_fold": 3,
+          "seed": 20261129,
+          "fit_authors": 1031,
+          "heldout_authors": 257,
+          "training_seconds": 192.93283945601434,
+          "inference_seconds": 10.04191101998731,
+          "peak_vram_bytes": 5867831296
+        },
+        {
+          "outer_fold": 4,
+          "seed": 20261130,
+          "fit_authors": 1031,
+          "heldout_authors": 257,
+          "training_seconds": 209.80013919001794,
+          "inference_seconds": 9.914774444987415,
+          "peak_vram_bytes": 5106565120
+        }
+      ]
+    },
+    {
+      "encoder": "big5_mpnet",
+      "architecture": "htsa",
+      "actual_original_five_fold_training_seconds": 845.9696461200074,
+      "actual_original_inference_seconds": 71.09651478307205,
+      "conservative_remaining15_meta_scope_training_seconds": 2537.908938360022,
+      "original_outer_training_reusable_when_signatures_match": true,
+      "folds": [
+        {
+          "outer_fold": 0,
+          "seed": 20261126,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 189.3687453710154,
+          "inference_seconds": 14.600388782040682,
+          "peak_vram_bytes": 5651824640
+        },
+        {
+          "outer_fold": 1,
+          "seed": 20261127,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 150.1701076769823,
+          "inference_seconds": 13.793972279017908,
+          "peak_vram_bytes": 5798625280
+        },
+        {
+          "outer_fold": 2,
+          "seed": 20261128,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 171.48763138898357,
+          "inference_seconds": 13.924191455997061,
+          "peak_vram_bytes": 6687817728
+        },
+        {
+          "outer_fold": 3,
+          "seed": 20261129,
+          "fit_authors": 1031,
+          "heldout_authors": 257,
+          "training_seconds": 157.99599756101088,
+          "inference_seconds": 15.77599380700849,
+          "peak_vram_bytes": 6056574976
+        },
+        {
+          "outer_fold": 4,
+          "seed": 20261130,
+          "fit_authors": 1031,
+          "heldout_authors": 257,
+          "training_seconds": 176.94716412201524,
+          "inference_seconds": 13.001968459007912,
+          "peak_vram_bytes": 5112856576
+        }
+      ]
+    },
+    {
+      "encoder": "mpnet",
+      "architecture": "mean_mlp",
+      "actual_original_five_fold_training_seconds": 72.74602272189804,
+      "actual_original_inference_seconds": 0.6353732019924792,
+      "conservative_remaining15_meta_scope_training_seconds": 218.23806816569413,
+      "original_outer_training_reusable_when_signatures_match": true,
+      "folds": [
+        {
+          "outer_fold": 0,
+          "seed": 20261126,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 18.031949834970874,
+          "inference_seconds": 0.12736948899691924,
+          "peak_vram_bytes": 2906652672
+        },
+        {
+          "outer_fold": 1,
+          "seed": 20261127,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 12.152197480972973,
+          "inference_seconds": 0.12480446498375386,
+          "peak_vram_bytes": 69206016
+        },
+        {
+          "outer_fold": 2,
+          "seed": 20261128,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 15.914634389002458,
+          "inference_seconds": 0.12952168300398625,
+          "peak_vram_bytes": 69206016
+        },
+        {
+          "outer_fold": 3,
+          "seed": 20261129,
+          "fit_authors": 1031,
+          "heldout_authors": 257,
+          "training_seconds": 12.047096182999667,
+          "inference_seconds": 0.12737394699070137,
+          "peak_vram_bytes": 69206016
+        },
+        {
+          "outer_fold": 4,
+          "seed": 20261130,
+          "fit_authors": 1031,
+          "heldout_authors": 257,
+          "training_seconds": 14.600144833952072,
+          "inference_seconds": 0.12630361801711842,
+          "peak_vram_bytes": 69206016
+        }
+      ]
+    },
+    {
+      "encoder": "mpnet",
+      "architecture": "shared",
+      "actual_original_five_fold_training_seconds": 869.5268112120393,
+      "actual_original_inference_seconds": 49.12178552300611,
+      "conservative_remaining15_meta_scope_training_seconds": 2608.580433636118,
+      "original_outer_training_reusable_when_signatures_match": true,
+      "folds": [
+        {
+          "outer_fold": 0,
+          "seed": 20261126,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 200.80496616003802,
+          "inference_seconds": 9.831024332990637,
+          "peak_vram_bytes": 5645533184
+        },
+        {
+          "outer_fold": 1,
+          "seed": 20261127,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 159.27935692699975,
+          "inference_seconds": 9.969884851991083,
+          "peak_vram_bytes": 5792333824
+        },
+        {
+          "outer_fold": 2,
+          "seed": 20261128,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 171.64799941101228,
+          "inference_seconds": 9.83245938703476,
+          "peak_vram_bytes": 6681526272
+        },
+        {
+          "outer_fold": 3,
+          "seed": 20261129,
+          "fit_authors": 1031,
+          "heldout_authors": 257,
+          "training_seconds": 160.83762515700073,
+          "inference_seconds": 9.746038604993373,
+          "peak_vram_bytes": 5867831296
+        },
+        {
+          "outer_fold": 4,
+          "seed": 20261130,
+          "fit_authors": 1031,
+          "heldout_authors": 257,
+          "training_seconds": 176.95686355698854,
+          "inference_seconds": 9.742378345996258,
+          "peak_vram_bytes": 4706009088
+        }
+      ]
+    },
+    {
+      "encoder": "mpnet",
+      "architecture": "htsa",
+      "actual_original_five_fold_training_seconds": 835.7697193679487,
+      "actual_original_inference_seconds": 70.64261789000011,
+      "conservative_remaining15_meta_scope_training_seconds": 2507.309158103846,
+      "original_outer_training_reusable_when_signatures_match": true,
+      "folds": [
+        {
+          "outer_fold": 0,
+          "seed": 20261126,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 213.55413048600894,
+          "inference_seconds": 14.008600071974797,
+          "peak_vram_bytes": 5651824640
+        },
+        {
+          "outer_fold": 1,
+          "seed": 20261127,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 152.43018511796254,
+          "inference_seconds": 14.234461912987172,
+          "peak_vram_bytes": 5798625280
+        },
+        {
+          "outer_fold": 2,
+          "seed": 20261128,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 155.85222799099574,
+          "inference_seconds": 14.14864181401208,
+          "peak_vram_bytes": 5169479680
+        },
+        {
+          "outer_fold": 3,
+          "seed": 20261129,
+          "fit_authors": 1031,
+          "heldout_authors": 257,
+          "training_seconds": 154.80439325598127,
+          "inference_seconds": 15.170731924037682,
+          "peak_vram_bytes": 6056574976
+        },
+        {
+          "outer_fold": 4,
+          "seed": 20261130,
+          "fit_authors": 1031,
+          "heldout_authors": 257,
+          "training_seconds": 159.12878251700022,
+          "inference_seconds": 13.08018216698838,
+          "peak_vram_bytes": 4712300544
+        }
+      ]
+    },
+    {
+      "encoder": "luar",
+      "architecture": "mean_mlp",
+      "actual_original_five_fold_training_seconds": 78.85430640200502,
+      "actual_original_inference_seconds": 0.6228581710165599,
+      "conservative_remaining15_meta_scope_training_seconds": 236.56291920601507,
+      "original_outer_training_reusable_when_signatures_match": true,
+      "folds": [
+        {
+          "outer_fold": 0,
+          "seed": 20261126,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 17.124394899990875,
+          "inference_seconds": 0.12118208498577587,
+          "peak_vram_bytes": 3548381184
+        },
+        {
+          "outer_fold": 1,
+          "seed": 20261127,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 12.603617896995274,
+          "inference_seconds": 0.1211563029937679,
+          "peak_vram_bytes": 69206016
+        },
+        {
+          "outer_fold": 2,
+          "seed": 20261128,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 16.95251519899466,
+          "inference_seconds": 0.12020804500207305,
+          "peak_vram_bytes": 69206016
+        },
+        {
+          "outer_fold": 3,
+          "seed": 20261129,
+          "fit_authors": 1031,
+          "heldout_authors": 257,
+          "training_seconds": 14.152044695001678,
+          "inference_seconds": 0.12318542102002539,
+          "peak_vram_bytes": 69206016
+        },
+        {
+          "outer_fold": 4,
+          "seed": 20261130,
+          "fit_authors": 1031,
+          "heldout_authors": 257,
+          "training_seconds": 18.021733711022534,
+          "inference_seconds": 0.13712631701491773,
+          "peak_vram_bytes": 69206016
+        }
+      ]
+    },
+    {
+      "encoder": "luar",
+      "architecture": "shared",
+      "actual_original_five_fold_training_seconds": 680.4109716108796,
+      "actual_original_inference_seconds": 33.07369766403281,
+      "conservative_remaining15_meta_scope_training_seconds": 2041.232914832639,
+      "original_outer_training_reusable_when_signatures_match": true,
+      "folds": [
+        {
+          "outer_fold": 0,
+          "seed": 20261126,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 165.54951026198978,
+          "inference_seconds": 6.7960963810182875,
+          "peak_vram_bytes": 3495952384
+        },
+        {
+          "outer_fold": 1,
+          "seed": 20261127,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 115.7875819519395,
+          "inference_seconds": 6.588261043987586,
+          "peak_vram_bytes": 3896508416
+        },
+        {
+          "outer_fold": 2,
+          "seed": 20261128,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 141.64610356499907,
+          "inference_seconds": 6.535441123021883,
+          "peak_vram_bytes": 3959422976
+        },
+        {
+          "outer_fold": 3,
+          "seed": 20261129,
+          "fit_authors": 1031,
+          "heldout_authors": 257,
+          "training_seconds": 115.48614767598337,
+          "inference_seconds": 6.700477695980226,
+          "peak_vram_bytes": 4001366016
+        },
+        {
+          "outer_fold": 4,
+          "seed": 20261130,
+          "fit_authors": 1031,
+          "heldout_authors": 257,
+          "training_seconds": 141.94162815596792,
+          "inference_seconds": 6.453421420024824,
+          "peak_vram_bytes": 3428843520
+        }
+      ]
+    },
+    {
+      "encoder": "luar",
+      "architecture": "htsa",
+      "actual_original_five_fold_training_seconds": 650.3632442100352,
+      "actual_original_inference_seconds": 54.66165327602357,
+      "conservative_remaining15_meta_scope_training_seconds": 1951.0897326301056,
+      "original_outer_training_reusable_when_signatures_match": true,
+      "folds": [
+        {
+          "outer_fold": 0,
+          "seed": 20261126,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 143.53991598801804,
+          "inference_seconds": 10.622863684999174,
+          "peak_vram_bytes": 3500146688
+        },
+        {
+          "outer_fold": 1,
+          "seed": 20261127,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 115.67367077701783,
+          "inference_seconds": 10.842008972002077,
+          "peak_vram_bytes": 3900702720
+        },
+        {
+          "outer_fold": 2,
+          "seed": 20261128,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 138.12543311798072,
+          "inference_seconds": 10.855062698974507,
+          "peak_vram_bytes": 3965714432
+        },
+        {
+          "outer_fold": 3,
+          "seed": 20261129,
+          "fit_authors": 1031,
+          "heldout_authors": 257,
+          "training_seconds": 115.09457460402336,
+          "inference_seconds": 12.273472299028072,
+          "peak_vram_bytes": 4129292288
+        },
+        {
+          "outer_fold": 4,
+          "seed": 20261130,
+          "fit_authors": 1031,
+          "heldout_authors": 257,
+          "training_seconds": 137.92964972299524,
+          "inference_seconds": 10.068245621019742,
+          "peak_vram_bytes": 3145728000
+        }
+      ]
+    },
+    {
+      "encoder": "qwen3",
+      "architecture": "mean_mlp",
+      "actual_original_five_fold_training_seconds": 68.3865863790852,
+      "actual_original_inference_seconds": 0.6331512209872017,
+      "conservative_remaining15_meta_scope_training_seconds": 205.1597591372556,
+      "original_outer_training_reusable_when_signatures_match": true,
+      "folds": [
+        {
+          "outer_fold": 0,
+          "seed": 20261126,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 16.66467597601877,
+          "inference_seconds": 0.12369996699271724,
+          "peak_vram_bytes": 2011168768
+        },
+        {
+          "outer_fold": 1,
+          "seed": 20261127,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 11.641607163022854,
+          "inference_seconds": 0.12970440697972663,
+          "peak_vram_bytes": 71303168
+        },
+        {
+          "outer_fold": 2,
+          "seed": 20261128,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 15.59383035301289,
+          "inference_seconds": 0.12219687399920076,
+          "peak_vram_bytes": 71303168
+        },
+        {
+          "outer_fold": 3,
+          "seed": 20261129,
+          "fit_authors": 1031,
+          "heldout_authors": 257,
+          "training_seconds": 13.155369051004527,
+          "inference_seconds": 0.12759375001769513,
+          "peak_vram_bytes": 69206016
+        },
+        {
+          "outer_fold": 4,
+          "seed": 20261130,
+          "fit_authors": 1031,
+          "heldout_authors": 257,
+          "training_seconds": 11.33110383602616,
+          "inference_seconds": 0.12995622299786191,
+          "peak_vram_bytes": 71303168
+        }
+      ]
+    },
+    {
+      "encoder": "qwen3",
+      "architecture": "shared",
+      "actual_original_five_fold_training_seconds": 1313.9320718459494,
+      "actual_original_inference_seconds": 66.17431845101237,
+      "conservative_remaining15_meta_scope_training_seconds": 3941.796215537848,
+      "original_outer_training_reusable_when_signatures_match": true,
+      "folds": [
+        {
+          "outer_fold": 0,
+          "seed": 20261126,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 291.6354978480231,
+          "inference_seconds": 13.86618765698222,
+          "peak_vram_bytes": 7946108928
+        },
+        {
+          "outer_fold": 1,
+          "seed": 20261127,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 215.3654568779748,
+          "inference_seconds": 13.174596328026382,
+          "peak_vram_bytes": 8701083648
+        },
+        {
+          "outer_fold": 2,
+          "seed": 20261128,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 275.8394916249672,
+          "inference_seconds": 13.446851023996715,
+          "peak_vram_bytes": 8860467200
+        },
+        {
+          "outer_fold": 3,
+          "seed": 20261129,
+          "fit_authors": 1031,
+          "heldout_authors": 257,
+          "training_seconds": 272.9581084889942,
+          "inference_seconds": 12.912836818009964,
+          "peak_vram_bytes": 8795455488
+        },
+        {
+          "outer_fold": 4,
+          "seed": 20261130,
+          "fit_authors": 1031,
+          "heldout_authors": 257,
+          "training_seconds": 258.13351700599014,
+          "inference_seconds": 12.773846623997088,
+          "peak_vram_bytes": 7314866176
+        }
+      ]
+    },
+    {
+      "encoder": "qwen3",
+      "architecture": "htsa",
+      "actual_original_five_fold_training_seconds": 1088.677014449102,
+      "actual_original_inference_seconds": 87.59211703903566,
+      "conservative_remaining15_meta_scope_training_seconds": 3266.031043347306,
+      "original_outer_training_reusable_when_signatures_match": true,
+      "folds": [
+        {
+          "outer_fold": 0,
+          "seed": 20261126,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 241.88879334702506,
+          "inference_seconds": 17.617353100009495,
+          "peak_vram_bytes": 7526678528
+        },
+        {
+          "outer_fold": 1,
+          "seed": 20261127,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 189.07751386400196,
+          "inference_seconds": 17.36623713100562,
+          "peak_vram_bytes": 8376025088
+        },
+        {
+          "outer_fold": 2,
+          "seed": 20261128,
+          "fit_authors": 1030,
+          "heldout_authors": 258,
+          "training_seconds": 224.00812899800076,
+          "inference_seconds": 17.641531397021026,
+          "peak_vram_bytes": 8866758656
+        },
+        {
+          "outer_fold": 3,
+          "seed": 20261129,
+          "fit_authors": 1031,
+          "heldout_authors": 257,
+          "training_seconds": 215.97868997705518,
+          "inference_seconds": 18.695423629003926,
+          "peak_vram_bytes": 9049210880
+        },
+        {
+          "outer_fold": 4,
+          "seed": 20261130,
+          "fit_authors": 1031,
+          "heldout_authors": 257,
+          "training_seconds": 217.72388826301903,
+          "inference_seconds": 16.27157178199559,
+          "peak_vram_bytes": 6245318656
+        }
+      ]
+    }
+  ],
+  "original_panel_ids": [],
+  "same24_unlabelled_anchor_panel_in_all60_original_outer_results": false,
+  "anchors_are_inference_only_never_fit_or_selection_labels": true,
+  "original_GPU_contexts_have24anchors_not_anchorless_newadapter": true,
+  "no_context_alias_across_different_anchor_lists": true,
+  "estimated_remaining12_family_training_GPU_hours_upper_from_observed_scopes": 6.33604317789251,
+  "estimated_remaining_shared_htsa_only_GPU_hours_upper": 6.088562071821641,
+  "forecast_not_guaranteed_bound": true,
+  "new_regressor_fits": 0,
+  "new_model_or_encoder_inference": 0,
+  "test_labels_read": false
+}

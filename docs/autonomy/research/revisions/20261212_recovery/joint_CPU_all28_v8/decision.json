@@ -1,0 +1,12 @@
+{
+  "created": 1797107989.98869,
+  "scope": "prospective_all28CPU_joint92_not_full_finalhybrid",
+  "plan": "docs/autonomy/research/JOINT_CPU_ALL28_V8.md",
+  "plan_sha256": "f147eb208a5c0f02a41b19f9415469df431e25ead2af0ceb0b193366c96fcbdc",
+  "source_sha256": "ea8311b9801dc331020a33e6ee99826c47d01c3795ca7c619e1021490b91312e",
+  "branches": 28,
+  "procedures": 92,
+  "admission": "all predeclared CPU primitive families, not individual or external RMSE",
+  "budgets_or_scientific_protocol_changed": false,
+  "supervisor_changed": false
+}

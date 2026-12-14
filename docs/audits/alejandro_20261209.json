@@ -1,0 +1,1223 @@
+{
+  "review_date": "2026-12-09",
+  "workspace": "/home/lvcks/Documents/CUARTO/TECLIN/P5",
+  "source_root": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales",
+  "scope": "Read-only source review and artifact checks; no full experiment rerun or model download.",
+  "trait_order": [
+    "agreeableness",
+    "openness",
+    "conscientiousness",
+    "extraversion",
+    "neuroticism"
+  ],
+  "source_files": [
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/01_tfidf.csv",
+      "relative_path": "01_tfidf.csv",
+      "bytes": 39793,
+      "sha256": "886de31c194c60f3e763bd6b936d021b184a5bc921c833734acd72e08b990e1b"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/02_tfidf_estilo.csv",
+      "relative_path": "02_tfidf_estilo.csv",
+      "bytes": 42136,
+      "sha256": "20f71795ff5a5ae05a9ff3753798041cd439a014136ae97c6c000e63b1676a40"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/03_seleccion_balanceada.csv",
+      "relative_path": "03_seleccion_balanceada.csv",
+      "bytes": 44645,
+      "sha256": "bf138ea81017ae8417d4f73ebe6496af27c4352afe4b268ab3b2dffffc1efb0d"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/04_mbti.csv",
+      "relative_path": "04_mbti.csv",
+      "bytes": 39452,
+      "sha256": "6dbdc5be002133ba1e552a081cdf9224eaec79f2438080e0e1a76f0fe3da84f3"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/05_mbti_menciones.csv",
+      "relative_path": "05_mbti_menciones.csv",
+      "bytes": 42710,
+      "sha256": "63eba6fb71d7f3688cd93fb2eb7980826f9a77439e742582f868aa34c8c6918f"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/06_seleccion_1000.csv",
+      "relative_path": "06_seleccion_1000.csv",
+      "bytes": 42680,
+      "sha256": "c2346ffbfea8837f1bf36a2f87045d87878d0e5ffd8cb57806e68ea54bd39b7f"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/07_estilo_no_lineal.csv",
+      "relative_path": "07_estilo_no_lineal.csv",
+      "bytes": 43403,
+      "sha256": "f7aaac3fabc6497336ac82da764a4af8076abaf19464e35807c2b7f705c825d6"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/08_mezcla_arboles.csv",
+      "relative_path": "08_mezcla_arboles.csv",
+      "bytes": 42686,
+      "sha256": "d65d2a5af179fbc7342890db86ef9cbcec62d806836330966e5080396dca90f4"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/09_mbti_predicho.csv",
+      "relative_path": "09_mbti_predicho.csv",
+      "bytes": 42425,
+      "sha256": "b9e137cfe3d6e71f7691bd49c0abfcf8b66dca7e484b2b4a650549a5eea9beff"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/10_posts_autodescriptivos.csv",
+      "relative_path": "10_posts_autodescriptivos.csv",
+      "bytes": 45288,
+      "sha256": "9f6141d9906b7d7ee85d980f305291952fb3ff2d400df0ae83dc81c346c6d318"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/11_embeddings_bge.csv",
+      "relative_path": "11_embeddings_bge.csv",
+      "bytes": 42707,
+      "sha256": "6bbd1eac6593d7d7d0ea177d68249684ac7c3f652df81ead1ed403c8b894dfeb"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/12_autodescripciones.csv",
+      "relative_path": "12_autodescripciones.csv",
+      "bytes": 43646,
+      "sha256": "3a3b5288dd3f43b9acf8f4ce55c28bca2cdba52191767f297bdd1b1d3e835af4"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/1_kernels.py",
+      "relative_path": "1_kernels.py",
+      "bytes": 3824,
+      "sha256": "cc18d1d7f9aadad8c7fa9a7f538fdc04b4372c7c270f7c97ced9f2d06d40d26d"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/2_variantes.py",
+      "relative_path": "2_variantes.py",
+      "bytes": 12343,
+      "sha256": "ddd311df466a0e66fe5f1c7e1eaaf8ef4a658159945be55d7724a797e5d8c956"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/3_embeddings.py",
+      "relative_path": "3_embeddings.py",
+      "bytes": 2493,
+      "sha256": "49324c1d7d7837d9c68e446e8fc2eaad56f3b1d77d195b8ac0666f80ee7d609b"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/4_autodescripciones.py",
+      "relative_path": "4_autodescripciones.py",
+      "bytes": 3832,
+      "sha256": "9309e76fae75dc85476bb6fd476bb7c2e5833e2518909a1a7025269864aa03e2"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/5_menciones_y_autodescriptivos.py",
+      "relative_path": "5_menciones_y_autodescriptivos.py",
+      "bytes": 3404,
+      "sha256": "1961a41e7edf674b12acac06ad6ea73a53cf7c31278b52faf5d6e25dd1a61b39"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/README.md",
+      "relative_path": "README.md",
+      "bytes": 6885,
+      "sha256": "c5935dfb9bc4d85b386bc8ad5aa87afa5702e9bf868288b90d88d07be8432042"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/1_kernels.log",
+      "relative_path": "cache/1_kernels.log",
+      "bytes": 496,
+      "sha256": "666e26af7f9dc9d4ad1652a3ede3b05ec62ba94a13bde3ef7c7356f38f79185f"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/2_variantes.log",
+      "relative_path": "cache/2_variantes.log",
+      "bytes": 1369,
+      "sha256": "315954066d3b3767ce1e2ab7ab82a430917a026ac08401daedd3d2dfcbe761b8"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/3_embeddings.log",
+      "relative_path": "cache/3_embeddings.log",
+      "bytes": 2482,
+      "sha256": "5dd7bd99d2211ac29c9c4ba2b15ff57376453ae882e68385337eefbd4a40473d"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/4_autodesc.log",
+      "relative_path": "cache/4_autodesc.log",
+      "bytes": 1694,
+      "sha256": "3bc81068c422f5a2dd248df3e3a0d8be99ffcfbe3d65bbf87a61242084955ae5"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/5_menciones.log",
+      "relative_path": "cache/5_menciones.log",
+      "bytes": 874,
+      "sha256": "dfc4c7197f607b03d89ca2a8f35ac1b8f257623fc02edf14f427bf79399c8140"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/5_mezcla.log",
+      "relative_path": "cache/5_mezcla.log",
+      "bytes": 1278,
+      "sha256": "6faa807bbb907597a2b2b61a4616332a08f0a672ab6682541b703e54e2cc3177"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kc_bal1000.npy",
+      "relative_path": "cache/Kc_bal1000.npy",
+      "bytes": 20762696,
+      "sha256": "bc3649b4dd9781be6cbffa71583754d8ec337cf5b7b272c4971030931785dd8f"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kc_bal2000.npy",
+      "relative_path": "cache/Kc_bal2000.npy",
+      "bytes": 20762696,
+      "sha256": "1c5a434d54abca7c92afc5010b492ff1eb01504795c86a1e4fc301613ff63289"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kc_bal3000.npy",
+      "relative_path": "cache/Kc_bal3000.npy",
+      "bytes": 20762696,
+      "sha256": "618b15be1734cc0329a4b8c7ae67e602c9b2bc3c40f12533a6140558155ab5a7"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kc_rasgo_agreeableness.npy",
+      "relative_path": "cache/Kc_rasgo_agreeableness.npy",
+      "bytes": 20762696,
+      "sha256": "5abc672bdafe3c464c91eead2722044dcc5f1b2e92ec076fe8011dc5bd43726f"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kc_rasgo_conscientiousness.npy",
+      "relative_path": "cache/Kc_rasgo_conscientiousness.npy",
+      "bytes": 20762696,
+      "sha256": "8a901c5a5ec89a47204c1fda1c72de6e15c0760c6fab449713f2e09c958afb22"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kc_rasgo_extraversion.npy",
+      "relative_path": "cache/Kc_rasgo_extraversion.npy",
+      "bytes": 20762696,
+      "sha256": "a3ef39dc2885517b8a60e53cb51567ce9537ac44ab7d12ad03f34b868838af91"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kc_rasgo_neuroticism.npy",
+      "relative_path": "cache/Kc_rasgo_neuroticism.npy",
+      "bytes": 20762696,
+      "sha256": "4b4e19640b8273cb141009ee6518cbb1921c64814378b787b989cb11aab36cbc"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kc_rasgo_openness.npy",
+      "relative_path": "cache/Kc_rasgo_openness.npy",
+      "bytes": 20762696,
+      "sha256": "2f0907394b65903615ea627d232dca2da4cff504dc8c01ba446d27fa3396b9ef"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kc_self.npy",
+      "relative_path": "cache/Kc_self.npy",
+      "bytes": 20762696,
+      "sha256": "cecdf7adf6a112b055a984a06d621e01818e97a27dbf140bbe28d63a05024c5f"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kc_todos.npy",
+      "relative_path": "cache/Kc_todos.npy",
+      "bytes": 20762696,
+      "sha256": "d6e7afa7b64cbd2c9a35ea103f6134e2e4e9185efeb283ef0cd53862ba556638"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kp_bal1000.npy",
+      "relative_path": "cache/Kp_bal1000.npy",
+      "bytes": 20762696,
+      "sha256": "45b69afdb93116c84b6fa2e50ef2e8e732ebbe97509c148482de82465e78bb52"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kp_bal2000.npy",
+      "relative_path": "cache/Kp_bal2000.npy",
+      "bytes": 20762696,
+      "sha256": "f3245b33eb4506a9f464565137e2e06771adb2f59f00a78268bdbbfaa37dc560"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kp_bal3000.npy",
+      "relative_path": "cache/Kp_bal3000.npy",
+      "bytes": 20762696,
+      "sha256": "522993b4dae877265f62fa406b341a4437e32e45c4d9eb01c820663f54dc4ac8"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kp_rasgo_agreeableness.npy",
+      "relative_path": "cache/Kp_rasgo_agreeableness.npy",
+      "bytes": 20762696,
+      "sha256": "c92a2fdee0e321d0415262f70495d38c6c19496b8eacb1799a7a949ab0c0e83c"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kp_rasgo_conscientiousness.npy",
+      "relative_path": "cache/Kp_rasgo_conscientiousness.npy",
+      "bytes": 20762696,
+      "sha256": "c0631ebaac8e2d8d89d614fab32773e4dbc0a086cd12c33d6e4350b4b40b2cef"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kp_rasgo_extraversion.npy",
+      "relative_path": "cache/Kp_rasgo_extraversion.npy",
+      "bytes": 20762696,
+      "sha256": "912bb6cc1ed6521ffa721319abcc6ca6e1300b956fcbe5e27856663f162a5911"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kp_rasgo_neuroticism.npy",
+      "relative_path": "cache/Kp_rasgo_neuroticism.npy",
+      "bytes": 20762696,
+      "sha256": "ca51a600c14e57839ecbcd10cb251e25480473112a02edcdb3faff79bb5c5c35"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kp_rasgo_openness.npy",
+      "relative_path": "cache/Kp_rasgo_openness.npy",
+      "bytes": 20762696,
+      "sha256": "a553ab149f4fb3f08f35b0044e9b88b856773a7211038359e99d2245d526761b"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kp_self.npy",
+      "relative_path": "cache/Kp_self.npy",
+      "bytes": 20762696,
+      "sha256": "25083df8b8617cd1db7f52255b146e3e07e049d747ef34070e4e9d18a89ade8c"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kp_todos.npy",
+      "relative_path": "cache/Kp_todos.npy",
+      "bytes": 20762696,
+      "sha256": "e39e39d272c7d2c0e778255dd4df8a3a66d15d268d411dd06efde19235c1b5d6"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/autodesc.npz",
+      "relative_path": "cache/autodesc.npz",
+      "bytes": 207604,
+      "sha256": "545373d4a92f4184b8f993f926deffdb238b514234f92c2fdda1926937d809b2"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/csv_anteriores/01_tfidf.csv",
+      "relative_path": "cache/csv_anteriores/01_tfidf.csv",
+      "bytes": 39849,
+      "sha256": "05743afab237e02f033a6a7b9980ca663604693fa118dd8743d73f1a05a6796c"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/csv_anteriores/02_tfidf_estilo.csv",
+      "relative_path": "cache/csv_anteriores/02_tfidf_estilo.csv",
+      "bytes": 42077,
+      "sha256": "885927e5cdbe80a54e31b21dc89e2393c6589d3c4a958ab6830bb701d8e07f53"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/csv_anteriores/03_seleccion_balanceada.csv",
+      "relative_path": "cache/csv_anteriores/03_seleccion_balanceada.csv",
+      "bytes": 44692,
+      "sha256": "b477df703439ac4d40cf5fc99768c870dd6a0a224eb536f1d6be95ac2e6adf8b"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/csv_anteriores/04_mbti.csv",
+      "relative_path": "cache/csv_anteriores/04_mbti.csv",
+      "bytes": 39487,
+      "sha256": "e8f6ddf10b6fdb481dfd3c48d55d4f473866265e7a3c4ae4aba2136475e992b8"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/csv_anteriores/05_seleccion_1000.csv",
+      "relative_path": "cache/csv_anteriores/05_seleccion_1000.csv",
+      "bytes": 42765,
+      "sha256": "67998157bf9b942248d51491cf7d5ecaee2fa7d7632f078040fa402dd52365ba"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/csv_anteriores/06_estilo_no_lineal.csv",
+      "relative_path": "cache/csv_anteriores/06_estilo_no_lineal.csv",
+      "bytes": 43340,
+      "sha256": "32c45de671e348b5deee441d199338a968ac021b05dbb4fab6fa9cce2c8317f3"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/csv_anteriores/07_mezcla_arboles.csv",
+      "relative_path": "cache/csv_anteriores/07_mezcla_arboles.csv",
+      "bytes": 42731,
+      "sha256": "bf106ef1e5cf7df58743a0adb82cc7130c6e058e6ac23ebff1a3d644bfbb0e9f"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/csv_anteriores/08_mbti_predicho.csv",
+      "relative_path": "cache/csv_anteriores/08_mbti_predicho.csv",
+      "bytes": 42393,
+      "sha256": "54f3658085de3667982d52da0393e30d34af126fb9dd4f6a1cc4743e58051e4a"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/csv_anteriores/09_sbert.csv",
+      "relative_path": "cache/csv_anteriores/09_sbert.csv",
+      "bytes": 39818,
+      "sha256": "85cfe7622b524b4b53885486086b7bbbe92518c3d53c0c8d5e68f94d25643a87"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/csv_anteriores/10_posts_autodescriptivos.csv",
+      "relative_path": "cache/csv_anteriores/10_posts_autodescriptivos.csv",
+      "bytes": 45260,
+      "sha256": "d9bce3139d7df5ecfc5b0c8c4c6d22bac75f6e43bd2b89e6c9945a72bcb86758"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/csv_anteriores/11_embeddings_bge.csv",
+      "relative_path": "cache/csv_anteriores/11_embeddings_bge.csv",
+      "bytes": 42710,
+      "sha256": "76a8acb159a1c76c891254695f2bd47198478b2b65e8cecd00fe84d2a3f15e15"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/csv_anteriores/evolucion.csv",
+      "relative_path": "cache/csv_anteriores/evolucion.csv",
+      "bytes": 1955,
+      "sha256": "61baea1331be89790123f109fc6fab20860edc16c467d07c295b55883bf2d955"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/csv_anteriores2/01_tfidf.csv",
+      "relative_path": "cache/csv_anteriores2/01_tfidf.csv",
+      "bytes": 39849,
+      "sha256": "05743afab237e02f033a6a7b9980ca663604693fa118dd8743d73f1a05a6796c"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/csv_anteriores2/02_tfidf_estilo.csv",
+      "relative_path": "cache/csv_anteriores2/02_tfidf_estilo.csv",
+      "bytes": 42077,
+      "sha256": "885927e5cdbe80a54e31b21dc89e2393c6589d3c4a958ab6830bb701d8e07f53"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/csv_anteriores2/03_seleccion_balanceada.csv",
+      "relative_path": "cache/csv_anteriores2/03_seleccion_balanceada.csv",
+      "bytes": 44692,
+      "sha256": "b477df703439ac4d40cf5fc99768c870dd6a0a224eb536f1d6be95ac2e6adf8b"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/csv_anteriores2/04_mbti.csv",
+      "relative_path": "cache/csv_anteriores2/04_mbti.csv",
+      "bytes": 39487,
+      "sha256": "e8f6ddf10b6fdb481dfd3c48d55d4f473866265e7a3c4ae4aba2136475e992b8"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/csv_anteriores2/05_seleccion_1000.csv",
+      "relative_path": "cache/csv_anteriores2/05_seleccion_1000.csv",
+      "bytes": 42765,
+      "sha256": "67998157bf9b942248d51491cf7d5ecaee2fa7d7632f078040fa402dd52365ba"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/csv_anteriores2/06_estilo_no_lineal.csv",
+      "relative_path": "cache/csv_anteriores2/06_estilo_no_lineal.csv",
+      "bytes": 43340,
+      "sha256": "32c45de671e348b5deee441d199338a968ac021b05dbb4fab6fa9cce2c8317f3"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/csv_anteriores2/07_mezcla_arboles.csv",
+      "relative_path": "cache/csv_anteriores2/07_mezcla_arboles.csv",
+      "bytes": 42731,
+      "sha256": "bf106ef1e5cf7df58743a0adb82cc7130c6e058e6ac23ebff1a3d644bfbb0e9f"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/csv_anteriores2/08_mbti_predicho.csv",
+      "relative_path": "cache/csv_anteriores2/08_mbti_predicho.csv",
+      "bytes": 42389,
+      "sha256": "d37757233cb43935ced599dc2578a0dfda41b06c571e86a82628f21dc32ace87"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/csv_anteriores2/09_sbert.csv",
+      "relative_path": "cache/csv_anteriores2/09_sbert.csv",
+      "bytes": 39810,
+      "sha256": "c2c10a6fdb14e6fd8f854424621f4c1c16f9d81ab929a4a85f9db54d32fd84ba"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/csv_anteriores2/10_posts_autodescriptivos.csv",
+      "relative_path": "cache/csv_anteriores2/10_posts_autodescriptivos.csv",
+      "bytes": 45259,
+      "sha256": "84d1ceeff0bb73896aa8b43e38e92fe439912a7c353295e0ea84229b73cdc914"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/csv_anteriores2/11_embeddings_bge.csv",
+      "relative_path": "cache/csv_anteriores2/11_embeddings_bge.csv",
+      "bytes": 42651,
+      "sha256": "a190f12d8679ffc57ff6209851ffc2352a6b4cca5e97e7c1b64190bf44a92aa1"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/csv_anteriores2/12_mbti_todas_menciones.csv",
+      "relative_path": "cache/csv_anteriores2/12_mbti_todas_menciones.csv",
+      "bytes": 44617,
+      "sha256": "bbcd26de493fe9f070d615f3677a8d4938ca19333a1364323fc7296eddb7ed44"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/csv_anteriores2/13_autodescripciones.csv",
+      "relative_path": "cache/csv_anteriores2/13_autodescripciones.csv",
+      "bytes": 43677,
+      "sha256": "97a4c6ffaa136aa51264560330550e895aea4763dd96694ba4189a692256f48e"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/csv_anteriores2/evolucion.csv",
+      "relative_path": "cache/csv_anteriores2/evolucion.csv",
+      "bytes": 2273,
+      "sha256": "df9bbf1077b36c2f7ebbae90dcd5e3c83ecce0f808f507796ca7b7c29b1a1e14"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/descartado/2_variantes_antes_de_reordenar.py",
+      "relative_path": "cache/descartado/2_variantes_antes_de_reordenar.py",
+      "bytes": 11849,
+      "sha256": "c39ee25ac3cb1f3a6754f6b325130d55557dcc1fbdadc1a9593fcd56aa35928d"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/descartado/5_mezcla_con_v25.py",
+      "relative_path": "cache/descartado/5_mezcla_con_v25.py",
+      "bytes": 3424,
+      "sha256": "2db37ae4aa2f8bab1ab0d64e778e8da7533775a481bead70308fd506a29e28ff"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/emb_bge.npy",
+      "relative_path": "cache/emb_bge.npy",
+      "bytes": 9898112,
+      "sha256": "5b0ab0c2af5883968a275cfcbc5ed31e21967a66091c8633251535a79093b61f"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/estilo.npy",
+      "relative_path": "cache/estilo.npy",
+      "bytes": 1095608,
+      "sha256": "266bdd64f910d63d138d1b623986259e3ebe2ac40cb58b9c199a22808d81c024"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/final_K.npy",
+      "relative_path": "cache/final_K.npy",
+      "bytes": 20762696,
+      "sha256": "949f5494d976b0850fa4e5111f28ce0ee038e0fd2a90ae35e3f8b802a073f61c"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/final_estado.npz",
+      "relative_path": "cache/final_estado.npz",
+      "bytes": 168462,
+      "sha256": "7a0bc64ec4c8a5b3363a0ef014cfa40f5ade61cbfa71b03a777375c5e3aac168"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/mbti.npy",
+      "relative_path": "cache/mbti.npy",
+      "bytes": 51680,
+      "sha256": "d48213117a763912091115bc423709301c5dc582f21b790fdcc29cd786443c3a"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/mbti_menciones.npy",
+      "relative_path": "cache/mbti_menciones.npy",
+      "bytes": 64568,
+      "sha256": "97d7facb526210f66fab521b17ba2a311d3e5feec58eb0f050eeb088fc452056"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/oof_auto.npz",
+      "relative_path": "cache/oof_auto.npz",
+      "bytes": 309856,
+      "sha256": "01ba6318e8d8a6b457d2f9a0b8c03b3b623626f15d13bfe6adca26975d4f3564"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/oof_mezcla.npz",
+      "relative_path": "cache/oof_mezcla.npz",
+      "bytes": 336186,
+      "sha256": "80a236c9bcabbf4ddae17ee31dc313a70da5b71c5472674a760ed39f423dfc6c"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/evolucion.csv",
+      "relative_path": "evolucion.csv",
+      "bytes": 2140,
+      "sha256": "cd649abdc1e512667b4e53c4aa0e877fec6e75cf4ba7ec8ac80c6f29291e8026"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/notebooks/01_tfidf.ipynb",
+      "relative_path": "notebooks/01_tfidf.ipynb",
+      "bytes": 6280,
+      "sha256": "05644595779853165a7843a7f2b220ce96becf91fc64f7a7b57d1777446be5cf"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/notebooks/02_tfidf_estilo.ipynb",
+      "relative_path": "notebooks/02_tfidf_estilo.ipynb",
+      "bytes": 6817,
+      "sha256": "3c5d475b9106c3644f6c8e9854896d82b67424ab313ac600a0cc20ed57c526c9"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/notebooks/03_seleccion_balanceada.ipynb",
+      "relative_path": "notebooks/03_seleccion_balanceada.ipynb",
+      "bytes": 7023,
+      "sha256": "0d2460193a9705356afce21534aff02cad12fd07f6356ce2611ad71b355bb599"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/notebooks/04_mbti.ipynb",
+      "relative_path": "notebooks/04_mbti.ipynb",
+      "bytes": 6796,
+      "sha256": "450cc9a2c0db594b6edee9fbbfea6fef67f55d3428c984a09eb384802c891340"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/notebooks/05_mbti_menciones.ipynb",
+      "relative_path": "notebooks/05_mbti_menciones.ipynb",
+      "bytes": 6953,
+      "sha256": "0d750e00a7e0c8b122a3e6ae003a18301e68940a6281ebb7a1fb541c0aad18ab"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/notebooks/06_seleccion_1000.ipynb",
+      "relative_path": "notebooks/06_seleccion_1000.ipynb",
+      "bytes": 6870,
+      "sha256": "bbc17eb55854af7dfe3a91cf914477e7a1f9241c22ffe82a0d5448b9e754037d"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/notebooks/07_estilo_no_lineal.ipynb",
+      "relative_path": "notebooks/07_estilo_no_lineal.ipynb",
+      "bytes": 6939,
+      "sha256": "fbb48ad36e3cba087447a51f3c0ffe99d18fa263fafd11eb84a6f8a4c390d311"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/notebooks/08_mezcla_arboles.ipynb",
+      "relative_path": "notebooks/08_mezcla_arboles.ipynb",
+      "bytes": 6958,
+      "sha256": "2eaaf3b2a292f3bcd6a949af3e48e65f4a1e91316817f9657c369616f8f5953c"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/notebooks/09_mbti_predicho.ipynb",
+      "relative_path": "notebooks/09_mbti_predicho.ipynb",
+      "bytes": 6994,
+      "sha256": "72f5657ddfe9b13ae033b685ae47fddf90f293aede11526243d2d023489b0b25"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/notebooks/10_posts_autodescriptivos.ipynb",
+      "relative_path": "notebooks/10_posts_autodescriptivos.ipynb",
+      "bytes": 7155,
+      "sha256": "4bb79a8cfa34de1d663fec465df02eec89ddcee197c165c9e30e9375b98af8e3"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/notebooks/11_embeddings_bge.ipynb",
+      "relative_path": "notebooks/11_embeddings_bge.ipynb",
+      "bytes": 7055,
+      "sha256": "7434379ab5b0de28661c36afd53f89aa56f03bcd34a8f837c1e288799abb6b7e"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/notebooks/12_autodescripciones.ipynb",
+      "relative_path": "notebooks/12_autodescripciones.ipynb",
+      "bytes": 7205,
+      "sha256": "0abc1f80908f047d35a5ebe167322a19f1381c85d126e445c3d9b6e1747814fb"
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/notebooks/comun.py",
+      "relative_path": "notebooks/comun.py",
+      "bytes": 6395,
+      "sha256": "6cce2d8c054d167f3bf9bbcc5386e321d14fa115d18a1f23529214fc66b89bcd"
+    }
+  ],
+  "archive": {
+    "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales.zip",
+    "sha256": "888430a7c544a4525d893428977b1cc7963b8ed5d3fd8583fd981d023e5b9d7e",
+    "entries": 101,
+    "missing_dependency_basenames": [
+      "estilo.py",
+      "seleccion.py",
+      "posts_counts_orig.csv",
+      "authors_train.csv",
+      "authors_test.csv",
+      "posts_v2.csv"
+    ]
+  },
+  "array_checks": [
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kc_bal1000.npy",
+      "shape": [
+        1611,
+        1611
+      ],
+      "dtype": "float64",
+      "finite": true,
+      "min": 0.0,
+      "max": 1.0000000000000537
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kc_bal2000.npy",
+      "shape": [
+        1611,
+        1611
+      ],
+      "dtype": "float64",
+      "finite": true,
+      "min": 0.0,
+      "max": 1.000000000000167
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kc_bal3000.npy",
+      "shape": [
+        1611,
+        1611
+      ],
+      "dtype": "float64",
+      "finite": true,
+      "min": 0.0,
+      "max": 1.000000000000134
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kc_rasgo_agreeableness.npy",
+      "shape": [
+        1611,
+        1611
+      ],
+      "dtype": "float64",
+      "finite": true,
+      "min": 0.0,
+      "max": 1.0000000000001326
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kc_rasgo_conscientiousness.npy",
+      "shape": [
+        1611,
+        1611
+      ],
+      "dtype": "float64",
+      "finite": true,
+      "min": 0.0,
+      "max": 1.0000000000000926
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kc_rasgo_extraversion.npy",
+      "shape": [
+        1611,
+        1611
+      ],
+      "dtype": "float64",
+      "finite": true,
+      "min": 0.0,
+      "max": 1.0000000000000935
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kc_rasgo_neuroticism.npy",
+      "shape": [
+        1611,
+        1611
+      ],
+      "dtype": "float64",
+      "finite": true,
+      "min": 0.0,
+      "max": 1.0000000000000646
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kc_rasgo_openness.npy",
+      "shape": [
+        1611,
+        1611
+      ],
+      "dtype": "float64",
+      "finite": true,
+      "min": 0.0,
+      "max": 1.0000000000001377
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kc_self.npy",
+      "shape": [
+        1611,
+        1611
+      ],
+      "dtype": "float64",
+      "finite": true,
+      "min": 0.0,
+      "max": 1.0000522136688232
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kc_todos.npy",
+      "shape": [
+        1611,
+        1611
+      ],
+      "dtype": "float64",
+      "finite": true,
+      "min": 0.0,
+      "max": 1.0000000000001974
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kp_bal1000.npy",
+      "shape": [
+        1611,
+        1611
+      ],
+      "dtype": "float64",
+      "finite": true,
+      "min": 0.0,
+      "max": 1.0000000000000997
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kp_bal2000.npy",
+      "shape": [
+        1611,
+        1611
+      ],
+      "dtype": "float64",
+      "finite": true,
+      "min": 0.0,
+      "max": 1.0000000000000666
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kp_bal3000.npy",
+      "shape": [
+        1611,
+        1611
+      ],
+      "dtype": "float64",
+      "finite": true,
+      "min": 0.0,
+      "max": 1.0000000000000882
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kp_rasgo_agreeableness.npy",
+      "shape": [
+        1611,
+        1611
+      ],
+      "dtype": "float64",
+      "finite": true,
+      "min": 0.0,
+      "max": 1.0000000000000784
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kp_rasgo_conscientiousness.npy",
+      "shape": [
+        1611,
+        1611
+      ],
+      "dtype": "float64",
+      "finite": true,
+      "min": 0.0,
+      "max": 1.000000000000071
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kp_rasgo_extraversion.npy",
+      "shape": [
+        1611,
+        1611
+      ],
+      "dtype": "float64",
+      "finite": true,
+      "min": 0.0,
+      "max": 1.0000000000000762
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kp_rasgo_neuroticism.npy",
+      "shape": [
+        1611,
+        1611
+      ],
+      "dtype": "float64",
+      "finite": true,
+      "min": 0.0,
+      "max": 1.0000000000001108
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kp_rasgo_openness.npy",
+      "shape": [
+        1611,
+        1611
+      ],
+      "dtype": "float64",
+      "finite": true,
+      "min": 0.0,
+      "max": 1.0000000000000755
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kp_self.npy",
+      "shape": [
+        1611,
+        1611
+      ],
+      "dtype": "float64",
+      "finite": true,
+      "min": 0.0,
+      "max": 1.00010085105896
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/Kp_todos.npy",
+      "shape": [
+        1611,
+        1611
+      ],
+      "dtype": "float64",
+      "finite": true,
+      "min": 0.0,
+      "max": 1.0000000000001474
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/emb_bge.npy",
+      "shape": [
+        1611,
+        1536
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min": -0.3057466745376587,
+      "max": 0.1330713927745819
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/estilo.npy",
+      "shape": [
+        1611,
+        85
+      ],
+      "dtype": "float64",
+      "finite": true,
+      "min": -6.328734642638726,
+      "max": 29.545284845390164
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/final_K.npy",
+      "shape": [
+        1611,
+        1611
+      ],
+      "dtype": "float64",
+      "finite": true,
+      "min": -0.06338875594879707,
+      "max": 3.3289634710352844
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/mbti.npy",
+      "shape": [
+        1611,
+        4
+      ],
+      "dtype": "float64",
+      "finite": true,
+      "min": -0.975609756097561,
+      "max": 0.9920634920634921
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/cache/mbti_menciones.npy",
+      "shape": [
+        1611,
+        5
+      ],
+      "dtype": "float64",
+      "finite": true,
+      "min": -1.0,
+      "max": 1.0
+    }
+  ],
+  "final_predictions": {
+    "shape": [
+      3,
+      5,
+      1288
+    ],
+    "alpha": 0.3,
+    "ridge_fraction": 0.9,
+    "rmse_mean": 27.929379188417126,
+    "rmse_mean_per_seed": [
+      27.904114486647774,
+      27.97285908279024,
+      27.911163995813382
+    ],
+    "rmse_traits_mean_over_seeds": {
+      "agreeableness": 28.757551202098824,
+      "openness": 26.573668305543524,
+      "conscientiousness": 28.08261670028168,
+      "extraversion": 26.000203389335578,
+      "neuroticism": 30.23285634482605
+    },
+    "rmse_global_per_seed": [
+      27.94769430874672,
+      28.01644519073709,
+      27.953142041037083
+    ],
+    "rmse_global_mean_over_seeds": 27.97242718017363,
+    "seed_rmse_mean_sample_sd": 0.037819304672236674,
+    "test_vs_csv_max_absolute_difference": 5.44337813082052e-05,
+    "missing_label_predictions_are_zero_placeholders": true,
+    "not_a_score_for_averaged_seed_predictions": true
+  },
+  "csv_checks": [
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/01_tfidf.csv",
+      "rows": 323,
+      "test_usernames_equal_current_order": true,
+      "predictions_finite": true
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/02_tfidf_estilo.csv",
+      "rows": 323,
+      "test_usernames_equal_current_order": true,
+      "predictions_finite": true
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/03_seleccion_balanceada.csv",
+      "rows": 323,
+      "test_usernames_equal_current_order": true,
+      "predictions_finite": true
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/04_mbti.csv",
+      "rows": 323,
+      "test_usernames_equal_current_order": true,
+      "predictions_finite": true
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/05_mbti_menciones.csv",
+      "rows": 323,
+      "test_usernames_equal_current_order": true,
+      "predictions_finite": true
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/06_seleccion_1000.csv",
+      "rows": 323,
+      "test_usernames_equal_current_order": true,
+      "predictions_finite": true
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/07_estilo_no_lineal.csv",
+      "rows": 323,
+      "test_usernames_equal_current_order": true,
+      "predictions_finite": true
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/08_mezcla_arboles.csv",
+      "rows": 323,
+      "test_usernames_equal_current_order": true,
+      "predictions_finite": true
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/09_mbti_predicho.csv",
+      "rows": 323,
+      "test_usernames_equal_current_order": true,
+      "predictions_finite": true
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/10_posts_autodescriptivos.csv",
+      "rows": 323,
+      "test_usernames_equal_current_order": true,
+      "predictions_finite": true
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/11_embeddings_bge.csv",
+      "rows": 323,
+      "test_usernames_equal_current_order": true,
+      "predictions_finite": true
+    },
+    {
+      "path": "/home/lvcks/Documents/CUARTO/TECLIN/p5-alejandro/variantes_finales/variantes_finales/12_autodescripciones.csv",
+      "rows": 323,
+      "test_usernames_equal_current_order": true,
+      "predictions_finite": true
+    }
+  ],
+  "mbti": {
+    "declared_train_coverage": 0.3268633540372671,
+    "declared_test_coverage": 0.29411764705882354,
+    "mention_train_coverage_four_axes": 0.41770186335403725
+  },
+  "folds": {
+    "seeds": [
+      42,
+      7,
+      123
+    ],
+    "n_folds": 5,
+    "traitwise_masks_before_KFold": true,
+    "mismatches_to_agreeableness_seed42": {
+      "agreeableness": 0,
+      "openness": 913,
+      "conscientiousness": 374,
+      "extraversion": 820,
+      "neuroticism": 900
+    }
+  },
+  "kernel_ridge_synthetic_check": {
+    "seed": 413,
+    "shape": [
+      36,
+      12
+    ],
+    "train_rows": 24,
+    "alpha": 0.3,
+    "max_absolute_prediction_difference": 2.708944180085382e-14
+  },
+  "autodescriptions": {
+    "shape": [
+      1611,
+      15
+    ],
+    "normalization_in_model": "log1p(count) and indicator(count>0), not frequency per post",
+    "log_count_vs_log_total_posts_correlations_train": {
+      "ansiedad": 0.3280407201088392,
+      "depresion": 0.3523450946643507,
+      "diagnostico": 0.2297462515488314,
+      "terapia": 0.2845392911617881,
+      "trastorno": 0.26592692590871986,
+      "emocion_neg": 0.6180452739723198,
+      "emocion_pos": 0.674796633586794,
+      "extro_si": 0.18950192503587643,
+      "extro_no": 0.3332061109170127,
+      "resp_si": 0.24823076497753677,
+      "resp_no": 0.3654846688025646,
+      "amab_si": 0.49379075437997916,
+      "amab_no": 0.36669937234500294,
+      "apert_si": 0.5915570502614211,
+      "apert_no": 0.2709318044953501
+    }
+  },
+  "corpus": {
+    "current_raw_posts_by_split": {
+      "train": 2589237,
+      "test": 536121
+    },
+    "raw_empty_posts_by_split": {
+      "train": 48,
+      "test": 5
+    },
+    "raw_nonempty_posts_by_split": {
+      "train": 2589189,
+      "test": 536116
+    },
+    "raw_empty_reason_in_v2_audit": {
+      "empty_text": 34,
+      "duplicate_within_author": 19
+    },
+    "alejandro_nonempty_total_from_log": 3125305,
+    "alejandro_split_counts_status": "inferred from current raw corpus and published empty-only filter; source raw file absent from delivered archive",
+    "v2_summary": {
+      "rule_version": 2,
+      "removed_rules_since_v1": [
+        "inventory_mention",
+        "personality_assessment_mention"
+      ],
+      "input_files": [
+        {
+          "file": "/home/lvcks/Documents/CUARTO/TECLIN/P5/data/posts_v2.csv",
+          "bytes": 724187725,
+          "sha256": "3b6133f094f1aef12cb7442e41afc02047d0e37b937a21da7428bed30a661ae0"
+        },
+        {
+          "file": "/home/lvcks/Documents/CUARTO/TECLIN/P5/data/authors_train.csv",
+          "bytes": 46431,
+          "sha256": "09c51e88ce97faf16e763d7655bf2ec7a06a3e4921a9bdf7c7f43a4e24777389"
+        },
+        {
+          "file": "/home/lvcks/Documents/CUARTO/TECLIN/P5/data/authors_test.csv",
+          "bytes": 5512,
+          "sha256": "460687ee5ec84ab763636a0a347150f4edc95f2cde17894d7557dbd1341eb715"
+        }
+      ],
+      "input_posts": 3125358,
+      "clean_posts": 2814312,
+      "excluded_posts": 311046,
+      "exclusions_by_reason": {
+        "duplicate_within_author": 306853,
+        "trait_mention": 3284,
+        "assessment_result_url": 129,
+        "big_five_mention": 746,
+        "empty_text": 34
+      },
+      "normalization": {
+        "posts_with_urls": 149247,
+        "posts_with_mentions": 23793,
+        "url_replacements": 221440,
+        "mention_replacements": 28933
+      },
+      "by_split": {
+        "train": {
+          "authors": 1288,
+          "input_posts": 2589237,
+          "clean_posts": 2337160,
+          "authors_without_input_posts": 29,
+          "authors_without_clean_posts": 31,
+          "authors_newly_without_posts": [
+            "philosopher95",
+            "conspiracygirl2"
+          ],
+          "missing_labels": {
+            "agreeableness": 4,
+            "openness": 18,
+            "conscientiousness": 4,
+            "extraversion": 3,
+            "neuroticism": 7
+          },
+          "sample_posts": 994679
+        },
+        "test": {
+          "authors": 323,
+          "input_posts": 536121,
+          "clean_posts": 477152,
+          "authors_without_input_posts": 10,
+          "authors_without_clean_posts": 11,
+          "authors_newly_without_posts": [
+            "keep_on_sorting"
+          ],
+          "missing_labels": {
+            "agreeableness": 323,
+            "openness": 323,
+            "conscientiousness": 323,
+            "extraversion": 323,
+            "neuroticism": 323
+          },
+          "sample_posts": 244461
+        }
+      },
+      "rules": [
+        {
+          "reason": "trait_mention",
+          "pattern": "\\b(?:agreeableness|openness|conscientiousness|extraversion|extroversion|neuroticism|emotional[\\s-]+(?:stability|instability))\\b"
+        },
+        {
+          "reason": "big_five_mention",
+          "pattern": "\\bbig[\\s-]*(?:five|5)\\b"
+        },
+        {
+          "reason": "assessment_result_url",
+          "pattern": "(?:openpsychometrics\\.org/(?:results|tests)|personalitytest\\.net|understandmyself\\.com|16personalities\\.com)"
+        }
+      ],
+      "deduplication": "BLAKE2b-128 of original body, within each author, before filtering",
+      "exclusion_order": [
+        "duplicate_within_author",
+        "empty_text",
+        "trait_mention",
+        "big_five_mention",
+        "assessment_result_url"
+      ],
+      "sample": {
+        "file": "posts_sample_2000.csv",
+        "max_posts_per_author": 2000,
+        "seed": 20261207,
+        "posts": 1239140,
+        "method": "Uniform pseudorandom priorities, without replacement; independent of labels and traits"
+      },
+      "source_post_id": "1-based CSV data record number, excluding header; not a timestamp or feature",
+      "limitations": [
+        "Whole-post exclusion can remove legitimate personality discussions.",
+        "Rules do not guarantee detection of every questionnaire disclosure.",
+        "No language, minimum-length, semantic-relevance or trait-balancing filter.",
+        "URLs and mentions are normalized using heuristics.",
+        "Hash collisions in deduplication are theoretically possible."
+      ],
+      "elapsed_seconds": 116.71
+    },
+    "v3_summary": {
+      "rule_version": 3,
+      "scope": "explicit Big Five results only; retain MBTI/enneagram including self-report",
+      "v2_posts": 2814312,
+      "clean_posts": 2814287,
+      "new_removed_posts": 25,
+      "affected_authors": [
+        "Aocast",
+        "AureliusPendragon",
+        "Disrupturous",
+        "EpicDarkrai491",
+        "Lastrevio",
+        "ParadoxAnarchy",
+        "Poropopper",
+        "Shadow_Of_",
+        "anomaly023",
+        "curryhalls",
+        "ghatsim",
+        "guppy221",
+        "kalg",
+        "margobisbee",
+        "newsjunki",
+        "srarman"
+      ],
+      "reasons": {
+        "explicit_own_bigfive_results": 1,
+        "explicit_bigfive_sloan_type": 12,
+        "complete_ocean_score_list": 10,
+        "explicit_trait_adjective_score": 1,
+        "numeric_bigfive_result": 1,
+        "explicit_named_trait_result_list": 1
+      },
+      "by_split": {
+        "train": {
+          "authors": 1288,
+          "clean_posts": 2337139,
+          "empty_authors": 31,
+          "new_removed_posts": 21
+        },
+        "test": {
+          "authors": 323,
+          "clean_posts": 477148,
+          "empty_authors": 11,
+          "new_removed_posts": 4
+        }
+      },
+      "labels_not_consulted_by_filter": true,
+      "kept_body_and_order_identical_to_v2": true
+    }
+  },
+  "source_hash_note": "Hashes capture supplied files, including historical cache files; they do not certify which source version originally generated every array."
+}

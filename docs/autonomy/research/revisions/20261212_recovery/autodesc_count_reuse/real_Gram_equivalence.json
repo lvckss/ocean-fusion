@@ -1,0 +1,47 @@
+{
+  "updated": 1797080896.100043,
+  "real_author_rows": 32,
+  "label_free_reversible_feature_benchmark": true,
+  "results": [
+    {
+      "view": "selected",
+      "kind": "words",
+      "exact_train_Gram": false,
+      "exact_heldout_Gram": true,
+      "max_Gram_difference": 5.1140785217285156e-05,
+      "max_heldout_Gram_difference": 0.0,
+      "same_CSR_indices": false,
+      "same_CSR_data": false
+    },
+    {
+      "view": "selected",
+      "kind": "chars",
+      "exact_train_Gram": false,
+      "exact_heldout_Gram": true,
+      "max_Gram_difference": 7.098913192749023e-05,
+      "max_heldout_Gram_difference": 0.0,
+      "same_CSR_indices": false,
+      "same_CSR_data": false
+    },
+    {
+      "view": "matched",
+      "kind": "words",
+      "exact_train_Gram": false,
+      "exact_heldout_Gram": true,
+      "max_Gram_difference": 3.1828880310058594e-05,
+      "max_heldout_Gram_difference": 0.0,
+      "same_CSR_indices": false,
+      "same_CSR_data": false
+    },
+    {
+      "view": "matched",
+      "kind": "chars",
+      "exact_train_Gram": false,
+      "exact_heldout_Gram": true,
+      "max_Gram_difference": 4.863739013671875e-05,
+      "max_heldout_Gram_difference": 0.0,
+      "same_CSR_indices": false,
+      "same_CSR_data": false
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "created": 1797110163.8281398,
+  "plan": "docs/autonomy/research/TEACHER_ROME_MBTI60_TEST_V8.md",
+  "old_plan_sha256": "4652b1d105d4151bfb5311d8224f07919b86f01070d38969abf3f299ecfe2437",
+  "new_plan_sha256": "55070a18d94590ee4b8e82207d4d5522ddf1ca79e5d4a291bfc3dcf5f3abdaf3",
+  "predecessor_whole_worker": {
+    "pid": 2194616,
+    "identity": [
+      "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+      "3853324"
+    ]
+  },
+  "controller_pid": 2197639,
+  "controller_identity": [
+    "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+    "3856200"
+  ],
+  "protected_files": 33,
+  "argv": [
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/.venv/bin/python",
+    "-u",
+    "-m",
+    "experiments.autonomy.run",
+    "run",
+    "--plan",
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/docs/autonomy/research/TEACHER_ROME_MBTI60_TEST_V8.md",
+    "--output",
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/teacher_rome_mbti60_test_v8",
+    "--codex",
+    "codex"
+  ],
+  "waiting_accounting": "original global active_wall only, phase=None",
+  "producer_compute_phase": "P09",
+  "past_spending_or_caps_or_scientific_sources_changed": false,
+  "original_supervisor_unchanged": true
+}

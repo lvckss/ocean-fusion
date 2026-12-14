@@ -1,0 +1,21 @@
+test_mean_mlp_cpu (unittest.loader._FailedTest.test_mean_mlp_cpu) ... ERROR
+
+======================================================================
+ERROR: test_mean_mlp_cpu (unittest.loader._FailedTest.test_mean_mlp_cpu)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_mean_mlp_cpu
+Traceback (most recent call last):
+  File "/home/lvcks/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/unittest/loader.py", line 137, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/research/diagnostics/test_mean_mlp_cpu.py", line 13, in <module>
+    from experiments.research.jobs.verify_mean_mlp import audit_cpu_components
+  File "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/research/jobs/verify_mean_mlp.py", line 14, in <module>
+    from bigfive.mil import digest as native_digest, fit_normalizer, rmse_by_trait
+ImportError: cannot import name 'rmse_by_trait' from 'bigfive.mil' (/home/lvcks/Documents/CUARTO/TECLIN/P5/bigfive/mil.py)
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)

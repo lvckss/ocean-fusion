@@ -1,0 +1,12 @@
+{
+  "time": 1796937007.8258529,
+  "failure": "FileNotFoundError for selections/R1-32.json.tmp; output directory was not created",
+  "failed_run_preserved": "experiments/results/research_bigfive_v1/retrieval_independent_v5",
+  "old_source_snapshot": "experiments/results/research_bigfive_v1/retrieval_independent_v5/frozen_inputs/experiments/research/jobs/retrieval.py",
+  "new_plan": "docs/autonomy/research/INDEPENDENT_RETRIEVAL_V6.md",
+  "sha256": "02b63600961e7bff038dd57e8b52cf7db3c982a361bae28e55a08d163f38a09b",
+  "job_sha256": "f3ca6350e09301aa7165a3e22eff1a3ed861f21c59da20c6245e3df14062a205",
+  "evaluation_and_model_configurations_changed": false,
+  "completed_R0_fit_cache_reused": true,
+  "selection_provenance_verified_before_acceptance": true
+}

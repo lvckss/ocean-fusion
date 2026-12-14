@@ -1,0 +1,11 @@
+{
+  "time": 1797074253.946389,
+  "verified_existing_authors": 128,
+  "repaired_authors": [
+    502,
+    503
+  ],
+  "new_inference_calls": 0,
+  "all_source_body_offsets_and_signatures_reverified": true,
+  "certificate_source_sha256": "84b5b3ff6ee4b0196bf08b0bedaf4991ab8bd54de09a02122778b47b3789cbe2"
+}

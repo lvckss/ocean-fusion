@@ -1,0 +1,20 @@
+{
+  "created": 1797089578.6579816,
+  "plans": [
+    {
+      "family": "semantic",
+      "plan": "docs/autonomy/research/SEMANTIC_MEAN_MLP_CPU_V6.md",
+      "sha256": "f5aa7ad50939707e502033846864554653b515d0bd672d418bef1d2dcfc46f61"
+    },
+    {
+      "family": "pooling",
+      "plan": "docs/autonomy/research/POOLING_MEAN_MLP_CPU_V6.md",
+      "sha256": "f7e57549fa894272a36b6bf4f741dcff51a9d8818a20576d3285890230084798"
+    }
+  ],
+  "supervisor_unchanged": true,
+  "root_numerical_sources_unchanged": true,
+  "execution_backend_CPU_FP32_distinct_from_CUDA": true,
+  "model_and_hyperparameters_original": true,
+  "one_GPU_teacher_not_interrupted": true
+}

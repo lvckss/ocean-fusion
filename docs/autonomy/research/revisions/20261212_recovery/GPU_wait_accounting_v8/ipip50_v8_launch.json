@@ -1,0 +1,36 @@
+{
+  "created": 1797110135.0002215,
+  "plan": "docs/autonomy/research/TEACHER_IPIP50_TEST_V8.md",
+  "old_plan_sha256": "09fabc769b37f64ba8016d9c57de223f759c58df408f91bdd7aa8330f8a3e85e",
+  "new_plan_sha256": "fd9aa4faa8e502f684902ded5cefcdf14067b1efab59765cde3cd6f73cc54c5e",
+  "predecessor_whole_worker": {
+    "pid": 1866350,
+    "identity": [
+      "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+      "3391511"
+    ]
+  },
+  "controller_pid": 2194612,
+  "controller_identity": [
+    "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+    "3853317"
+  ],
+  "protected_files": 33,
+  "argv": [
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/.venv/bin/python",
+    "-u",
+    "-m",
+    "experiments.autonomy.run",
+    "run",
+    "--plan",
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/docs/autonomy/research/TEACHER_IPIP50_TEST_V8.md",
+    "--output",
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/teacher_ipip50_test_v8",
+    "--codex",
+    "codex"
+  ],
+  "waiting_accounting": "original global active_wall only, phase=None",
+  "producer_compute_phase": "P09",
+  "past_spending_or_caps_or_scientific_sources_changed": false,
+  "original_supervisor_unchanged": true
+}

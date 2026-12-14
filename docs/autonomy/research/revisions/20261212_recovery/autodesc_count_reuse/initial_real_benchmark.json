@@ -1,0 +1,80 @@
+{
+  "updated": 1797080783.086632,
+  "real_author_rows": 32,
+  "label_free_reversible_feature_benchmark": true,
+  "transformations_fitted_only_on_24_fit_authors": true,
+  "results": [
+    {
+      "view": "selected",
+      "kind": "words",
+      "raw_build_seconds": 1.9004180539996014,
+      "fit_local_from_counts_seconds": 0.024050932999671204,
+      "original_vectorization_seconds": 2.1375896199988347,
+      "shape": [
+        24,
+        39131
+      ],
+      "raw_vocabulary": 366783,
+      "exact_train_values": true,
+      "exact_heldout_values": true,
+      "max_abs_train_difference": 0.0,
+      "max_abs_heldout_difference": 0.0,
+      "same_selected_feature_names": true,
+      "same_IDF": true
+    },
+    {
+      "view": "selected",
+      "kind": "chars",
+      "raw_build_seconds": 3.9172988989994337,
+      "fit_local_from_counts_seconds": 0.04232470100032515,
+      "original_vectorization_seconds": 4.231316794999657,
+      "shape": [
+        24,
+        67194
+      ],
+      "raw_vocabulary": 251156,
+      "exact_train_values": true,
+      "exact_heldout_values": true,
+      "max_abs_train_difference": 0.0,
+      "max_abs_heldout_difference": 0.0,
+      "same_selected_feature_names": true,
+      "same_IDF": true
+    },
+    {
+      "view": "matched",
+      "kind": "words",
+      "raw_build_seconds": 1.7786109869994107,
+      "fit_local_from_counts_seconds": 0.014651162999143708,
+      "original_vectorization_seconds": 2.0146140229990124,
+      "shape": [
+        24,
+        33068
+      ],
+      "raw_vocabulary": 344927,
+      "exact_train_values": true,
+      "exact_heldout_values": true,
+      "max_abs_train_difference": 0.0,
+      "max_abs_heldout_difference": 0.0,
+      "same_selected_feature_names": true,
+      "same_IDF": true
+    },
+    {
+      "view": "matched",
+      "kind": "chars",
+      "raw_build_seconds": 4.148118576998968,
+      "fit_local_from_counts_seconds": 0.03789133799909905,
+      "original_vectorization_seconds": 4.238577064999845,
+      "shape": [
+        24,
+        65457
+      ],
+      "raw_vocabulary": 259094,
+      "exact_train_values": true,
+      "exact_heldout_values": true,
+      "max_abs_train_difference": 0.0,
+      "max_abs_heldout_difference": 0.0,
+      "same_selected_feature_names": true,
+      "same_IDF": true
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "created": 1797099628.9095669,
+  "previous_plan": "docs/autonomy/research/TEACHER_IPIP50_TRAIN_V6.md",
+  "previous_sha256": "3f86ea5195ae79f89969c1dfc758bcac18312dbe4e3ef12404a1a07d594933a3",
+  "new_plan": "docs/autonomy/research/TEACHER_IPIP50_TRAIN_V7.md",
+  "new_sha256": "a39d4b5e5fceb30d4a80d4da0e05267b550333d77fd87f6db51ba1a992e46b54",
+  "existing_supervisor_unchanged": true,
+  "existing_wait_helper": "experiments/research/jobs/rome_bfi2.py:wait_for_gpu",
+  "helper_sha256": "5c1aefa835141ccc9571757ac9c54c82907c6d2045767a7414bacf9b6a04baf0",
+  "predecessor_worker": {
+    "pid": 972035,
+    "identity": [
+      "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+      "2136314"
+    ]
+  },
+  "original_inventory_implementation_unchanged_sha256": "a8fa96b6ba4a58011b5fb26ff3b6362a40583d9e3fdaf0270cf755208bcd264b",
+  "scientific_dependency_on_predecessor_success": false,
+  "scope": "all1288_train_original_IPIP50_not_predictive_Q1",
+  "test_labels_used": false,
+  "paid_spending": 0
+}

@@ -1,0 +1,26 @@
+{
+  "created": 1797111362.4216814,
+  "P04_old_plan_sha256": "5983e025ce12686caf40e9103e1a975b91c8db4b61fbc633b573e7bdbaf65c2f",
+  "P04_new_plan": "docs/autonomy/research/AUTONOMOUS_P04_GRID_REUSE_V8.md",
+  "P04_new_plan_sha256": "d5686173e57d91978f5651e277a6dde71c07e8b1212a3e0c316fc4fde89cfd70",
+  "P04_actual_quality_files_copied_after_hashcheck": 304,
+  "P04_original_native_audit_binding_sha256": "7266d693eda5a72f627d326c405ef059d218d132c3ae3d24963ffe7f62edad1d",
+  "new_parent_manifest_sha256": "c10cb6ea4f34aba3e0753c15e1828cf1223db97a73695832616b262aa4708b9b",
+  "other_future_plan_changes": [
+    {
+      "old": "AUTONOMOUS_HYBRID_ALL_ARCHITECTURES_V8.md",
+      "old_sha256": "9e7b41246864a9fb4e707c841ee22da76b178fe387da1ca19ad6837e8c9fc1e9",
+      "new": "AUTONOMOUS_HYBRID_ALL_ARCHITECTURES_V9.md",
+      "new_sha256": "acc885298ec35bb67f5f96e1e78f2e13daf1ab10ec4605cb1ac48a5b2ea34943"
+    },
+    {
+      "old": "AUTONOMOUS_POOLING_RETRIEVAL_V9.md",
+      "old_sha256": "7c31e319910728e243dab7d6d095c373ccc83d55229c3d1c9a1d1d8cb18a0415",
+      "new": "AUTONOMOUS_POOLING_RETRIEVAL_V10.md",
+      "new_sha256": "5aee87bd2c52b3210a6cd040732809cd267bf4f0fd43051f6f3440c385ad35d6"
+    }
+  ],
+  "new_evidence_extension_sha256": "1922e265d411ed362e569ce213efd7949b247f6dd43f0dee959758a4b2f83477",
+  "future_phases_started": false,
+  "no_original_scientific_scope_or_budget_or_approval_changed": true
+}

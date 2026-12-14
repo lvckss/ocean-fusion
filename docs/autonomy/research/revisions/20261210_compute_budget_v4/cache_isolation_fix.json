@@ -1,0 +1,9 @@
+{
+  "time": 1796925042.077953,
+  "issue": "Synthetic optimization test found a warm shared /tmp cache from an earlier test, so no decompositions were counted. Production budget-bound shared caches were unaffected.",
+  "correction": "No-budget caches now live within the caller-owned temporary cache, preserving cleanup/isolation; same numerical formulas and 1e-8 equivalence test.",
+  "source_sha256": "38150bd04815df6032bebaeb822b001fadc9b421a0561e92dfc4cfbd45a40e6c",
+  "old_native_veto_preserved": true,
+  "existing_nested_report_accepted": true,
+  "no_new_gates": true
+}

@@ -1,0 +1,41 @@
+{
+  "time": 1796924861.3232915,
+  "authorization": "User explicitly removes 25000-fit limit; real computational budgets; independent phases continue; predictive metrics prioritized; supervisor unchanged.",
+  "before": {
+    "docs/autonomy/research/PHASES.json": "fe2f15f477382d98a6e0d49877d512053e9029234c20941a0cfc5564ddcf4629",
+    "docs/autonomy/RESEARCH_PLAN.md": "bf4b3a2a4ee01f43c8034ac9e57a71469079c0c450885d5c62c161a857017f13",
+    "docs/autonomy/research/EXECUTION.md": "d674ff94898dbcaaca485690227639c1c60526d3d55057067521c5c001b92abc",
+    "experiments/research/protocol.py": "2a99d60e46adbf4eb7bdd30f07f26e05a925b67775bd52add0ca9f877eb99ffd",
+    "experiments/research/tabular.py": "4f9985323ecb6eb87aa7c995cd52f28bdefce1d0710298f3c4a38e7fe7aba5c4",
+    "experiments/research/pipeline.py": "c7a84ba9c8ccf53734ceec94c862b234b054495b556d8599399fbb86c86f349e",
+    "experiments/research/verify.py": "ec91447b3d841f70c56adf2254a14ed1364b5bf2b5cb2b377c7d722ccdd53ec0",
+    "experiments/research/native.py": "6cdf5d30d26705641ba32c907d589af6a92ea576274809a9ccc2a1a4e3481457",
+    "tests/test_research.py": "c3a02c8452329f7e67f3150268114180c09c74f4e2e5c2e1d706898279db9880",
+    "tests/test_research_adapters.py": "a3d0a7be55a2d517e78b8112e466d60bd1b9f0526bd1f4ac062b0610b432d97c",
+    "tests/test_budget_stop.py": "2c569dce35578c36c296c3979841dec14325b2d9818fb9426b97f9f80a713a67",
+    "experiments/results/research_bigfive_v1/usage.json": "386895a1d665126520e86ed01b682d3a04820752ceefb19a23f58c93c7ce6a2c"
+  },
+  "after": {
+    "docs/autonomy/research/PHASES.json": "bae67caa657e04ecf3b3321eb4b95249e889e3bd9a5e000f263fb84618ea2420",
+    "docs/autonomy/RESEARCH_PLAN.md": "316bcedfcbc4da12206b2a4b6a3753fa66516e20029c60cc8d65c75e49aff03e",
+    "docs/autonomy/research/EXECUTION.md": "2b7af51a112a377953e531cfad266418efa9ad347cd85465489872d5de8446ea",
+    "experiments/research/protocol.py": "c07be4a49d04756047b79659db158f2537bee30f3864a69f86b53772232a4560",
+    "experiments/research/tabular.py": "f679512685ca491687cd34bd2186e87ff6d5786bab4fdac2db0e6d643302cb30",
+    "experiments/research/pipeline.py": "1dffc03b92bdfe73ea9c0ceff19ffd95a61ce2322772e83bf7d8262860037a8c",
+    "experiments/research/verify.py": "124f94fa62f9e1e888304741110d3185d88d8dfb602e94d7ef1545ad8343688b",
+    "experiments/research/native.py": "d47ee0661228a62555ef03d8c077f9b681da1a6f9dcce29d4b7aeb3a45171a5f",
+    "tests/test_research.py": "5d051bcd0a4ba73438b0fdce5f94a0f3f4a3ba01f75c80b82d8f84d613408467",
+    "tests/test_research_adapters.py": "7905f0289a23f246011e551cc6f09f2a9de14d9d772d2965dd31a968c31027d0",
+    "tests/test_budget_stop.py": "1869b74279ad2f99bab5433713175dd87af8e59b5a64b54529e4c05678bbeed8",
+    "experiments/results/research_bigfive_v1/usage.json": "48bb9984cfdc9c6f01becd38bda17a8f23844a7765df394921fc01f5bbd63385",
+    "experiments/research/generation.py": "723c9cce43a3ac487b5f723b9df734fcbaec9257a37508f906d65eefe04dd032",
+    "tests/test_research_optimization.py": "d3362edaa5a073fe1b41b206f5f5fdd8198af7d17ece81eb07c5db3b6d424508"
+  },
+  "folds_masks_and_test_protection_unchanged": true,
+  "supervisor_source_unchanged": true,
+  "fit_count_hard_cap_removed": true,
+  "local_token_counts_advisory": true,
+  "real_resource_caps_and_spent_preserved": true,
+  "reporting_amendment": "Per-completed nested experiment, descriptive only; no external OOF optimization; future adaptive decisions exploratory.",
+  "cache_optimization": "Fit-only block Gram sharing; all alphas solved together; original ensemble cache scopes reused only with accepted archived source hashes and identical numerical-body AST."
+}

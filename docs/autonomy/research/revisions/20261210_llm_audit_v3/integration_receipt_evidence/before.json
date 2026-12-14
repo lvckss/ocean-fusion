@@ -1,0 +1,10 @@
+{
+  "time": 1796873308.875174,
+  "files": {
+    "experiments/research/diagnostics/integration_certificate.py": "730326b9937f723729c0cae212f67f7f2650eeb981028e265788f1b4b8d75dbb",
+    "tests/test_research_adapters.py": "302b8ee785ee5b0db804b2ece3c40afb4953af93c0911071858b48f3b7e4ed93",
+    "tests/test_budget_stop.py": "46c28cd8caf5531cbe6e4819a9aca8e0a8d743c215cf7c58d8352afa34f3e5aa"
+  },
+  "prior_native_veto_preserved": true,
+  "reason": "Native reviewer requires explicit measured counts, actual pre-load/pre-estimator rejection evidence and immutable native veto file hashes, not only a passing-test total."
+}

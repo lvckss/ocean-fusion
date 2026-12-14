@@ -1,0 +1,15 @@
+{
+  "updated": 1797080189.2668462,
+  "action": "Verify already required full training-only fusion ancestry using real cached branches; make concurrent actual resource ledger explicit before Q1launch",
+  "before_plan_sha256": "2443f24f19949e00d8d4d16d73f60ee2d801ea741038a3763fa2e28bc244b793",
+  "new_plan_sha256": "92960017d103a1180c8e694ac00bf87de4188cc87e80fae083a132c131795142",
+  "before_job_sha256": "118036ecd6e005e37747a9ec07c581c692fae92e06541666bedca9c4e77ffc63",
+  "before_source_reconstructed_from_exact_patch_and_matches_prior_recorded_SHA": true,
+  "after_job_sha256": "7b396b633d64e0f3e0dc01e01892fde0256d1241bcfe171facc6e3bc23b0500c",
+  "helper_sha256": "cd709749c5e037afacbdbdfa12e7f92437b77b9e1faf50a20190f4699abf180a",
+  "tests_source_sha256": "5d286a8c25308cfa73c6b9daca526294b0d1b31b012a674b8fa85ce200f2f92d",
+  "Q1_tests_passed": 5,
+  "fusion_actual_proof_tests_passed": 3,
+  "regression_fits_performed_for_Q1": 0,
+  "scientific_grids_protocol_or_supervisor_changed": false
+}

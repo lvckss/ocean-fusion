@@ -1,0 +1,21 @@
+{
+  "time": 1796935425.8739452,
+  "real_failure": "Review API limit1048576 characters; actual original review1292709 characters. Both native reviews failed before model input. Generation+original verification succeeded256 outputs.",
+  "original_run_preserved": "experiments/results/research_bigfive_v1/teacher_bfi2_v5_chunk03",
+  "original_source_evidence_sha256": "a595e0a4584dba6e84a95740967c0bac62f6101512e2be1eba0f5dbf1f5594ef",
+  "resolution": "Existing supervisor reviews two exact128-response certificate parts after complete actual-file signature/body/offset verification, with all original per-output hashes and timing/memory conditions. No regeneration, changed prompt, numerical model, relaxed evaluation or new supervisor.",
+  "new_economic_spending": 0,
+  "human_dependency": false,
+  "plans": [
+    {
+      "plan": "docs/autonomy/research/TEACHER_BFI2_V5_CHUNK03_CERTIFICATE01.md",
+      "sha256": "00e54c09f669025c4425d1b0d5863398f026a1bf392603a3bbfa3a7c172642fe",
+      "offset": 0
+    },
+    {
+      "plan": "docs/autonomy/research/TEACHER_BFI2_V5_CHUNK03_CERTIFICATE02.md",
+      "sha256": "b090e7aab8763f3d7f38771b71d64de2661bd19372d9bf6a3aea3ed9c05d1abd",
+      "offset": 128
+    }
+  ]
+}

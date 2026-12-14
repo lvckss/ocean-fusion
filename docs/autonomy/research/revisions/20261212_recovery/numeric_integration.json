@@ -1,0 +1,28 @@
+{
+  "time": 1797072222.4684756,
+  "action": "Activate same-objective large fusion solver after old numerical workers confirmed absent following machine interruption. Existing supervisor unchanged.",
+  "sources": {
+    "bigfive/fusion.py": {
+      "before_sha256": "5ac3874d9ec17e8c9ba5689fa76e24a8d875960349f6cfb05858574311ea6c27",
+      "after_sha256": "6ac191d77c0a4c83e47be4d51c69641185b2f6e3e49004088b2843f074b9e57c"
+    },
+    "experiments/research/composition.py": {
+      "before_sha256": "81ded8e18bceaef69b06b5a75b3ab5301ac8a4f2bff2a4c964f89f0ec6db18d0",
+      "after_sha256": "9877ec35410d713f068b495ae8696519b5aeb8d9163ad026f9b095d4214f6eb1"
+    },
+    "experiments/research/native.py": {
+      "before_sha256": "d47ee0661228a62555ef03d8c077f9b681da1a6f9dcce29d4b7aeb3a45171a5f",
+      "after_sha256": "b2d6e396460b511eb9abef137896d04b2e719e58b7bf8e272295d253b928540e"
+    },
+    "experiments/research/pipeline.py": {
+      "before_sha256": "34afee337727c97cca842fd979060b30611938b441b2bf7fe34b75060d99579f",
+      "after_sha256": "e3b0f044ac5a09e215fd06468de01947606266a55de48349041f3e54d65104e5"
+    }
+  },
+  "tabular_source_unchanged": true,
+  "small_pool_exact_path_preserved": true,
+  "large_pool_identity_binds_solver_sources": true,
+  "old_states_receipts_and_unfinished_jobs_preserved": true,
+  "new_fit_count_limit": null,
+  "test_labels_used": false
+}

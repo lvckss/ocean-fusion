@@ -1,0 +1,611 @@
+{
+  "created": 1797095307.1833804,
+  "actual_original_outer_models_checked": 60,
+  "checks": [
+    {
+      "encoder": "big5_mpnet",
+      "kind": "mean_mlp",
+      "fold": 0,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/big5_mpnet__mean_mlp/fits/072b7b3cc7f36c5e7f612bf56fb6f49fd927d6790aa50a10712b44403b0e91ba/complete.pt",
+      "sha256": "0b597a9f0e5b4108424752681b90042f80f0c7abbbcca915343d7f89725fe152",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 0,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "big5_mpnet",
+      "kind": "mean_mlp",
+      "fold": 1,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/big5_mpnet__mean_mlp/fits/5ba3374b0d7fbd659fa548bae2eed42285a8205c49637f81e548b3e8386bd99a/complete.pt",
+      "sha256": "5b9e189df83f1fc8c6985df6cb2ba33526ece975b0a623dab88fc9cc4321366d",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 0,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "big5_mpnet",
+      "kind": "mean_mlp",
+      "fold": 2,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/big5_mpnet__mean_mlp/fits/f6a70c8e149e607c928250978eb6cdf355f590a9bc3f31dac3676858eedcad4e/complete.pt",
+      "sha256": "b72eee4bd5b0ffae2bdd5c61881dfeb8e587d609e5cebf6718de986e363527f1",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 0,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "big5_mpnet",
+      "kind": "mean_mlp",
+      "fold": 3,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/big5_mpnet__mean_mlp/fits/0963d90cce08c96ce982aa708f3b0d4ea4a0ff049e1f4f8fd5111bb764fdd3fa/complete.pt",
+      "sha256": "6c9051dbc2524f9894b3e1d6eb467b1b0bd13a29a57cf355e55b205647f1a16a",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 0,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "big5_mpnet",
+      "kind": "mean_mlp",
+      "fold": 4,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/big5_mpnet__mean_mlp/fits/f54efd0814ab70deb43f461640efd66b2c4fa25b12637457d8c4a5f34eae9ce8/complete.pt",
+      "sha256": "374165f4e16ad5163efce59ce44cf99a5a977b5b62bdc4c95473d31fca2c2233",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 0,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "big5_mpnet",
+      "kind": "shared",
+      "fold": 0,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/big5_mpnet__shared/fits/a596564319790b544df1d0844590e1c71f0b7b9d59d4170dffea43a9307b19a7/complete.pt",
+      "sha256": "846854673de6bf9e7724bff5c9b61f0257f18ea5fcad3e89daad8c3238bead97",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "big5_mpnet",
+      "kind": "shared",
+      "fold": 1,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/big5_mpnet__shared/fits/07c8763edfb11e2d2d6ebcf224c76c6a33bd53db704a0009b66780e282254c75/complete.pt",
+      "sha256": "b364916867015ca05e3cd94198c112c1f697b516248b537c86637ee6df475a3b",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "big5_mpnet",
+      "kind": "shared",
+      "fold": 2,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/big5_mpnet__shared/fits/2fdff3507c6e4116a8dca2c15507ee67bd8adcf5589b507867a644af0dbb2459/complete.pt",
+      "sha256": "89ac278bf28c3ff6be864e890d357a34587a73c19a677ca91dc5ee12788a7bd5",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "big5_mpnet",
+      "kind": "shared",
+      "fold": 3,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/big5_mpnet__shared/fits/825f808b3e4149dc746def03a4341299fd1059007fa2dae947789d109b97d3b8/complete.pt",
+      "sha256": "1f5b23063b0f00614886e9c9ab4fc349d0542853dce13614bc8c7863674d61cb",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "big5_mpnet",
+      "kind": "shared",
+      "fold": 4,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/big5_mpnet__shared/fits/8be0e69d3d4b60c77ef7d77fed280b89781c181b85d5f4ac379c689cf24afab3/complete.pt",
+      "sha256": "07fee386164d048025d3d970eedae84556b470dedf176bcd4d2f979a470dc7d4",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "big5_mpnet",
+      "kind": "htsa",
+      "fold": 0,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/big5_mpnet__htsa/fits/73c8da03d1198e28657e768d13dd4c0e31012ecc7090ecb4c2b9b67e7ed436b3/complete.pt",
+      "sha256": "a626ad055e6a61cdbb38644136adfc771ee18f7214bfd56a3ac52de46b158065",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "big5_mpnet",
+      "kind": "htsa",
+      "fold": 1,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/big5_mpnet__htsa/fits/c43fe206b1946f74e6136b0a95578e8b5e6df79f88852d0e827c0009aeed3c31/complete.pt",
+      "sha256": "bfa79312598f49939b45a68547568169e8cffc3fb7e2a26a876dd90900c984ed",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "big5_mpnet",
+      "kind": "htsa",
+      "fold": 2,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/big5_mpnet__htsa/fits/b95c3492fdc3f773a68e02dca06d17ab600de7f08b34e65da9267019bec07a03/complete.pt",
+      "sha256": "9fb507285ff526ad4e6534d6d364f34440ed12a075c09964fbe7ddfea9235406",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "big5_mpnet",
+      "kind": "htsa",
+      "fold": 3,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/big5_mpnet__htsa/fits/8580b9a41d4478308dedf2d15f9736e6fe09857f3ead61a061c2bd776b2076f9/complete.pt",
+      "sha256": "670f899a8ab63fd6d11d44929c996478277cfbea18c374f305b99112f66b5b9c",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "big5_mpnet",
+      "kind": "htsa",
+      "fold": 4,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/big5_mpnet__htsa/fits/b399ed5cdb2a1155647d07ad3479e7d5269a939374e694eacf925b660649edea/complete.pt",
+      "sha256": "e9ab45bb663693ea959f15d486a2875bdc89ea1dd0a5b31bd73c6de02c042934",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "mpnet",
+      "kind": "mean_mlp",
+      "fold": 0,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/mpnet__mean_mlp/fits/7cbdceaae50a7c8e622fe04ec1d097be099ecae0d4227bd972a857f8165f7601/complete.pt",
+      "sha256": "84ff0a8e421c11996e45d3cacf0a49ad6e739ec0cb262354407568802d57b1f7",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 0,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "mpnet",
+      "kind": "mean_mlp",
+      "fold": 1,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/mpnet__mean_mlp/fits/e8d6b0a23bd43440c26ebd9494c038f96da3d434798b03d8741e8e4713b887d7/complete.pt",
+      "sha256": "b47348ad9ac4f914a8a0ac97c7e780415e2f7ed1a0ae682399980b31e2b125f1",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 0,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "mpnet",
+      "kind": "mean_mlp",
+      "fold": 2,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/mpnet__mean_mlp/fits/60523f77136a518b17f486daa8b770b9aede3d266691783b3a5481bd7d17ab52/complete.pt",
+      "sha256": "043a19fbd4155a27c7070cff1944cf325d806f83ad091f9b4efed17715464160",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 0,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "mpnet",
+      "kind": "mean_mlp",
+      "fold": 3,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/mpnet__mean_mlp/fits/37a9fca62f8a05db31a07ce267bb02a4079d1f3bd75c9046606d32499f287698/complete.pt",
+      "sha256": "d43a325cb4bb0d9c4f09016eeaa1dd4daf3a1962bce08c04ca8950536f60a441",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 0,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "mpnet",
+      "kind": "mean_mlp",
+      "fold": 4,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/mpnet__mean_mlp/fits/91feb8c2ab193c657bd690e9d234b1b1a3fd538e98dc7e6271b376ec40152bca/complete.pt",
+      "sha256": "ee1025fab8ebccecd35fa0f5a45099aaf6233e2d4c6ffbd3c085cf3c70e568a7",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 0,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "mpnet",
+      "kind": "shared",
+      "fold": 0,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/mpnet__shared/fits/ab925cd18b603ad5a19a23b6682b2cc67d1b1925216ea3b33e70203abb807649/complete.pt",
+      "sha256": "5da728259b193be1b6b4ae9561a25e0825e216a953af93f8b142b18834c1a4b5",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "mpnet",
+      "kind": "shared",
+      "fold": 1,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/mpnet__shared/fits/8f8d2031e865e9e9b03aaef78e7f84e3178a3bd07119763278d0a31fae4be4d6/complete.pt",
+      "sha256": "bcb3bafb0d6fe5e34c8a8215864e30351979c2fde9b8a6e44d6cc0f7b6294cb6",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "mpnet",
+      "kind": "shared",
+      "fold": 2,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/mpnet__shared/fits/49c98ddca3dbbe697c70690eb0b0d4219b7a6a002dda626ddb854f4ff95499cb/complete.pt",
+      "sha256": "7819400aec73be55fb5624415f341ffb9482bd29956c3ef08f1bc7713f4f629c",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "mpnet",
+      "kind": "shared",
+      "fold": 3,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/mpnet__shared/fits/bc23bccbd2055fdbe00aeef12bb4b34664973475aa51a943f4473f26cb7f4d25/complete.pt",
+      "sha256": "a18d294f97a5888fbe5976aa16ce8538e3808df90defad4b18c192e2d5750bbc",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "mpnet",
+      "kind": "shared",
+      "fold": 4,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/mpnet__shared/fits/c4ecc165d25deb16044b1eb6eb7c3fa857914644afb442ce449c48dbf2bec0a1/complete.pt",
+      "sha256": "68c6c4f2295e78bae01a0f4da27c51aae3c45aebfbf378e2c7b109c7455e17b0",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "mpnet",
+      "kind": "htsa",
+      "fold": 0,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/mpnet__htsa/fits/b6ecc1b115ba4231770b372e03ad0c7e1702780f1aa988d65b99210e9d549f85/complete.pt",
+      "sha256": "1121953bf7891d6899df6ce1f9237fea0ba01d3540d443240a59ff513d4a3a96",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "mpnet",
+      "kind": "htsa",
+      "fold": 1,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/mpnet__htsa/fits/1086501e77fef7341a932bfa6f3e0ea5209c4a58087fe536f2e137e77191b875/complete.pt",
+      "sha256": "e8999358171e585311d9ad70ff6c33860caa5ff9f8bcfb6db0a94441dfdcc96a",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "mpnet",
+      "kind": "htsa",
+      "fold": 2,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/mpnet__htsa/fits/4c19d7c3d74da2409c39a1a4d101a0e6b902b9fc529b46cc85381c66f2d30cc2/complete.pt",
+      "sha256": "5d4817ea09e05af8c4826b9bbaf965cffa34a4395d89f82f62efb5d6501822b9",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "mpnet",
+      "kind": "htsa",
+      "fold": 3,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/mpnet__htsa/fits/0f3fcd56a53befdf27e910e45ecd6adc856a01be69483d786a62a68d0e2e87b0/complete.pt",
+      "sha256": "cde62e2fc7ae05108f801a60201a0e060aafaf3e062d67d691067c89bd9620da",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "mpnet",
+      "kind": "htsa",
+      "fold": 4,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/mpnet__htsa/fits/fb8b057dd15b9f28a50bcc7905a5454b3506d2f745754a72c47c4d0b37e7ec92/complete.pt",
+      "sha256": "316aee959346656549f838d42b3b1a20d68675b2487c035427bb81dbbf196515",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "luar",
+      "kind": "mean_mlp",
+      "fold": 0,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/luar__mean_mlp/fits/60692d88b2e2dc97a2cb7987a07fde0b9f3cbe57399484b1655864a9f7fd593a/complete.pt",
+      "sha256": "e301406069a5575885c12ef74233679768a1e265f8e7fe8594399dea47229f49",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 0,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "luar",
+      "kind": "mean_mlp",
+      "fold": 1,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/luar__mean_mlp/fits/3c7c1ad8df6840227f152c2ccb8a287b80b9767355e652a9deba40005cf22cf2/complete.pt",
+      "sha256": "a391d4bef22371e58776c941c081d3bd24e3597076beee7582746cd4d1db5279",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 0,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "luar",
+      "kind": "mean_mlp",
+      "fold": 2,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/luar__mean_mlp/fits/dd26c01ff048845cbdb600cb0e8755a50ea2d8641f2a6a8168cac4705d94c0b3/complete.pt",
+      "sha256": "3ebf32a859d29a9b5851c0ef19fed84cd181ad5b6ee3fa706d22490eca1a53aa",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 0,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "luar",
+      "kind": "mean_mlp",
+      "fold": 3,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/luar__mean_mlp/fits/d78dc6f48427208d95c290f0ecff4e25d8fa5e61a127386e3d0477fedb6577b3/complete.pt",
+      "sha256": "0214cdbcf5ba62faa919a30752eb7000d9114228aff6df7da2961ab10f8f4694",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 0,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "luar",
+      "kind": "mean_mlp",
+      "fold": 4,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/luar__mean_mlp/fits/6b6b70c5f10d0440fd2f12f6ebd6beed2015a0224e66b6b5573b56ade50c56b1/complete.pt",
+      "sha256": "0505f2c5da5efa75ccd78433a5f12514928e25fe6c15dc43356d7906f7b5e503",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 0,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "luar",
+      "kind": "shared",
+      "fold": 0,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/luar__shared/fits/738d9636036b2b75df547c64a344e63a40a84e5d8269e706256762a1a5808b5c/complete.pt",
+      "sha256": "f1b64b51733ad52c08d9fee715bc13d3a4d8105725bfba77d10c2394f26c3932",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "luar",
+      "kind": "shared",
+      "fold": 1,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/luar__shared/fits/d8ee5cba15d167b1195c17d0eaeab5efdc96fbe44bebda3e8c57b5b243e52431/complete.pt",
+      "sha256": "c93eb9575c652c0249a26eb6387510ebfa866315fe6d36b49dc23c94e4004351",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "luar",
+      "kind": "shared",
+      "fold": 2,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/luar__shared/fits/397efaeefff2af1cb5be4f87569f09a2d9918b5d357e844337bbea95fb65ed07/complete.pt",
+      "sha256": "937cfb38cb88ace345b5f6ad4aa7c4a8223737c79717d5a6f5fa3dddea24e791",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "luar",
+      "kind": "shared",
+      "fold": 3,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/luar__shared/fits/13e60d7eadb6c364691c3636351e249a1866476e047677bc220e9b52c8093eae/complete.pt",
+      "sha256": "6c5a64179e67d24cd42234d8d6ef32446b1602e043c360fe276de0668e98968d",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "luar",
+      "kind": "shared",
+      "fold": 4,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/luar__shared/fits/e3ba1620308f2facc0308acda8edd65fbeea9926126f046159e9e5e9a661c344/complete.pt",
+      "sha256": "73cceb22c511c0c79331df265d523dcb754573688bf4b283c7d9795b3b971154",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "luar",
+      "kind": "htsa",
+      "fold": 0,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/luar__htsa/fits/61acf27defd7a675e0ba6b45ade3b6661f5806626ebf5736c2f2923f47ef68ba/complete.pt",
+      "sha256": "a61a800230925200adca07a63744d0a048c0cf27b48e2642c595d6dfdf7f18cb",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "luar",
+      "kind": "htsa",
+      "fold": 1,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/luar__htsa/fits/a0817875bd482be2f788628dc6fb268b536654ce92018dec6236361a6566a3e2/complete.pt",
+      "sha256": "31a9c1cd533a4da69663a6caae6fefc4eb06f36eac1422bf6d8f9222d0b93b21",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "luar",
+      "kind": "htsa",
+      "fold": 2,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/luar__htsa/fits/f3a3991946c85cf16b5f15ac472bbf744c946c4f1bf99a41c4b7f574465173e1/complete.pt",
+      "sha256": "7eef41118633a9d7c925fdb840fb90da578ca2741c4497e6b911ab2cdd47f7f2",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "luar",
+      "kind": "htsa",
+      "fold": 3,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/luar__htsa/fits/4578e663a0169e8208c9d76f143936f1b3250d9b63aab7ecd21bf8dbe10c384c/complete.pt",
+      "sha256": "86a348a7bc133afdfa63e8d737178c4207f41df1f9e993f0430ae66db2234a60",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "luar",
+      "kind": "htsa",
+      "fold": 4,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/luar__htsa/fits/556150af98b621911c1845fca817e1f6c095841c1e7ab14862d9a0168ccd4efe/complete.pt",
+      "sha256": "59fda2fa8484dca28aca4ddef648f85f218f52f92a9f47172df9657237c9869a",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "qwen3",
+      "kind": "mean_mlp",
+      "fold": 0,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/qwen3__mean_mlp/fits/7bb088710059904c04bf5a6514724605803595b07ad074aa914c3dad6e63c025/complete.pt",
+      "sha256": "7a4964fe0e1598d521b8734e512e39be9c2f73be4cb302f077f6e3004c3fb4d4",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 0,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "qwen3",
+      "kind": "mean_mlp",
+      "fold": 1,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/qwen3__mean_mlp/fits/e0bcbca3f5e77a7db28e3f681fd45c5f0bfbff7cd435eb0a3971675fdf12e7a6/complete.pt",
+      "sha256": "17839bdbc5cc0c948901f57a02d5c657222bfe1c7a43326c1d2fe9d77690b4d7",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 0,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "qwen3",
+      "kind": "mean_mlp",
+      "fold": 2,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/qwen3__mean_mlp/fits/40532865031a02bb23005b7367d3dca230585b33396d339cb74632ba7b6a421e/complete.pt",
+      "sha256": "33269df89616ab391c6fea26d914be74f95d7a0cf7a70f597cfc80bf2301f933",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 0,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "qwen3",
+      "kind": "mean_mlp",
+      "fold": 3,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/qwen3__mean_mlp/fits/1c721c9c8295e4134ef3451d843a5b025009f62cf5a15f6a333ac110285a5532/complete.pt",
+      "sha256": "b2b9f1e563b22229f52f0d4c6b7f30a7a68c74592a09b3176f0eed86f318fa45",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 0,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "qwen3",
+      "kind": "mean_mlp",
+      "fold": 4,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/qwen3__mean_mlp/fits/05a405666959afc2f769258078b271ff9e518de361d68a92205998f7d1b8f764/complete.pt",
+      "sha256": "185a36d8d6b846ce8fe815cddc4f6d5f446452f14df310ab6a415907a4f723d1",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 0,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "qwen3",
+      "kind": "shared",
+      "fold": 0,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/qwen3__shared/fits/96a8abf8e3338644adc2cc740583eff69c3398383ec99e1efb5036ffacacc7c1/complete.pt",
+      "sha256": "55e0b487f2230cb3ea969258089502ecabc41d7c2262751dd3c228f37eca6c4e",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "qwen3",
+      "kind": "shared",
+      "fold": 1,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/qwen3__shared/fits/f406726e2be0cd2f37d5336c9e79a422c038d8a25a6e529e40bc2a7eca6e9cda/complete.pt",
+      "sha256": "386ec6f5b03193be731cf24fa8bb43e7e709457e4c116afc3aeb96cba05c682e",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "qwen3",
+      "kind": "shared",
+      "fold": 2,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/qwen3__shared/fits/057e7a4814674f43ba57801fb215f3ff5f0cea3d05642087a182795aca2a0954/complete.pt",
+      "sha256": "8dec88a736b44249bf1cedad0b76bbd2acbf6c2ac6da992a7763bd5dbd0fa876",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "qwen3",
+      "kind": "shared",
+      "fold": 3,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/qwen3__shared/fits/8ec5e830cc8784568b553a2bec8dd450d2820ee692e07ed9a007f07b92471958/complete.pt",
+      "sha256": "2c513b1bd84a7dd607c84ac8897d85f20f28222ea9382cbe1749e4786cad0017",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "qwen3",
+      "kind": "shared",
+      "fold": 4,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/qwen3__shared/fits/1bb0161274f9b69897af27859cdfd71f868ad5e8563272484df474e0f295334d/complete.pt",
+      "sha256": "a7324d8499841dcc8978e9bf0852683c166ed1f0a7791b0d64112fe3e81fe673",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "qwen3",
+      "kind": "htsa",
+      "fold": 0,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/qwen3__htsa/fits/b3678da9073073aeb75af3f8c2dccbc7b293b9c658da75c2cf7295887819a719/complete.pt",
+      "sha256": "2d9ed6e8ff23e67f4c985d9b546788c78b3742fcee416c64b86dad98b7efb58f",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "qwen3",
+      "kind": "htsa",
+      "fold": 1,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/qwen3__htsa/fits/16664521d76abf47d4b51ec9b1a43c36a5a45d03e9db5d5e12af381a4f74baf3/complete.pt",
+      "sha256": "46f74041de197179f27a39baca92020050ed41d0cbda83159c4d0df3fc1eb2b5",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "qwen3",
+      "kind": "htsa",
+      "fold": 2,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/qwen3__htsa/fits/bb34558b5c2a96e27adf68e916dae995174b4db8714307283c5e711cb69b783f/complete.pt",
+      "sha256": "46db52a6b5aaf6699a737588ecbdd5d2e45c6d68a66724bcf38e4f0390244483",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "qwen3",
+      "kind": "htsa",
+      "fold": 3,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/qwen3__htsa/fits/d26b3868f6a07ce83932e04d1029b32164b5d8ce40e027dbbdaff5bece898144/complete.pt",
+      "sha256": "b368a3136f15c728fdd725ead2f00c0a9243e082f9060aaa9394e6591b8f352d",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    },
+    {
+      "encoder": "qwen3",
+      "kind": "htsa",
+      "fold": 4,
+      "checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/qwen3__htsa/fits/54869e13ca7455c3b94115f75048d557b6ba93ade21e3f402d3097396641f5a7/complete.pt",
+      "sha256": "67e7ecbb391d977f18657053e906849cfe8e24dfd1abd1ebd4eca0642706593c",
+      "native_signature_and_state_buffers_verified": true,
+      "old_context_anchors": 24,
+      "old_context_aliased": false
+    }
+  ],
+  "new_fits": 0,
+  "new_model_inference": 0,
+  "cuda_initialized": false,
+  "scope": "selected_weights_of_all12families_all5_original_outerfolds_not_new_predictive_experiments",
+  "new_adapter_source_sha256": "ecfe04dd1a80611481bfead0de346209aaf01fb30c588edb74c61b0e46d4f4f5"
+}

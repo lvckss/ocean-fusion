@@ -1,0 +1,17 @@
+{
+  "launched": 1797099637.0824196,
+  "supervisor_pid": 1493709,
+  "command": [
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/.venv/bin/python",
+    "-u",
+    "-m",
+    "experiments.autonomy.run",
+    "run",
+    "--plan",
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/docs/autonomy/research/TEACHER_IPIP50_TRAIN_V7.md",
+    "--output",
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/teacher_ipip50_train_v7",
+    "--codex",
+    "codex"
+  ]
+}

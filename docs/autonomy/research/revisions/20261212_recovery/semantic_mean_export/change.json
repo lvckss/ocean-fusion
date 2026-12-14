@@ -1,0 +1,18 @@
+{
+  "updated": 1797079131.2771492,
+  "action": "Export13 actually accepted native semantic controls, preserving all negative and complementary results; bootstrap12 contrasts",
+  "accepted_evidence_sha256": "ecf0851381b84b01d43963a09b19cff54983201d790165264d8ed6ad4faa353e",
+  "reports_exported": 13,
+  "CSV_total_rows": 348,
+  "no_independent_replication_claim": true,
+  "before": {
+    "experiments/results/research_bigfive_v1/scientific_results_v5.csv": "c6e11efe2ef447e65a3f913693309f428f2196683ba545f79ed5bed270c4cc1f",
+    "experiments/results/research_bigfive_v1/predictive_results_v4.json": "b058687104f1794d49db264f9434e3d4ab2fc766d119b52506aad2f7aa94869f",
+    "experiments/results/research_bigfive_v1/live_scientific_v5.json": "92b9b3b2401e7b14639f69cb40b94f9d318e3783ff80657525f12672dca6ed91"
+  },
+  "after": {
+    "experiments/results/research_bigfive_v1/scientific_results_v5.csv": "fae0e9de294c2a01f221a567d6d81f54f0bbfb254ec2865803cd04adbe982cb4",
+    "experiments/results/research_bigfive_v1/predictive_results_v4.json": "968bb536047d65244415463e468c2f291e8af70547ca8c030da69d494be758f6",
+    "experiments/results/research_bigfive_v1/live_scientific_v5.json": "2f8c82faab95268a9113178ce2baacb408b2dcfff89598307076b1ae14dc927a"
+  }
+}

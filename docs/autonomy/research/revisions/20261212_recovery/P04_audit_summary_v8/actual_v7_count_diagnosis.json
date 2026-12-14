@@ -1,0 +1,12 @@
+{
+  "created": 1797093994.5377908,
+  "actual_v7_response_hashes": 300,
+  "actual_per_reviewer": {
+    "qwen3-a": 150,
+    "qwen25-b": 150
+  },
+  "original_v7_evidence_sha256": "169f5977d15d34acaf63274833ec382eb843066c9a9a4b0952e126de170e599a",
+  "native_veto_preserved": true,
+  "scientific_data_missing": false,
+  "interpretation": "Native reviewer incorrectly counted the inline hash dictionary; Python verifies exact300 and150perreviewer. Export same checked hashes in sidecar like the existing corpus certificate."
+}

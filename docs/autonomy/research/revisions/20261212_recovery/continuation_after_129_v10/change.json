@@ -1,0 +1,81 @@
+{
+  "created": 1797109923.842473,
+  "before_sha256": {
+    "experiments/results/research_bigfive_v1/execution_status.json": "75b441fa618f0c4e38112fe9c99fc72d103d535aad4141bf08a7c00967e37687",
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "ceaac93745ef458d3ce14908ebeeeceefb43682f574ce76623f23313de9375b0"
+  },
+  "after_sha256": {
+    "experiments/results/research_bigfive_v1/execution_status.json": "a870cc30c48c538c805bc95f71c7bcbf693becf7ea54ab8beeb732edc2a5299d",
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "6c092db26147e1b0b312e00f762e489079d46703308a9e4ed2bdbc4990d377d9"
+  },
+  "historical_notes_preserved": true,
+  "no_scientific_source_or_budget_changes": true,
+  "actual_live_command_handles": {
+    "autonomous_core_v6": [
+      {
+        "pid": 398921,
+        "identity": [
+          "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+          "1483099"
+        ],
+        "started": 1797086432.816436,
+        "step": 0
+      }
+    ],
+    "teacher_ipip50_train_v7": [
+      {
+        "pid": 1493759,
+        "identity": [
+          "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+          "2803541"
+        ],
+        "started": 1797099637.2370577,
+        "step": 0
+      }
+    ],
+    "teacher_rome_mbti60_train_v7": [
+      {
+        "pid": 1866351,
+        "identity": [
+          "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+          "3391514"
+        ],
+        "started": 1797105516.9751165,
+        "step": 0
+      }
+    ],
+    "teacher_ipip50_test_v7": [
+      {
+        "pid": 1999519,
+        "identity": [
+          "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+          "3558325"
+        ],
+        "started": 1797107185.0781686,
+        "step": 0
+      }
+    ],
+    "teacher_rome_mbti60_test_v7": [
+      {
+        "pid": 2001701,
+        "identity": [
+          "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+          "3561449"
+        ],
+        "started": 1797107216.323504,
+        "step": 0
+      }
+    ],
+    "evidence_generation_v6": [
+      {
+        "pid": 2004205,
+        "identity": [
+          "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+          "3564021"
+        ],
+        "started": 1797107242.036327,
+        "step": 0
+      }
+    ]
+  }
+}

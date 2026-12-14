@@ -1,0 +1,9 @@
+{
+  "time": 1796934722.240077,
+  "plan": "docs/autonomy/research/TEACHER_BFI2_V5_CHUNK04.md",
+  "sha256": "1d27a7ab0b2d6259467e75d49094a72d4482fd7c7df6a75b1930d713d78ee21d",
+  "started": false,
+  "reason": "Continue full roster using observed128-author chunks; keep existing backend/signatures and manageable evidence volume, no scientific coverage reduction",
+  "GPU_must_be_free": true,
+  "native_source_unchanged": true
+}

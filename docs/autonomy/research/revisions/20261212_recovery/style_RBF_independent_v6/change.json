@@ -1,0 +1,28 @@
+{
+  "created": 1797087475.4234445,
+  "purpose": "Execute original missing P04 style-RBF contrast independently; prioritize new predictive metrics using spare CPU. No new learner or supervisor.",
+  "source_sha256": "2d18f06e7df429e68cb3e45ca4b2f129711459d5e5ad90d71769d337a17f27b9",
+  "plan_sha256": "3fe06a2463b6cdb8ccb6463957fb4c12025c5ae5b324fa45bd1a58840d9986ca",
+  "existing_original_grid": {
+    "ridge_alphas": [
+      0.001,
+      0.01,
+      0.1,
+      1,
+      10,
+      100,
+      1000
+    ],
+    "rbf_gamma": [
+      0.5,
+      2
+    ]
+  },
+  "procedures": 4,
+  "full_nested_5x3": true,
+  "newscientific_hyperparameters_added": false,
+  "original_negative_models_and_complements_retained": true,
+  "source_quality_excluded_MBTI_reintroduced": false,
+  "root_numerical_sources_changed": false,
+  "local_compute_allocation_existing_P04_budget": true
+}

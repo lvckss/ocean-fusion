@@ -55,3 +55,20 @@ uv run python -m experiments.scripts.verify_post_embeddings
 
 El monitor iniciado con `--wait` guarda automáticamente `verification.json`
 cuando los cuatro modelos terminan.
+
+## Reanudación gestionada
+
+LUAR y Qwen3 continúan mediante el servicio de usuario
+`teclin-post-embeddings-resume.service`. Los dos MPNet completos quedan excluidos.
+El wrapper `experiments/scripts/resume_post_embeddings.py` conserva el código
+original del extractor, sus firmas y todos los checkpoints. Publica el PID real
+y ejecuta el extractor con `exec`; systemd lo recupera ante fallos.
+
+```sh
+systemctl --user status teclin-post-embeddings-resume
+tail -f data/features_v3/post_embeddings/extraction.log
+uv run python -m experiments.semantic_mil.run --status
+```
+
+El supervisor MIL detecta el PID actualizado. Al terminar ambos encoders,
+verificará los cuatro caches y continuará con los experimentos, incluida HTSA.

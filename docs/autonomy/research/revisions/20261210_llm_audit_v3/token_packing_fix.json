@@ -1,0 +1,21 @@
+{
+  "created": "2026-12-10T03:50:32.482065+01:00",
+  "reason": "Transformers 5 returns BatchEncoding by default; len(result)==2 fields was not the actual input-token count. Frozen generator correctly refused the oversized first input before generation.",
+  "before": {
+    "experiments/research/contexts.py": "96a225bea883e08ccc0d2f2737831ac874ef71ab05810b87cb1e39d8ec20e8a2"
+  },
+  "after": {
+    "experiments/research/contexts.py": "dca25f4582356f576120fd8c5e9a34082670daf15308d49fab984addc1029c61",
+    "tests/test_context_budget.py": "dd72b080b14b399a58affa954ff5940277041b24063f5657a63b776604904dd5"
+  },
+  "same_model_prompts_inventories_decoder_and_caps": true,
+  "new_regressor_fits": 0,
+  "old_failed_run_state_preserved": true,
+  "post_embeddings_regenerated": false,
+  "limits": {
+    "post_tokens": 2048,
+    "input_tokens": 4096,
+    "output_tokens": 1024
+  },
+  "numeric_fit_budget_halt_unchanged": true
+}

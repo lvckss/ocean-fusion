@@ -1,0 +1,179 @@
+{
+  "phase": "P03",
+  "protocol_hash": "44aa8d6c059baecef44d435ed006eaa14baf593284face8743b50663260cc9cd",
+  "dependency_receipts": {
+    "p02": {
+      "run": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/autonomous_core_v6",
+      "task": "p02",
+      "evidence": "phases/P02/receipt.json",
+      "evidence_sha256": "e5ccd67060313fc834369daf23db24e12a1b634814728170bc96cdc969ebb963"
+    }
+  },
+  "folds_sha256": "6fb61765bda97f92f3dac1a8a63c8bf88c99eb7578596e4818b5e29b40967cb0",
+  "mask_sha256": "58cdc0f963ece2e911d264a2269eb2b977766f232dbe3164899ecc83b49bc77d",
+  "selection_scope": "training_context_only",
+  "fit_audit": {},
+  "leakage_tests": {
+    "outer_label_mutation": {
+      "passed": true,
+      "log": "phases/P03/guards-0.log",
+      "log_sha256": "765f9c584b25fbce4e3c748a7249e5c5f16bd80f9e07e3a5a12bcac8eaee17ca",
+      "source_hashes": {
+        "experiments/research/__init__.py": "73cb4df6c74495ea7e4d3f7a2d7cd8f3485a4bc16647d59a22b0d4776d7b676e",
+        "experiments/research/auxiliary.py": "d9960e1cbe16e6cecdcfb78ffa611e9534ae44c20bd083bf5d0ac7c64fe00f53",
+        "experiments/research/composition.py": "9877ec35410d713f068b495ae8696519b5aeb8d9163ad026f9b095d4214f6eb1",
+        "experiments/research/corpus_variant.py": "72cf81ea9047b500eeacd1f3985598527f544ce03319a1dd9b434d60766c69c9",
+        "experiments/research/features.py": "2320edddc46a50b2a63be2f94163385ea509bbae568e849290aba038af5f2bd3",
+        "experiments/research/methods.py": "00b23f0a85dce8f46df3e72cce6b5982dde348f97bca974b09721798c10f7bf4",
+        "experiments/research/native.py": "b2d6e396460b511eb9abef137896d04b2e719e58b7bf8e272295d253b928540e",
+        "experiments/research/pipeline.py": "e3b0f044ac5a09e215fd06468de01947606266a55de48349041f3e54d65104e5",
+        "experiments/research/protocol.py": "c07be4a49d04756047b79659db158f2537bee30f3864a69f86b53772232a4560",
+        "experiments/research/questionnaires.py": "12575766c3e3ecbe2de121d858b21f7744eaca5c7efa72aceeca3555bddbf79b",
+        "experiments/research/selection.py": "fd8b18ed487b5f90fae57e53df9ecbfdac5b38d6d3a9fac14d6a678e85375fc0",
+        "experiments/research/tabular.py": "38150bd04815df6032bebaeb822b001fadc9b421a0561e92dfc4cfbd45a40e6c",
+        "experiments/research/verify.py": "124f94fa62f9e1e888304741110d3185d88d8dfb602e94d7ef1545ad8343688b",
+        "bigfive/fusion.py": "6ac191d77c0a4c83e47be4d51c69641185b2f6e3e49004088b2843f074b9e57c",
+        "bigfive/_simplex_large.py": "69903c81e31245e1ec2482815802f640dd417a9e523f5ddd19d372c856ec535e",
+        "experiments/research/jobs/tests/test_q1_bfi2.py": "0bcbacf477b355fc61afa321e8fe0bee7e1b69abcf81bec332b522fbffa1e43c",
+        "experiments/research/jobs/tests/test_simplex_scale.py": "e24d36c3bdab9e08db19a00107bb136a13aa6e735204d49ebccd36145d51091d",
+        "tests/test_research_optimization.py": "d3362edaa5a073fe1b41b206f5f5fdd8198af7d17ece81eb07c5db3b6d424508",
+        "tests/test_research_questionnaires.py": "7cd678a00df2fc9493f390bf053aa07408c222106c3551482e4daf1c1da86a50",
+        "tests/test_research.py": "5d051bcd0a4ba73438b0fdce5f94a0f3f4a3ba01f75c80b82d8f84d613408467",
+        "tests/test_research_methods.py": "b0f0c8bbf80b3fcf0e7d2bf58306b7e99e7b57003f0b98f04cdaac816dd7c31f",
+        "tests/test_research_corpus.py": "c9149b32220a63e475fbda24145ceecb0795855a13f422aa1a9770d32f33d07f",
+        "tests/test_research_adapters.py": "7905f0289a23f246011e551cc6f09f2a9de14d9d772d2965dd31a968c31027d0",
+        "tests/test_prompt_binding.py": "8ec90401d800b5cfd66e9ed25634a9fb1978ebfafbe68357a6bafefb31c8efa3",
+        "tests/test_structured_questionnaires.py": "888810c1a00feab864555cac52b35d275f17bda8bc6ea217c113e15c488213a8",
+        "tests/test_composition.py": "21cfb69535c8bd1019b61da8ac748aa4d4b1cb7001d45b40a13e03a2ceb63a35",
+        "tests/test_automatic_audits.py": "be60818e668068ce2896af642811a889213a0c63951f9592444078384ee2cd71",
+        "tests/test_pipeline.py": "b00f0970c234e09affc5d8a31c9a0553080fc7a0a2eb36cb703b6aa3bedd7a92",
+        "tests/test_quality_dependencies.py": "8ce28c9625ac757c87002b101463e553bf45565be547ccb09af3a716231193e6",
+        "tests/test_context_budget.py": "dd72b080b14b399a58affa954ff5940277041b24063f5657a63b776604904dd5",
+        "tests/test_budget_stop.py": "1869b74279ad2f99bab5433713175dd87af8e59b5a64b54529e4c05678bbeed8"
+      }
+    },
+    "heldout_text_fit_isolation": {
+      "passed": true,
+      "log": "phases/P03/guards-0.log",
+      "log_sha256": "765f9c584b25fbce4e3c748a7249e5c5f16bd80f9e07e3a5a12bcac8eaee17ca",
+      "source_hashes": {
+        "experiments/research/__init__.py": "73cb4df6c74495ea7e4d3f7a2d7cd8f3485a4bc16647d59a22b0d4776d7b676e",
+        "experiments/research/auxiliary.py": "d9960e1cbe16e6cecdcfb78ffa611e9534ae44c20bd083bf5d0ac7c64fe00f53",
+        "experiments/research/composition.py": "9877ec35410d713f068b495ae8696519b5aeb8d9163ad026f9b095d4214f6eb1",
+        "experiments/research/corpus_variant.py": "72cf81ea9047b500eeacd1f3985598527f544ce03319a1dd9b434d60766c69c9",
+        "experiments/research/features.py": "2320edddc46a50b2a63be2f94163385ea509bbae568e849290aba038af5f2bd3",
+        "experiments/research/methods.py": "00b23f0a85dce8f46df3e72cce6b5982dde348f97bca974b09721798c10f7bf4",
+        "experiments/research/native.py": "b2d6e396460b511eb9abef137896d04b2e719e58b7bf8e272295d253b928540e",
+        "experiments/research/pipeline.py": "e3b0f044ac5a09e215fd06468de01947606266a55de48349041f3e54d65104e5",
+        "experiments/research/protocol.py": "c07be4a49d04756047b79659db158f2537bee30f3864a69f86b53772232a4560",
+        "experiments/research/questionnaires.py": "12575766c3e3ecbe2de121d858b21f7744eaca5c7efa72aceeca3555bddbf79b",
+        "experiments/research/selection.py": "fd8b18ed487b5f90fae57e53df9ecbfdac5b38d6d3a9fac14d6a678e85375fc0",
+        "experiments/research/tabular.py": "38150bd04815df6032bebaeb822b001fadc9b421a0561e92dfc4cfbd45a40e6c",
+        "experiments/research/verify.py": "124f94fa62f9e1e888304741110d3185d88d8dfb602e94d7ef1545ad8343688b",
+        "bigfive/fusion.py": "6ac191d77c0a4c83e47be4d51c69641185b2f6e3e49004088b2843f074b9e57c",
+        "bigfive/_simplex_large.py": "69903c81e31245e1ec2482815802f640dd417a9e523f5ddd19d372c856ec535e",
+        "experiments/research/jobs/tests/test_q1_bfi2.py": "0bcbacf477b355fc61afa321e8fe0bee7e1b69abcf81bec332b522fbffa1e43c",
+        "experiments/research/jobs/tests/test_simplex_scale.py": "e24d36c3bdab9e08db19a00107bb136a13aa6e735204d49ebccd36145d51091d",
+        "tests/test_research_optimization.py": "d3362edaa5a073fe1b41b206f5f5fdd8198af7d17ece81eb07c5db3b6d424508",
+        "tests/test_research_questionnaires.py": "7cd678a00df2fc9493f390bf053aa07408c222106c3551482e4daf1c1da86a50",
+        "tests/test_research.py": "5d051bcd0a4ba73438b0fdce5f94a0f3f4a3ba01f75c80b82d8f84d613408467",
+        "tests/test_research_methods.py": "b0f0c8bbf80b3fcf0e7d2bf58306b7e99e7b57003f0b98f04cdaac816dd7c31f",
+        "tests/test_research_corpus.py": "c9149b32220a63e475fbda24145ceecb0795855a13f422aa1a9770d32f33d07f",
+        "tests/test_research_adapters.py": "7905f0289a23f246011e551cc6f09f2a9de14d9d772d2965dd31a968c31027d0",
+        "tests/test_prompt_binding.py": "8ec90401d800b5cfd66e9ed25634a9fb1978ebfafbe68357a6bafefb31c8efa3",
+        "tests/test_structured_questionnaires.py": "888810c1a00feab864555cac52b35d275f17bda8bc6ea217c113e15c488213a8",
+        "tests/test_composition.py": "21cfb69535c8bd1019b61da8ac748aa4d4b1cb7001d45b40a13e03a2ceb63a35",
+        "tests/test_automatic_audits.py": "be60818e668068ce2896af642811a889213a0c63951f9592444078384ee2cd71",
+        "tests/test_pipeline.py": "b00f0970c234e09affc5d8a31c9a0553080fc7a0a2eb36cb703b6aa3bedd7a92",
+        "tests/test_quality_dependencies.py": "8ce28c9625ac757c87002b101463e553bf45565be547ccb09af3a716231193e6",
+        "tests/test_context_budget.py": "dd72b080b14b399a58affa954ff5940277041b24063f5657a63b776604904dd5",
+        "tests/test_budget_stop.py": "1869b74279ad2f99bab5433713175dd87af8e59b5a64b54529e4c05678bbeed8"
+      }
+    }
+  },
+  "artifact_reuse": {
+    "post_embeddings_regenerated": false,
+    "training_moments_reused": true
+  },
+  "individual_complete": true,
+  "complementarity_complete": true,
+  "negative_results_retained": true,
+  "budget": {
+    "seconds": 2191312,
+    "codex_calls": 64,
+    "gpu_hours": 53.34499976301306,
+    "cpu_job_hours": 146.5401113407347,
+    "fits_recorded": 260772,
+    "disk_bytes": 30265644279,
+    "input_tokens": 19492447,
+    "output_tokens": 4731985
+  },
+  "external_scores_released": false,
+  "violations": [],
+  "complete": false,
+  "human_validation": false,
+  "human_intervention_required": false,
+  "research_status": "exploratory_automated_audit",
+  "experiments": {
+    "base": {
+      "directory": "phases/P03/experiments/base",
+      "predictions_sha256": "d5610225b81ce088aa7fc833608d99c65562d38fdbb438bab30a6a37ce0a5da2",
+      "fit_receipts_sha256": "ce98c9f7b83c6d72ac1f07197cf2f4b7bd264734300ccccc30052d96018d0361",
+      "metrics": {
+        "RMSE_global": 29.008213364837072,
+        "RMSE_medio": 28.975749137994775,
+        "por_rasgo": {
+          "agreeableness": 29.619559545324943,
+          "openness": 27.00018581385719,
+          "conscientiousness": 29.22177570503028,
+          "extraversion": 28.193576156513398,
+          "neuroticism": 30.84364846924805
+        },
+        "MAE_por_rasgo": {
+          "agreeableness": 25.86433041995582,
+          "openness": 22.84411334597859,
+          "conscientiousness": 25.20059043906551,
+          "extraversion": 24.272758494735346,
+          "neuroticism": 27.01079577439052
+        },
+        "Pearson_por_rasgo": {
+          "agreeableness": 0.32326433777620395,
+          "openness": 0.2356279146966447,
+          "conscientiousness": 0.2330337611055881,
+          "extraversion": 0.4098396171636701,
+          "neuroticism": 0.2967320676999477
+        }
+      }
+    },
+    "F1": {
+      "directory": "phases/P03/experiments/F1",
+      "predictions_sha256": "b9bb77fc29f93f713f42220f40fc4dffff3024ae7ec1f2bf8ac8fcee5ab8b1c4",
+      "fit_receipts_sha256": "ce7acba9811d7f150ed99e5186521a608db7c4a89c2439421f1243a60e7ebaac",
+      "metrics": {
+        "RMSE_global": 29.21463794070978,
+        "RMSE_medio": 29.17796457555439,
+        "por_rasgo": {
+          "agreeableness": 29.808064672427722,
+          "openness": 26.912395811953903,
+          "conscientiousness": 29.71895704879974,
+          "extraversion": 28.468420816092507,
+          "neuroticism": 30.981984528498103
+        },
+        "MAE_por_rasgo": {
+          "agreeableness": 25.908728378419976,
+          "openness": 22.74202688877509,
+          "conscientiousness": 25.396927056083378,
+          "extraversion": 24.372958572343805,
+          "neuroticism": 27.054586250262407
+        },
+        "Pearson_por_rasgo": {
+          "agreeableness": 0.296784588476501,
+          "openness": 0.2500519451325426,
+          "conscientiousness": 0.16929879916055637,
+          "extraversion": 0.3727461827319163,
+          "neuroticism": 0.28071685574593463
+        }
+      }
+    }
+  }
+}

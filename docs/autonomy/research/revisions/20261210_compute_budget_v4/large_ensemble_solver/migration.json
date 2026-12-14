@@ -1,0 +1,14 @@
+{
+  "time": 1796934572.8406649,
+  "action": "Use existing supervisor STOP for autonomous_compute_v4_entry controller only. Current P01 worker keeps running and retains receipt/checkpoints, no process termination.",
+  "reason": "Prevent later >8-branch flat fusion from failing or forcing model pruning; preserve frozen source until P01 worker and independent kernel contract are terminal, then activate tested same-objective large solver under fresh contract.",
+  "research_continues": [
+    "P01 existing worker",
+    "matched_kernel_late_v5",
+    "teacher_bfi2_v5_chunk03"
+  ],
+  "goal_remains_active": true,
+  "user_intervention_required": false,
+  "old_sources_changed": false,
+  "next_contract": "Rerun P00/P01 under fresh source hashes using exact-compatible cached small-ensemble results, then continue remaining phases. Old states/receipts are preserved; never manufacture P01 acceptance in old state."
+}

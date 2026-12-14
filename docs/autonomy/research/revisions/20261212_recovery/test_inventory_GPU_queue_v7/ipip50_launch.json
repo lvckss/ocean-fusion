@@ -1,0 +1,36 @@
+{
+  "created": 1797107184.972854,
+  "plan": "docs/autonomy/research/TEACHER_IPIP50_TEST_V7.md",
+  "old_plan_sha256": "e50226781220627d00541a6437539d7a12ca8d53293f37d53e6903a6efc4479f",
+  "new_plan_sha256": "09fabc769b37f64ba8016d9c57de223f759c58df408f91bdd7aa8330f8a3e85e",
+  "predecessor_whole_worker": {
+    "pid": 1866350,
+    "identity": [
+      "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+      "3391511"
+    ]
+  },
+  "controller_pid": 1999515,
+  "controller_identity": [
+    "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+    "3558314"
+  ],
+  "protected_files": 33,
+  "generation_sources_modified": false,
+  "labels_used": false,
+  "budgets_modified": false,
+  "supervisor_modified": false,
+  "argv": [
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/.venv/bin/python",
+    "-u",
+    "-m",
+    "experiments.autonomy.run",
+    "run",
+    "--plan",
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/docs/autonomy/research/TEACHER_IPIP50_TEST_V7.md",
+    "--output",
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/teacher_ipip50_test_v7",
+    "--codex",
+    "codex"
+  ]
+}

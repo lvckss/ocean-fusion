@@ -1,0 +1,12 @@
+{
+  "updated": 1796932346.4313724,
+  "plan": "docs/autonomy/research/Q1_BFI2_FIRST_V5.md",
+  "plan_sha256": "07cd3b387a64825cc75d64aff78172a11d5eb40fb575e30aaf67079a23b2b0df",
+  "sources": {
+    "experiments/research/jobs/q1_bfi2.py": "9bc5bd7e6496ca65b54f183a5fff3dc6bad42d3bd5285dfc0f49cf7229a31f19",
+    "experiments/research/jobs/tests/test_q1_bfi2.py": "6dc8b255932030b2287f0b919e8b84c12907751e4e4ec46674de5c54b94ab1cd"
+  },
+  "started": false,
+  "scientific_prerequisite": "All1611 accepted teacher authors; current generation continues independently",
+  "no_neural_code_yet": true
+}

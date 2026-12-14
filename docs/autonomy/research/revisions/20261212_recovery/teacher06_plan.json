@@ -1,0 +1,11 @@
+{
+  "time": 1797074287.3470426,
+  "plan": "docs/autonomy/research/TEACHER_BFI2_V5_CHUNK06.md",
+  "sha256": "8dfb9f439f5c66b2ecbe062d288d4e1abebb2056d8f933ee2ed1109b41446dad",
+  "source05_native_accepted": true,
+  "next_generation_authors_max": 128,
+  "effective_records_after_source05": 668,
+  "full_study_required": 1611,
+  "Q1_training_required": 1288,
+  "economic_spending": 0
+}

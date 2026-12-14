@@ -1,0 +1,11 @@
+{
+  "created": 1797106674.8095627,
+  "scope": "prospective_all37_source_admissible_block_ablations_not_full_adaptiveP03",
+  "plan": "docs/autonomy/research/MATCHED_KERNEL_ABLATIONS_ZERO_MBTI_V8.md",
+  "plan_sha256": "ab2417234a6b076204558071bc5d4f325e7037fc778d67299423a6a48a1a3f3f",
+  "source_sha256": "1595e691c24b684c24ba91428e1ab16cedd14d1ab75beae6ac1f89c9221cf965",
+  "original_ablation_definitions_preserved": true,
+  "source_exclusion_not_RMSE_driven": true,
+  "nested_evaluation_or_budgets_changed": false,
+  "existing_supervisor_unchanged": true
+}

@@ -1,0 +1,122 @@
+# Controles mean-MLP semantic en CPU
+
+Reutilizar exactamente el modelo y entrenador existentes. CPUFP32 es una
+variante explícita de ejecución; no se mezclan checkpoints con CUDABF16.
+Trece procedimientos, nestedCV5×3, normalización/parada/selección internas,
+validación real de modelos y complementariedad. Ninguna arquitectura ROME.
+
+```autonomy
+{
+  "enabled": true,
+  "max_seconds": 72000,
+  "max_codex_calls": 2,
+  "codex_timeout": 600,
+  "review_attempts": 2,
+  "environment": {
+    "OMP_NUM_THREADS": "4",
+    "MKL_NUM_THREADS": "4",
+    "OPENBLAS_NUM_THREADS": "4",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "HF_HUB_DISABLE_TELEMETRY": "1",
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "CUDA_VISIBLE_DEVICES": ""
+  },
+  "protected": [
+    "experiments/autonomy/*.py",
+    "experiments/semantic_mil/*.py",
+    "experiments/semantic_mil/protocol.json",
+    "experiments/joint_fusion/*.py",
+    "bigfive/*.py",
+    "tests/*.py",
+    "docs/autonomy/RESEARCH_PLAN.md",
+    "docs/autonomy/research/PHASES.json",
+    "docs/autonomy/research/PROMPTS.md",
+    "docs/autonomy/research/AUDIT_POLICY.md",
+    "docs/autonomy/research/DECODING.md",
+    "docs/autonomy/research/EXECUTION.md",
+    "docs/autonomy/research/revisions/20261210_llm_audit_v3/change.json",
+    "docs/audits/rome_20261209.json",
+    "data/authors_train.csv",
+    "data/authors_test.csv",
+    "data/features_v3/tfidf_full/folds.csv",
+    "data/features_v3/tfidf_full/target_mask_train.npy",
+    "data/processed_v3/manifest.json",
+    "data/features_v3/estilo/manifest.json",
+    "data/features_v3/post_embeddings/inputs/manifest.json",
+    "data/features_v3/post_embeddings/*/manifest.json",
+    "data/models/research/*/source.json",
+    "experiments/results/research_bigfive_v1/inputs/*-60.json",
+    "experiments/results/research_bigfive_v1/inputs/ipip50.json",
+    "experiments/results/research_bigfive_v1/corpus_audit_v3/audit.json",
+    "experiments/results/research_bigfive_v1/corpus_audit_v3/annotations.csv",
+    "experiments/results/research_bigfive_v1/corpus_audit_certificate_v3/audit_certificate.json",
+    "pyproject.toml",
+    "uv.lock",
+    "docs/audits/alejandro_20261209.json",
+    "experiments/results/research_bigfive_v1/inputs/alejandro_autodesc_source.py",
+    "docs/autonomy/research/revisions/20261210_llm_audit_v3/flat_composition_correction.json",
+    "experiments/research/__init__.py",
+    "experiments/research/protocol.py",
+    "experiments/research/tabular.py",
+    "experiments/research/native.py",
+    "experiments/research/composition.py",
+    "experiments/research/pipeline.py",
+    "experiments/research/verify.py",
+    "experiments/research/features.py",
+    "experiments/research/methods.py",
+    "experiments/research/auxiliary.py",
+    "experiments/research/selection.py",
+    "experiments/research/questionnaires.py",
+    "experiments/research/corpus_variant.py",
+    "experiments/research/audits.py",
+    "experiments/research/generation.py",
+    "docs/autonomy/research/revisions/20261210_compute_budget_v4/change.json",
+    "docs/autonomy/research/revisions/20261210_compute_budget_v4/before/experiments/research/tabular.py",
+    "docs/autonomy/research/revisions/20261210_compute_budget_v4/cache_isolation_fix.json",
+    "docs/autonomy/research/revisions/20261210_compute_budget_v4/entry_receipt_fields.json",
+    "experiments/research/jobs/selection.py",
+    "experiments/research/jobs/fixed_fusion.py",
+    "experiments/research/jobs/q1_bfi2.py",
+    "experiments/research/jobs/tests/test_q1_bfi2.py",
+    "experiments/research/inference/teacher.py",
+    "experiments/research/contexts.py",
+    "experiments/research/structured.py",
+    "experiments/research/jobs/verify_fusion.py",
+    "experiments/research/diagnostics/test_fixed_fusion_proof.py",
+    "docs/autonomy/research/revisions/20261212_recovery/native_review_allocation_v6/change.json",
+    "docs/autonomy/research/revisions/20261212_recovery/native_review_allocation_v6/PHASES.json",
+    "experiments/research/jobs/mean_mlp_cpu.py",
+    "experiments/research/jobs/verify_mean_mlp.py",
+    "experiments/research/diagnostics/test_mean_mlp_cpu.py",
+    "docs/autonomy/research/revisions/20261212_recovery/mean_MLP_CPU_v6/actual_tests.json",
+    "docs/autonomy/research/revisions/20261212_recovery/mean_MLP_CPU_v6/actual_tests.log",
+    "docs/autonomy/research/revisions/20261212_recovery/mean_MLP_CPU_v6/actual_input_preflight.json"
+  ],
+  "tasks": [
+    {
+      "id": "semantic-mean-mlp-cpu",
+      "criterion": "Execute existing original semantic mean-MLP controls using same nativeSemanticMIL/semantic_fold and2AdamW settings, hidden16/dropout.2,max25epochs/patience5,original20percent stopping subset and seedreplicate. Four fixed components andbaseline, allindividuals plusseparatelyfixedglobal/trait complements:13procedures. Same original5outerfolds/3innerfolds/masks6404observedlabels; complete upstream retuning/crossfit forweights; noouterOOF selection orindividualRMSEpruning. Epochs andoptimizer chosen onlywithin correspondingtraining. CPUFP32 execution is explicitdistinct frompriorCUDABF16; neverclaimbit-equivalence oraliasGPUcontexts/checkpoints. Nativefit andcontext keys bindCPUdevice,nativecode,CPUadapter,fit/stoppingauthors,target/masks,data,protocol,seed andselectedepochs. Existingpostembeddings andauthor-balanced momentsreused, noencoder inference orLLM needed. No ROMEarchitecture implementation; Q1acceptanceconditionunchanged. Actualverifierchecks13procedures,65outerpredictions,40outerfusiondesigns240completebranchcrossfits withNoNewFits; additionallyaudits actual80+ nativeCPUcontexts andalluniquecompletedmodelrecords:exactthreeinnersplits,train-onlyearlyStop IDs,normalizer/priors/masks,validzerolabels,selectedoptimizer/epoch andreplicaseed rules. Exportactualpercontext outcomes plusfullhashed checkpointrecords sidecar. Actual3integration testsinclude realnativeCPUtraining,fullcachedfoldreconstruction,no-new-fit rejection,overlaprejection,tamperedcheckpointmask rejection andexactfreshprocessreplaywithdifferentthreaddefaults. Actual8component/1611rowinputpreflight noembeddings;showactual4forfamily. CPUonly,cuda hiddenandassertnotinitialized. Allcumulativebudgets preserved;phase/globalledger sharedwithotherjobs,neverisolatedcostclaim;zero-new-fitsonlyverifier,auditdoesnottrainorinfer. Negativeandcomplementarityresultsretained; nohuman dependency, purchases, newinfrastructure orsourcequalityexcludedMBTI. NewCPUexecutionpreregisteredbeforeitsouteroutcomes, exploratoryresearch afterpreviousobservations. Doesnotcomplete fullP05/P06 hybridintegration/sharedHTSA/ROME/final study.",
+      "command": [
+        "{python}",
+        "-m",
+        "experiments.research.jobs.mean_mlp_cpu",
+        "run",
+        "--output",
+        "{run}",
+        "--family",
+        "semantic"
+      ],
+      "verify": [
+        "{python}",
+        "-c",
+        "import json,sys\nfrom pathlib import Path\nfrom experiments.research.jobs.mean_mlp_cpu import verify,build_components\nfrom experiments.research.jobs.verify_mean_mlp import audit_cpu_components\nfrom experiments.research.jobs.verify_fusion import NoNewFits\nfrom experiments.research.pipeline import Study\nfrom experiments.research.protocol import ROOT,file_hash,ProtocolViolation\nfrom experiments.autonomy.run import atomic\nout=Path(sys.argv[1]).resolve();proof=verify(out);study=Study(out);family=proof['family'];study.current='P05' if family=='semantic' else 'P06'\nprivate=study.study/('numerical_'+family+'_mean_mlp_cpu_v6');components=build_components(study,family,private,NoNewFits())\nrev=ROOT/'docs/autonomy/research/revisions/20261212_recovery/mean_MLP_CPU_v6'\ntests=json.loads((rev/'actual_tests.json').read_text());preflight=json.loads((rev/'actual_input_preflight.json').read_text())\nif not tests['passed'] or tests['tests_run']!=3 or tests['actual_log_sha256']!=file_hash(rev/'actual_tests.log') or tests['source_sha256']!=file_hash(ROOT/'experiments/research/jobs/mean_mlp_cpu.py') or tests['verifier_source_sha256']!=file_hash(ROOT/'experiments/research/jobs/verify_mean_mlp.py') or preflight['source_sha256']!=tests['source_sha256']:raise ProtocolViolation('Actual CPU integration tests/provenance changed')\nwith study.budget.measured('cpu'):actual=audit_cpu_components(components,study.data['y'])\nif actual['actual_contexts_verified']<20*len(components):raise ProtocolViolation('Required originalouter+fullytunedbranch contexts missing')\natomic(out/'actual_CPU_checkpoint_verification.json',actual)\nproof['actual_CPU_checkpoint_verification']={k:v for k,v in actual.items() if k!='actual_checkpoint_records'}\nproof['actual_CPU_checkpoint_verification']['all_checkpoint_file_records_sidecar']={'file':'actual_CPU_checkpoint_verification.json','sha256':file_hash(out/'actual_CPU_checkpoint_verification.json')}\nproof['actual_executed_integration_tests']=tests\nproof['actual_original_input_components_verified']=[r for r in preflight['records'] if r['family']==family]\nusage=json.loads((out.parent/'usage.json').read_text());before=json.loads((out/'usage_before_MLP.json').read_text())\nif before['created']!=usage['created'] or before['limits']!=usage['limits']:raise ProtocolViolation('Cumulative resources reset/changed')\natomic(out/'usage_after_MLP.json',usage)\nproof['actual_resource_ledger'].update(after_sha256=file_hash(out/'usage_after_MLP.json'),actual_shared_global_spending=usage['spent'],actual_phase_spending=usage['phase_spent'][study.current])\natomic(out/'mean_mlp.json',proof)\nprint(json.dumps({'actual_contexts':actual['actual_contexts_verified'],'actual_unique_checkpoints':actual['actual_unique_CPU_checkpoints_verified'],'new_fits_or_inference_for_checkpoint_audit':0,'procedures':len(proof['experiments'])}))\n",
+        "{run}"
+      ],
+      "evidence": "mean_mlp.json",
+      "timeout": 70000,
+      "attempts": 1
+    }
+  ]
+}
+```

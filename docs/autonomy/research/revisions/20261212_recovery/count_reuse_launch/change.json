@@ -1,0 +1,22 @@
+{
+  "updated": 1797083742.5124395,
+  "action": "Launch originalseven textprocedures using exactcountreuse after4 actualfullfoldchecks; preserveclosedoldjobandallcosts",
+  "native_plan_sha256": "fa36c1ac26ba663dbb9293ad089e30f55e117543851c9c2256817174e860a138",
+  "full_equivalence_sha256": "19595e1e5f558cb6cece869647519b874f15ee00f6df1ae6e4beee7073fdc1f3",
+  "controlled_transition_sha256": "9c3f60a6bedd9a9c51cd52d4bc250f539e9509b890ed335aec4c8a38479fd112",
+  "all5outer_prediction_and_receipt_reuse_sha256": "cbee704187b246be6663dd893d6e0c3af6ddacdfb54ae7404ee311ba2b7e88b8",
+  "before": {
+    "docs/autonomy/research/EXECUTION_STATUS.md": "0bf6a9c092bd8a2f881ae4f125188c6de10aa92f49f8240c87f3f31f5736e721",
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "dc95919417d9fa244c564587894364e98d348662ea61c233b365f2dc2a6cfe73",
+    "experiments/results/research_bigfive_v1/execution_status.json": "d6ee89cff80bba6f74dc179071d151b983c5b83f93f1f364cfa44df9d53a66d4",
+    "experiments/results/research_bigfive_v1/live_scientific_v5.json": "9bf770320b98c5c35f10bd1181f5cf849f5c0f52c5943cbc16dfc5c9cf4f1ba3"
+  },
+  "after": {
+    "docs/autonomy/research/EXECUTION_STATUS.md": "f12ca5acdf02e677d1afca7600d68939da71087a1de80db55cbdce16b905cc7e",
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "2792dcce11b1effbe7e41d4b0fc998956cf14b5f7ba4d342e439d50821d4da70",
+    "experiments/results/research_bigfive_v1/execution_status.json": "8467ee2d21d22627ffd3597e75ad459d5e7d62eb9fbf5b7684fb6ec64546114c",
+    "experiments/results/research_bigfive_v1/live_scientific_v5.json": "be1b9c830fb0cb9ab39d2531faf795c7c603814ff5fdc7ff9b2ffea375cbeaff"
+  },
+  "scientific_method_or_budget_limits_changed": false,
+  "research_complete": false
+}

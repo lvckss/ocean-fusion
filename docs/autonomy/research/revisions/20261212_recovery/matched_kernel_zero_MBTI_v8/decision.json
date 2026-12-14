@@ -1,0 +1,13 @@
+{
+  "created": 1797104931.4404674,
+  "scope": "prospective_real_nested_kernel_late_zero_M4_not_full_adaptive_P03",
+  "plan": "docs/autonomy/research/MATCHED_KERNEL_LATE_ZERO_MBTI_V8.md",
+  "plan_sha256": "22f02af2b53518453f2577b92811e0e8f6b286de4708dc77f8c92beda4227f13",
+  "source_sha256": "faeda2d35dfeb31a1c371fa78dd04de4dee4ed035898ad164d0ec8e7e8f40dc9",
+  "actual_synthetic_tests_passed": 2,
+  "actual_tests_log_sha256": "c014afd6701327f2a32cd48728235b74f915f104d76c7c649d716c41d29a21f7",
+  "original_method_and_supervisor_unchanged": true,
+  "active_core_unchanged": true,
+  "source_exclusion_not_external_score_driven": true,
+  "original_phase_and_global_limits_unchanged": true
+}

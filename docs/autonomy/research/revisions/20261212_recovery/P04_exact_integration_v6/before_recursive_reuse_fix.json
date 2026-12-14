@@ -1,0 +1,34 @@
+{
+  "created": 1797086737.6145453,
+  "scope": "actual_full_roster_P04_component_identity_no_predictor_training",
+  "records": [
+    {
+      "component": "autodesc",
+      "reference_identity": "e8c0dd35e5f48c855350e6168952074088c6ac655e0574720077fde38257a0d4",
+      "count_identity": "e8c0dd35e5f48c855350e6168952074088c6ac655e0574720077fde38257a0d4",
+      "identical": true,
+      "actual_views": [
+        "CountDocumentView",
+        "CountDocumentView"
+      ],
+      "actual_author_documents": 1611
+    },
+    {
+      "component": "matched",
+      "reference_identity": "d83727cf672c683318055ad5fd359fa1c61e0892ce0b61eb38560b46c99a2d87",
+      "count_identity": "d83727cf672c683318055ad5fd359fa1c61e0892ce0b61eb38560b46c99a2d87",
+      "identical": true,
+      "actual_views": [
+        "CountDocumentView",
+        "CountDocumentView"
+      ],
+      "actual_author_documents": 1611
+    }
+  ],
+  "existing_numerical_equivalence_sha256": "19595e1e5f558cb6cece869647519b874f15ee00f6df1ae6e4beee7073fdc1f3",
+  "source_sha256": "7ecbfcf682bf696569717bab43720ba3806eea555d9bf984f22d515f2c22ce96",
+  "new_regressor_fits": 0,
+  "new_LLM_calls": 0,
+  "post_embeddings_regenerated": 0,
+  "reference_fold_proof_scope": "all4 fullviews on originalouterfold0, plus arbitraryfit/heldout synthetic tests; this preflight checks actual2 procedure identities, not new predictive evaluation"
+}

@@ -1,0 +1,16 @@
+{
+  "created": 1797093926.6764727,
+  "new_plan": "docs/autonomy/research/Q1_ALL_INVENTORIES_V6.md",
+  "new_plan_sha256": "ea766c5d0468dfcbf534a927a92634176b198c2c4073d8f802dffd026ef64837",
+  "new_job_sha256": "7c7a30ed451e25e4edcbfb3be6e9c24856e61a5ff9919283e37da6917907955f",
+  "tests_source_sha256": "f879918d7a93f92ac363ef01fb79331976804ede7b27367a523f61789fb0112a",
+  "actual_test_log_sha256": "8ccbdfd8bebe57588b504bdc7ca6ca33721a2b4544c58c4168aae76e31c32c4d",
+  "actual_tests_passed": 2,
+  "scientific_data_generated": false,
+  "real_regressors_trained": false,
+  "execution_started": false,
+  "original77_configs_preserved": true,
+  "BFI2_point_compatibility_numerically_verified_on_synthetic": true,
+  "existing_supervisor_unchanged": true,
+  "existing_protocol_and_budgets_unchanged": true
+}

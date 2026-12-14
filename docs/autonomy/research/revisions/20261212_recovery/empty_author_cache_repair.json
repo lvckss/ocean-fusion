@@ -1,0 +1,14 @@
+{
+  "time": 1797072005.482318,
+  "real_bug": "Empty authors502/503 in the same batch had identical signature hashes and one shared file containing author_index502. Source04 veto preserved.",
+  "old_source_sha256": "5eab140fb16eb2cdbc91397e1bc88b22295a7eef4f8f608a27c2c16db40629c2",
+  "new_source_sha256": "c2d9c91528aea77752f1b00063c9a5a15b7d658e2f7451ab9706d0a399f25126",
+  "signature_function_AST_unchanged": true,
+  "prompt_fragment_class_unchanged": true,
+  "repair": "Explicit per-author empty storage keys, legacy reuse only when unambiguous. Regenerate affected fixed batch4 only, no blanket regeneration. Existing raw files retained.",
+  "plan": "docs/autonomy/research/TEACHER_BFI2_V5_CHUNK05.md",
+  "plan_sha256": "6f92115416af9a39eeaac345b25a0e85707f701d7c1f76202966350a4c96520a",
+  "raw_model_or_questionnaire_changed": false,
+  "test_labels_used": false,
+  "economic_spending": 0
+}

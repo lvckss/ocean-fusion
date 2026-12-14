@@ -1,0 +1,247 @@
+{
+  "revision": "0827cf13c722a940a58b44fd0054b32bb5ced979",
+  "files": [
+    {
+      "path": "README.md",
+      "git_blob_sha": "8aa2bec9652e72b9f5812a75afda8bd033c7b272",
+      "url": "https://github.com/JasmineLyf/ROME/blob/0827cf13c722a940a58b44fd0054b32bb5ced979/README.md",
+      "bytes": 8855,
+      "sha256": "ca1176d070206730ef3925180466b0be30199367ca5c2a472595b5911dbc2c66",
+      "git_blob_identity_verified": true
+    },
+    {
+      "path": "data/questionnaire/mbti_questions.txt",
+      "git_blob_sha": "7fdac6444a8b3b1577d648e3e5a97bd3befd766d",
+      "url": "https://github.com/JasmineLyf/ROME/blob/0827cf13c722a940a58b44fd0054b32bb5ced979/data/questionnaire/mbti_questions.txt",
+      "bytes": 4466,
+      "sha256": "ae5434caf736b7785deb5df666e6f7ce35a31e8e2913b5c878213bfd1391139d",
+      "git_blob_identity_verified": true
+    },
+    {
+      "path": "requirements.txt",
+      "git_blob_sha": "6a0827268fe3712801d402fdc8e7c2787ab3fe41",
+      "url": "https://github.com/JasmineLyf/ROME/blob/0827cf13c722a940a58b44fd0054b32bb5ced979/requirements.txt",
+      "bytes": 128,
+      "sha256": "388dfcc50d1394f5f52a59ac9a4374a99faea77cf2360c6f33240d561d7b40a3",
+      "git_blob_identity_verified": true
+    },
+    {
+      "path": "scripts/check_release.py",
+      "git_blob_sha": "352797e43d1249ca5570b420a6be1241ecc90b2d",
+      "url": "https://github.com/JasmineLyf/ROME/blob/0827cf13c722a940a58b44fd0054b32bb5ced979/scripts/check_release.py",
+      "bytes": 3556,
+      "sha256": "ccad1143436452082e9ac7d3faf801ce1dfc4763e67fd87c21d0ed27b5cdf136",
+      "git_blob_identity_verified": true
+    },
+    {
+      "path": "scripts/common.py",
+      "git_blob_sha": "8bd3e6c79127b7b02e769b26f144fbb6d17154b4",
+      "url": "https://github.com/JasmineLyf/ROME/blob/0827cf13c722a940a58b44fd0054b32bb5ced979/scripts/common.py",
+      "bytes": 8364,
+      "sha256": "ad65a8cb729017f01e32850eed0ff686afb48ec85cfd24546bf4b2566e1d6229",
+      "git_blob_identity_verified": true
+    },
+    {
+      "path": "scripts/data/compute_question_weights.py",
+      "git_blob_sha": "cf4c4e6c820282315af012377cea9244647e5933",
+      "url": "https://github.com/JasmineLyf/ROME/blob/0827cf13c722a940a58b44fd0054b32bb5ced979/scripts/data/compute_question_weights.py",
+      "bytes": 884,
+      "sha256": "40e534b65569bb08d351a2dc442148480506c40c880ef4362050a7bd02b2de5f",
+      "git_blob_identity_verified": true
+    },
+    {
+      "path": "scripts/data/datasplit.py",
+      "git_blob_sha": "25148367a173e7395460f4103073e345b03c3f5e",
+      "url": "https://github.com/JasmineLyf/ROME/blob/0827cf13c722a940a58b44fd0054b32bb5ced979/scripts/data/datasplit.py",
+      "bytes": 1144,
+      "sha256": "810778e7368d0a88007f262d20305422cb4ba40948575b5c94eb7434df8d381e",
+      "git_blob_identity_verified": true
+    },
+    {
+      "path": "scripts/data/export_embeddings.py",
+      "git_blob_sha": "99a324632166a09632a9128ac968c6c4c3b998b4",
+      "url": "https://github.com/JasmineLyf/ROME/blob/0827cf13c722a940a58b44fd0054b32bb5ced979/scripts/data/export_embeddings.py",
+      "bytes": 8290,
+      "sha256": "bcf33812b011e5fbae6b353132d3bf51b58125d0780362c8a2c5f64fe1b002f3",
+      "git_blob_identity_verified": true
+    },
+    {
+      "path": "scripts/model_moe.py",
+      "git_blob_sha": "1ff42028689372096f3ba1ad75fa9026aefd4b20",
+      "url": "https://github.com/JasmineLyf/ROME/blob/0827cf13c722a940a58b44fd0054b32bb5ced979/scripts/model_moe.py",
+      "bytes": 1686,
+      "sha256": "0c9185783a9494946d8fba468b0df15454980b3e23556d61ca4fab93f3d45069",
+      "git_blob_identity_verified": true
+    },
+    {
+      "path": "scripts/roleplay/generate.py",
+      "git_blob_sha": "1c9203bd44e0924a9dde6792e75fb2e29fb332e6",
+      "url": "https://github.com/JasmineLyf/ROME/blob/0827cf13c722a940a58b44fd0054b32bb5ced979/scripts/roleplay/generate.py",
+      "bytes": 4475,
+      "sha256": "21cbefa8914ac9ebb9544156e41536e910ede3700fcff3ae1f5ee7e5c73a3a95",
+      "git_blob_identity_verified": true
+    },
+    {
+      "path": "scripts/roleplay/mbti_questionnaire.py",
+      "git_blob_sha": "af5efb8f9bdf80b98eb6fa2bf95339bf5c248703",
+      "url": "https://github.com/JasmineLyf/ROME/blob/0827cf13c722a940a58b44fd0054b32bb5ced979/scripts/roleplay/mbti_questionnaire.py",
+      "bytes": 1385,
+      "sha256": "c243c936257bed784bc330228c19676365c26a57df1ec7aacc588be240b1cfc6",
+      "git_blob_identity_verified": true
+    },
+    {
+      "path": "scripts/run_experiments.py",
+      "git_blob_sha": "212c475899832abe04bc9a8a3f0356cac6622edb",
+      "url": "https://github.com/JasmineLyf/ROME/blob/0827cf13c722a940a58b44fd0054b32bb5ced979/scripts/run_experiments.py",
+      "bytes": 1590,
+      "sha256": "36d3585a00e9ab2577d9a7ee26227b14e277e1a07d041d12d6e85855099d6f61",
+      "git_blob_identity_verified": true
+    },
+    {
+      "path": "scripts/train_answer_pretrain.py",
+      "git_blob_sha": "f472c08b50ada9d778cb1b19ec51a416167db8e6",
+      "url": "https://github.com/JasmineLyf/ROME/blob/0827cf13c722a940a58b44fd0054b32bb5ced979/scripts/train_answer_pretrain.py",
+      "bytes": 4140,
+      "sha256": "5a88af4b5c371aee85426208f0093d77776bea368f4006b7d576e4ab68fd2532",
+      "git_blob_identity_verified": true
+    },
+    {
+      "path": "scripts/train_detect.py",
+      "git_blob_sha": "dd560c67ed6aa175c46f620fb92da45b4b4ed5da",
+      "url": "https://github.com/JasmineLyf/ROME/blob/0827cf13c722a940a58b44fd0054b32bb5ced979/scripts/train_detect.py",
+      "bytes": 10806,
+      "sha256": "9ee7a47b394a56cf1d13fbcdc87165c08573b7cde4f26b6e1f1b7e833c8a3b0d",
+      "git_blob_identity_verified": true
+    },
+    {
+      "path": "tests/test_paper_alignment.py",
+      "git_blob_sha": "b1385bafddc5f6d1244c42664435af741e3f77a2",
+      "url": "https://github.com/JasmineLyf/ROME/blob/0827cf13c722a940a58b44fd0054b32bb5ced979/tests/test_paper_alignment.py",
+      "bytes": 16078,
+      "sha256": "cfc7fd101239d91e66246e8e20e7d30bc6c87548a4256d57c929f508f6565978",
+      "git_blob_identity_verified": true
+    }
+  ],
+  "schema_version": 1,
+  "review_date": "2026-12-09",
+  "purpose": "ROME static source/paper review and research plan revision; no experiments executed",
+  "paper": {
+    "url": "https://arxiv.org/abs/2512.08814",
+    "version": "v2",
+    "version_date": "2026-10-20",
+    "html_sha256": "69d5565b2945ebec5e1ff3dd03fe05fb3e3d381bcc579793f2cda3ba6c6d6da7"
+  },
+  "BFI2_sources": [
+    {
+      "url": "https://www.colby.edu/wp-content/uploads/2013/08/Soto_John_2017.pdf",
+      "scope": "Original appendix, form/scoring, PDF page 26-27 (one-based); inspected using web PDF tool",
+      "local_pdf_hash": null
+    },
+    {
+      "url": "https://www.ocf.berkeley.edu/~johnlab/bfi",
+      "scope": "Authors instrument description and academic noncommercial research availability"
+    }
+  ],
+  "repository_dataset_downloaded": false,
+  "official_scripts_executed": false,
+  "official_tests_executed": false,
+  "dependencies_installed": false,
+  "models_downloaded": false,
+  "questionnaire_responses_generated": false,
+  "training_started": false,
+  "supervisor_started": false,
+  "observed_source_facts": {
+    "original_question_count": 60,
+    "original_question_scale": [
+      -3,
+      3
+    ],
+    "original_teacher_conditions_on_mbti_label": true,
+    "original_ask_partitions": [
+      "train",
+      "validation"
+    ],
+    "original_ask_excludes_test": true,
+    "original_partition_protocol": "single user-level 60/20/20",
+    "original_moe_routing": "dense_softmax_all_experts",
+    "original_answer_experts": 32,
+    "original_answer_hidden": 1024,
+    "original_priors_scope": "train_users",
+    "original_detection_objective": "SmoothL1_items + 0.05_BCE_MBti",
+    "pandora_task": "MBTI classification, Macro-F1",
+    "paper_bigfive_extension": "BFI-44 on Essays classification, Macro-F1",
+    "regression_reproduction_claimed": false
+  },
+  "plan_changes": {
+    "stage_order": [
+      "P09a direct-response Ridge/CatBoost comparison",
+      "only after P09a: implement P09b",
+      "P09b dense MoE regression",
+      "P10 external evaluation"
+    ],
+    "inventories": [
+      "ROME-MBTI60",
+      "IPIP50",
+      "BFI2-60"
+    ],
+    "Q1_predictor_configurations": 77,
+    "P09b_neural_configurations": 26,
+    "generator_label_policy": "No target labels of any partition or target predictions, including training authors",
+    "label_conditioned_Q4_removed": true,
+    "old_top2_proposal_replaced": true,
+    "same_information_LUAR_control": true,
+    "all_candidates_evaluated_individually_and_conditionally": true,
+    "negative_results_retained": true,
+    "outer_folds": 5,
+    "inner_folds": 3,
+    "test_labels_inaccessible": true,
+    "cross_contract_budgets_cumulative": true,
+    "research_execution_enabled": false
+  },
+  "changed_document_fingerprints": [
+    {
+      "path": "docs/autonomy/RESEARCH_PLAN.md",
+      "sha256_before": "164d7d9fbd14a894712772ad0216910f5cb27b26eec96483022bb6e0bdcea6c3",
+      "sha256_after": "3cd7d8c50e486bcc812a374716812fea185ac5d43deadc4760e7d95f2d826f49"
+    },
+    {
+      "path": "docs/autonomy/research/PHASES.json",
+      "sha256_before": "09bee0c3073c2fd9d72943737305c8e68ee126741564e39565c541137e329b91",
+      "sha256_after": "45da389e688d6bb2b6b2797046af752fe55c8cd1aee5302dcb7194c4515d7b7f"
+    },
+    {
+      "path": "docs/autonomy/research/PROMPTS.md",
+      "sha256_before": "af74369ae96e4fa72735d6bdb196ef2a997d8d0a7234f355e50f4aea5b3d10cb",
+      "sha256_after": "d8fddab7ab5e11d296b8cc946638091ddf0fde04817ac25f82427db5c888a4fa"
+    },
+    {
+      "path": "docs/autonomy/research/EXECUTION.md",
+      "sha256_before": "3ca3ef3a44d54ea44c350c27d61977eca36ff028804b13db2507f3a3ba4c1016",
+      "sha256_after": "ad085e3e20980c22b255dec8a2fd5fe93611b67b6993522d09df4ba4d2f9e72e"
+    },
+    {
+      "path": "README.md",
+      "sha256_before": "049a7d2d96d32fc40df8ddd15b5f29897406a2f56d08752350870576bb176d61",
+      "sha256_after": "5ff9db0e8cc0f48089a544b9c5c80ffc118e13ea693ede81bbe074e9841deaaa"
+    },
+    {
+      "path": "docs/autonomy/README.md",
+      "sha256_before": "a8a713c08e85c78c3758bff842d524496093c54df02e4738b8c930e1d512582d",
+      "sha256_after": "b838bcaf2c28b95d4386891e91c57c0bfc491f193cdcff3e73d1724a8d3624db"
+    },
+    {
+      "path": "docs/rome_bigfive.md",
+      "sha256_before": null,
+      "sha256_after": "f6e554830d560fb8139bc630c1dfdd0d03923d66906e27694975356d9743a090"
+    }
+  ],
+  "prior_readiness_snapshot": "docs/audits/research_readiness_20261209.json",
+  "prior_snapshot_preserved": true,
+  "pending": [
+    "Official questionnaire texts/keys must be materialized and signed",
+    "Q1 generation/backend, nested baselines and scientific verifiers not implemented",
+    "Q2/Q3 deliberately not implemented before Q1 comparison",
+    "Local generator resource/quality pilot not executed",
+    "No empirical comparison or new OOF metrics yet"
+  ]
+}

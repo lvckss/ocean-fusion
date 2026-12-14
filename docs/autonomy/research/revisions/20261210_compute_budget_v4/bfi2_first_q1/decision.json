@@ -1,0 +1,25 @@
+{
+  "time": 1796932100.1871624,
+  "decision": "Evaluate BFI2 first with the complete original 1611-author roster, before implementing ROME; remaining inventories remain planned, no P09 completion claim.",
+  "reason": "Fixed batched teacher generation improves observed cost; BFI2 is targeted directly to Big Five. Scheduling is based on resource feasibility, never on questionnaire predictive scores (none available).",
+  "fixed_procedures": [
+    "BFI2 Ridge raw/aggregate selected inner-only",
+    "BFI2 CatBoost raw/aggregate selected inner-only",
+    "both matched +LUAR families",
+    "all44 inner selector",
+    "response coverage+post volume Ridge control",
+    "fixed global and trait original-base additions for every family and control"
+  ],
+  "configurations": 44,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "test_labels": false,
+  "generation_target_labels": false,
+  "feature_adjustments_train_only": true,
+  "adaptive_decision_exploratory": true,
+  "quality_interpretation": "Synthetic item answers are hypotheses, not actual psychometric measurements. Predictive exploratory comparison does not imply textual or psychological validity. Existing independent quality audits remain separately reported; they do not justify hiding a negative predictive comparison.",
+  "mandatory_before_neural": "Accepted complete real nested Ridge/CatBoost comparison and complements; no ROME implementation before that evidence.",
+  "local_compute_allocation": "Initial 12 CPU job-hours, 24 wall-hours within original measured P09 total. Reuse point models and Gram caches; actual exhaustion is documented and allocation can be revised autonomously without evaluator changes.",
+  "economic_spending": 0,
+  "supervisor": "experiments.autonomy.run unchanged"
+}

@@ -1,0 +1,38 @@
+{
+  "created": 1797104079.2775848,
+  "scope": "actual_live_P03_complementarity_cache_and_resource_diagnostic",
+  "actual_existing_root_baseline_records": 468,
+  "actual_complete_baseline_records_missing_from_root": 0,
+  "actual_available_source_records_not_relinked_when_already_present": true,
+  "current_base_plus_F1_finished_weight_contexts": [
+    {
+      "file": "experiments/results/research_bigfive_v1/numerical_cache_v3/P03-marginals/base+F1/553369c39c46e5056db7e989e5c47b08b5dab5b51ff68fe1086a3cdaa0ddaf02.joblib",
+      "fit_authors": 686,
+      "predict_authors": 344,
+      "last_written": 1797093308.604752
+    },
+    {
+      "file": "experiments/results/research_bigfive_v1/numerical_cache_v3/P03-marginals/base+F1/13739aca18e3725fd4effd5dfaf515012c8c1a29023cb4872a73eb33b694a413.joblib",
+      "fit_authors": 687,
+      "predict_authors": 343,
+      "last_written": 1797100172.3679411
+    },
+    {
+      "file": "experiments/results/research_bigfive_v1/numerical_cache_v3/P03-marginals/base+F1/5f21b63f777eefbb09b00f5558669b678c8af3b71c8d72909d06991256e20956.joblib",
+      "fit_authors": 686,
+      "predict_authors": 344,
+      "last_written": 1797093308.668752
+    },
+    {
+      "file": "experiments/results/research_bigfive_v1/numerical_cache_v3/P03-marginals/base+F1/cff60444afca752dbcebd23562b11b8ab96b4ffc8dc786cb183493dabf5e7e66.joblib",
+      "fit_authors": 687,
+      "predict_authors": 343,
+      "last_written": 1797100172.4291275
+    }
+  ],
+  "minimum_meta_weight_contexts_for_all_five_outer_folds": 30,
+  "minimum_meta_weight_contexts_formula": "5outer x3inner x2fixedmodes in original adaptiveStack.predict",
+  "not_a_new_predictive_experiment": true,
+  "not_a_stationary_runtime_forecast": true,
+  "source_or_protocol_changed": false
+}

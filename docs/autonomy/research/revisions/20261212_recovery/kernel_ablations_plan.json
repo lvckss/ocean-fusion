@@ -1,0 +1,12 @@
+{
+  "updated": 1797076246.2577844,
+  "plan": "docs/autonomy/research/MATCHED_KERNEL_ABLATIONS_V5.md",
+  "sha256": "df41732203caf88d35023fbbcf7fd8f67b2496383f1d06c94717d6c673bcad35",
+  "source_sha256": "dd88d4a6c642d273ed891f11eaf6d2854da1225edefc24c114add62e2ff6fe3b",
+  "existing_planned_removals_all_retained": true,
+  "new_supervisor": false,
+  "root_numeric_or_evaluation_sources_modified": false,
+  "external_scores_choose_removals": false,
+  "new_model_architecture": false,
+  "GPU_usage": false
+}

@@ -1,0 +1,16 @@
+{
+  "time": 1797077803.3212461,
+  "action": "Record actual exact-control acceleration and controlled preparation cancellation with preserved cumulative costs",
+  "before": {
+    "docs/autonomy/research/EXECUTION_STATUS.md": "426c28b6ddfaec1e8597391c4446274921c12611a15b9271bc4672bdcaa74d6f",
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "41ef8406abc3bc769e1174201f7cf287221ffca0415a111570a0a24e19a2fcfd",
+    "experiments/results/research_bigfive_v1/execution_status.json": "ebe1d415da7a643b164c4c79d434303c48f2698da89764ab4bdbe0e1e87942c7"
+  },
+  "after": {
+    "docs/autonomy/research/EXECUTION_STATUS.md": "afecd244aac88a6273ce5799ea2e38b7c616ff5fb99663a9cec5dc702106ac15",
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "6b4e7cf53180d01e51b7d83c514cc3a11897b3c1c1514e1c244be6ceefb4a295",
+    "experiments/results/research_bigfive_v1/execution_status.json": "7595e24577c3d67fc8999e177a3a1862697ea779fb56a7c3861b1df41330b2e3"
+  },
+  "full_study_complete": false,
+  "protocol_or_supervisor_changed": false
+}

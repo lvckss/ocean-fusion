@@ -1,0 +1,118 @@
+{
+  "time": 1797077532.2190845,
+  "synthetic_cases": 2000,
+  "synthetic_exact_indices": true,
+  "real_authors_compared": 13,
+  "all_real_control_indices_exactly_equal": true,
+  "real_cases": [
+    {
+      "author": 0,
+      "posts": 198,
+      "selected": 32,
+      "original_seconds": 0.0030660810007248074,
+      "fast_seconds": 0.000297566999506671,
+      "exact_control_indices_equal": true
+    },
+    {
+      "author": 1,
+      "posts": 2365,
+      "selected": 874,
+      "original_seconds": 0.7014882989997204,
+      "fast_seconds": 0.0034546380002211663,
+      "exact_control_indices_equal": true
+    },
+    {
+      "author": 2,
+      "posts": 6535,
+      "selected": 810,
+      "original_seconds": 3.246725633999631,
+      "fast_seconds": 0.009489420000136306,
+      "exact_control_indices_equal": true
+    },
+    {
+      "author": 3,
+      "posts": 138,
+      "selected": 31,
+      "original_seconds": 0.002937092999673041,
+      "fast_seconds": 0.0002495079997970606,
+      "exact_control_indices_equal": true
+    },
+    {
+      "author": 4,
+      "posts": 3650,
+      "selected": 245,
+      "original_seconds": 0.6589434030001939,
+      "fast_seconds": 0.0050642220003283,
+      "exact_control_indices_equal": true
+    },
+    {
+      "author": 50,
+      "posts": 1264,
+      "selected": 188,
+      "original_seconds": 0.13570680900011212,
+      "fast_seconds": 0.0019207519999326905,
+      "exact_control_indices_equal": true
+    },
+    {
+      "author": 100,
+      "posts": 1359,
+      "selected": 239,
+      "original_seconds": 0.17230816500068613,
+      "fast_seconds": 0.003430536999985634,
+      "exact_control_indices_equal": true
+    },
+    {
+      "author": 200,
+      "posts": 552,
+      "selected": 141,
+      "original_seconds": 0.03405100100007985,
+      "fast_seconds": 0.0007046240007184679,
+      "exact_control_indices_equal": true
+    },
+    {
+      "author": 500,
+      "posts": 1360,
+      "selected": 181,
+      "original_seconds": 0.13900445799936278,
+      "fast_seconds": 0.0014115270005277125,
+      "exact_control_indices_equal": true
+    },
+    {
+      "author": 1000,
+      "posts": 14,
+      "selected": 6,
+      "original_seconds": 5.8319999880040996e-05,
+      "fast_seconds": 6.107900026108837e-05,
+      "exact_control_indices_equal": true
+    },
+    {
+      "author": 1287,
+      "posts": 91,
+      "selected": 34,
+      "original_seconds": 0.0017892129999381723,
+      "fast_seconds": 0.0002399280001554871,
+      "exact_control_indices_equal": true
+    },
+    {
+      "author": 1288,
+      "posts": 8357,
+      "selected": 1248,
+      "original_seconds": 6.429619669000203,
+      "fast_seconds": 0.008456051000393927,
+      "exact_control_indices_equal": true
+    },
+    {
+      "author": 1610,
+      "posts": 510,
+      "selected": 114,
+      "original_seconds": 0.04533398500007024,
+      "fast_seconds": 0.0013017080000281567,
+      "exact_control_indices_equal": true
+    }
+  ],
+  "helper_sha256": "1b0ec225b3553465648d4f8a25e384dec3c6c0573d3a87d361ace8ba14d76337",
+  "original_source_sha256": "e3b0f044ac5a09e215fd06468de01947606266a55de48349041f3e54d65104e5",
+  "target_labels_read": false,
+  "original_total_seconds": 11.571032130000276,
+  "fast_total_seconds": 0.03608156100199267
+}

@@ -1,0 +1,11 @@
+{
+  "time": 1797073411.1319253,
+  "plan": "docs/autonomy/research/Q1_BFI2_FIRST_V7.md",
+  "sha256": "8c5c84d8736e5800e95d9bbf6db559b3f92d27a98276f4769cab6779b8f6770a",
+  "source_sha256": "be3aa18a7ced8cd7d0a365fda522273328d2949c171a15b984f31fed415ead13",
+  "tests_passed": 10,
+  "test_labels_accessible": false,
+  "Q1_not_started": true,
+  "all_training_authors_required": 1288,
+  "all_test_author_features_still_required_for_study": 323
+}

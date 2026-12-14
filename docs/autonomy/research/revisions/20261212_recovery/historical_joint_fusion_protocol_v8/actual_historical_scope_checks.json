@@ -1,0 +1,1466 @@
+{
+  "complete": true,
+  "created": 1797107394.6270847,
+  "scope": "historical artifact compatibility diagnostic, not new predictive evaluation",
+  "source_sha256": "226318f36864393153ede3ab777c2905be77b794f8a3208b52f8e85d5c6c6edc",
+  "outer_folds_and_masks_preserved": true,
+  "folds_sha256": "6fb61765bda97f92f3dac1a8a63c8bf88c99eb7578596e4818b5e29b40967cb0",
+  "mask_sha256": "58cdc0f963ece2e911d264a2269eb2b977766f232dbe3164899ecc83b49bc77d",
+  "actual_semantic_contexts_checked": 25,
+  "actual_fusion_procedures_checked": 68,
+  "actual_fusion_outer_fit_scopes_checked": 340,
+  "semantic_checks": [
+    {
+      "branch": "luar_ridge",
+      "outer_fold": 0,
+      "record_sha256": "91533474038c31a1c9256efe1bb60f566f442df7a8bd388e3ee5526e55121776",
+      "outer_predictions_match": true,
+      "selected_calibration_sha256": "b575f2e688f2f13880560cc8cc75ffc087fe313274d0b1bd59f7bfc6b76bd1f8",
+      "hyperparameter_selection_scope": "all outer-training calibration labels",
+      "meta_fold_choices_change_when_own_rows_removed": [
+        false,
+        false,
+        true
+      ],
+      "independently_reselected_complete_branches": false
+    },
+    {
+      "branch": "luar_ridge",
+      "outer_fold": 1,
+      "record_sha256": "c1db63744280f070d9a9b074719afc7f71c40fde0c82e615f4ed9cecb204f7f0",
+      "outer_predictions_match": true,
+      "selected_calibration_sha256": "5a3eae1daac8cb9f895ccca918b3e3d8d05f8c6bab9b7b8d6c852ae68a85af39",
+      "hyperparameter_selection_scope": "all outer-training calibration labels",
+      "meta_fold_choices_change_when_own_rows_removed": [
+        true,
+        false,
+        false
+      ],
+      "independently_reselected_complete_branches": false
+    },
+    {
+      "branch": "luar_ridge",
+      "outer_fold": 2,
+      "record_sha256": "50b6a19a46a0ff5fb6ff26144d9d4e8c12a7c670fbf92afafe1a3072dcc046c7",
+      "outer_predictions_match": true,
+      "selected_calibration_sha256": "225e7027cdc1964e6eceae82ad6d4efea8b552bcfc36ec4213989842fc403bf0",
+      "hyperparameter_selection_scope": "all outer-training calibration labels",
+      "meta_fold_choices_change_when_own_rows_removed": [
+        true,
+        true,
+        false
+      ],
+      "independently_reselected_complete_branches": false
+    },
+    {
+      "branch": "luar_ridge",
+      "outer_fold": 3,
+      "record_sha256": "9e6abb0537c84a1278aed9884a7ff5d9fdd6b8eb09bd323dc45a4eecc9bbe4b6",
+      "outer_predictions_match": true,
+      "selected_calibration_sha256": "c6b14381b2279d3816a15e1250e27cec496c24573aaf6115442e2fbc33c6c552",
+      "hyperparameter_selection_scope": "all outer-training calibration labels",
+      "meta_fold_choices_change_when_own_rows_removed": [
+        true,
+        false,
+        false
+      ],
+      "independently_reselected_complete_branches": false
+    },
+    {
+      "branch": "luar_ridge",
+      "outer_fold": 4,
+      "record_sha256": "ef5f4e1f9deb2e5466e6ed6c19a5d9fd755f7f0c5215b552a1e55dff5aea4216",
+      "outer_predictions_match": true,
+      "selected_calibration_sha256": "a642d48878298e015a55644ac10a72e22c68e1764f1013d68fa699d852ca943e",
+      "hyperparameter_selection_scope": "all outer-training calibration labels",
+      "meta_fold_choices_change_when_own_rows_removed": [
+        false,
+        false,
+        false
+      ],
+      "independently_reselected_complete_branches": false
+    },
+    {
+      "branch": "luar_shared",
+      "outer_fold": 0,
+      "record_sha256": "8c724e8b28070e5e798ddc52ced41be376f9e22160aa896824c43f66cedf1545",
+      "outer_predictions_match": true,
+      "selected_calibration_sha256": "1964917817f3eb9f0eb24ea55f503ea0409d7ef0753f3acc9e0127cd93329584",
+      "hyperparameter_selection_scope": "all outer-training calibration labels",
+      "meta_fold_choices_change_when_own_rows_removed": [
+        false,
+        false,
+        false
+      ],
+      "independently_reselected_complete_branches": false
+    },
+    {
+      "branch": "luar_shared",
+      "outer_fold": 1,
+      "record_sha256": "ec64a62b3be3a5ac1d23d110dd1b5ec58116943b161f031a79b4acfdcd43f55d",
+      "outer_predictions_match": true,
+      "selected_calibration_sha256": "ce9c714b761404aab2689f112397aa9624d712f49acb20cad7932a2270516fce",
+      "hyperparameter_selection_scope": "all outer-training calibration labels",
+      "meta_fold_choices_change_when_own_rows_removed": [
+        false,
+        false,
+        false
+      ],
+      "independently_reselected_complete_branches": false
+    },
+    {
+      "branch": "luar_shared",
+      "outer_fold": 2,
+      "record_sha256": "79817a3548466ca90d8d06b3ae6492cd72cb7304beef33f29ed4158c61b86173",
+      "outer_predictions_match": true,
+      "selected_calibration_sha256": "421aaf33bf884720029352df6e0007ec2aba4c49a19a44826ba4a4b54e7222c5",
+      "hyperparameter_selection_scope": "all outer-training calibration labels",
+      "meta_fold_choices_change_when_own_rows_removed": [
+        false,
+        false,
+        false
+      ],
+      "independently_reselected_complete_branches": false
+    },
+    {
+      "branch": "luar_shared",
+      "outer_fold": 3,
+      "record_sha256": "17f5aaf7367459118ba1dbed1ae64a582925222d8106cbc8c46a43bb88d19a41",
+      "outer_predictions_match": true,
+      "selected_calibration_sha256": "b15872247b5d33bc0ae99403665f7c6a9f2d91895c701f4f420e0dec61777fbe",
+      "hyperparameter_selection_scope": "all outer-training calibration labels",
+      "meta_fold_choices_change_when_own_rows_removed": [
+        false,
+        false,
+        false
+      ],
+      "independently_reselected_complete_branches": false
+    },
+    {
+      "branch": "luar_shared",
+      "outer_fold": 4,
+      "record_sha256": "92c8c1bd01d1548a10dff550bf0ba50def7d6ec49633d66647e25c1eb96186c5",
+      "outer_predictions_match": true,
+      "selected_calibration_sha256": "88a6276601128c57134ab32c7144d174dadcc7d8cdc4485e26426ea6e8967ab8",
+      "hyperparameter_selection_scope": "all outer-training calibration labels",
+      "meta_fold_choices_change_when_own_rows_removed": [
+        false,
+        false,
+        false
+      ],
+      "independently_reselected_complete_branches": false
+    },
+    {
+      "branch": "luar_htsa",
+      "outer_fold": 0,
+      "record_sha256": "29802ca57a7327f082b1de5fcdbbff3568fbf0e01be8f73a2bea7665f373b13d",
+      "outer_predictions_match": true,
+      "selected_calibration_sha256": "f3c18a1d7900f8d7c59b44d25e32b4a461684bfaee0d4fed7dfb4f87a0948300",
+      "hyperparameter_selection_scope": "all outer-training calibration labels",
+      "meta_fold_choices_change_when_own_rows_removed": [
+        false,
+        false,
+        false
+      ],
+      "independently_reselected_complete_branches": false
+    },
+    {
+      "branch": "luar_htsa",
+      "outer_fold": 1,
+      "record_sha256": "8f430dd653467827e547a8e6af6994c0ed248263c302b3216fd0581c3b65dcd0",
+      "outer_predictions_match": true,
+      "selected_calibration_sha256": "67e87e95acb358df317b484f8405600b3796c2bdf895b896a2a45ac50dea6215",
+      "hyperparameter_selection_scope": "all outer-training calibration labels",
+      "meta_fold_choices_change_when_own_rows_removed": [
+        false,
+        false,
+        false
+      ],
+      "independently_reselected_complete_branches": false
+    },
+    {
+      "branch": "luar_htsa",
+      "outer_fold": 2,
+      "record_sha256": "a4bcf17f22bc6407eefbd8a79cac37f5a6eb4706f5fe7d939d995498bf55f3c2",
+      "outer_predictions_match": true,
+      "selected_calibration_sha256": "94f5ca9f965165476fab91b7e67b63ac9e76ab372b9a65d83c652730314f183b",
+      "hyperparameter_selection_scope": "all outer-training calibration labels",
+      "meta_fold_choices_change_when_own_rows_removed": [
+        false,
+        true,
+        true
+      ],
+      "independently_reselected_complete_branches": false
+    },
+    {
+      "branch": "luar_htsa",
+      "outer_fold": 3,
+      "record_sha256": "3d578496ea09806af4f0d1508ecac53ff2adf759c116ac9b2b52d22a1a77ab75",
+      "outer_predictions_match": true,
+      "selected_calibration_sha256": "13f61ce49e78f7155c7607c5e9f8183071629a85de24e7240f9f52223679193e",
+      "hyperparameter_selection_scope": "all outer-training calibration labels",
+      "meta_fold_choices_change_when_own_rows_removed": [
+        false,
+        false,
+        false
+      ],
+      "independently_reselected_complete_branches": false
+    },
+    {
+      "branch": "luar_htsa",
+      "outer_fold": 4,
+      "record_sha256": "a619200553016aad20874593db6cbbb0f5e205f970974f5457fd9d6a63d47e8e",
+      "outer_predictions_match": true,
+      "selected_calibration_sha256": "972aa50990790bd313db66c208aecc2c3a34da7417259c82a102acfa52292ac6",
+      "hyperparameter_selection_scope": "all outer-training calibration labels",
+      "meta_fold_choices_change_when_own_rows_removed": [
+        false,
+        false,
+        false
+      ],
+      "independently_reselected_complete_branches": false
+    },
+    {
+      "branch": "luar_mlp",
+      "outer_fold": 0,
+      "record_sha256": "03da8c54fefedd3f599c3038fe07c845226e6f67672080570bbf88ba112b65a3",
+      "outer_predictions_match": true,
+      "selected_calibration_sha256": "9afee0f00e94a66db06c1449c545b85f315d8b662451b1b8ba0c02da84f1e143",
+      "hyperparameter_selection_scope": "all outer-training calibration labels",
+      "meta_fold_choices_change_when_own_rows_removed": [
+        false,
+        false,
+        false
+      ],
+      "independently_reselected_complete_branches": false
+    },
+    {
+      "branch": "luar_mlp",
+      "outer_fold": 1,
+      "record_sha256": "5aa03978d9710bb21a2306333cf179d8e6340d4ff87709912c8cbecb0ee69624",
+      "outer_predictions_match": true,
+      "selected_calibration_sha256": "8d259fb0a18f9c385a14a6e70a1db0478ee3ac54b6c31429e7ca5f012bb30c67",
+      "hyperparameter_selection_scope": "all outer-training calibration labels",
+      "meta_fold_choices_change_when_own_rows_removed": [
+        false,
+        false,
+        false
+      ],
+      "independently_reselected_complete_branches": false
+    },
+    {
+      "branch": "luar_mlp",
+      "outer_fold": 2,
+      "record_sha256": "1b20a14c2695655a97704b39c7d3f69f1a394f37a8731ed81a1ad1868db751b0",
+      "outer_predictions_match": true,
+      "selected_calibration_sha256": "7db278e0f180f47cdb192207e5c58ce71b9dc93127ae11075d519617b36bc16b",
+      "hyperparameter_selection_scope": "all outer-training calibration labels",
+      "meta_fold_choices_change_when_own_rows_removed": [
+        true,
+        false,
+        false
+      ],
+      "independently_reselected_complete_branches": false
+    },
+    {
+      "branch": "luar_mlp",
+      "outer_fold": 3,
+      "record_sha256": "b7bd2879f648798c8124ecc6e23ef036e1925579b10c1667688fa9e38e5fcd66",
+      "outer_predictions_match": true,
+      "selected_calibration_sha256": "8acd3e09acc075d4f3537e3cb0f194a6bcfdf1b867bf87783c945339bfc2e06b",
+      "hyperparameter_selection_scope": "all outer-training calibration labels",
+      "meta_fold_choices_change_when_own_rows_removed": [
+        false,
+        false,
+        false
+      ],
+      "independently_reselected_complete_branches": false
+    },
+    {
+      "branch": "luar_mlp",
+      "outer_fold": 4,
+      "record_sha256": "5ecd44c69488c328e766e543db0df547949b3359fcf6e616d750d57156fa9c6e",
+      "outer_predictions_match": true,
+      "selected_calibration_sha256": "256d94aa7e5b4f17c006ae4a0b6404a74e3388ddcc49582cc0364b282cebe66d",
+      "hyperparameter_selection_scope": "all outer-training calibration labels",
+      "meta_fold_choices_change_when_own_rows_removed": [
+        false,
+        false,
+        false
+      ],
+      "independently_reselected_complete_branches": false
+    },
+    {
+      "branch": "qwen_shared",
+      "outer_fold": 0,
+      "record_sha256": "ff53f2ac5a34727e8d380fcd9584b9b0fc6d012344fd36c73726dc02822cf229",
+      "outer_predictions_match": true,
+      "selected_calibration_sha256": "8a64fed82d4f9461d4528001d4f9ea65dd52a6edb931683b0074b116afa9b2dd",
+      "hyperparameter_selection_scope": "all outer-training calibration labels",
+      "meta_fold_choices_change_when_own_rows_removed": [
+        false,
+        false,
+        false
+      ],
+      "independently_reselected_complete_branches": false
+    },
+    {
+      "branch": "qwen_shared",
+      "outer_fold": 1,
+      "record_sha256": "f2a46bf13452e4b38b28f32581aadeedb7bda38efa2a18079750a40de6c627b5",
+      "outer_predictions_match": true,
+      "selected_calibration_sha256": "41fa69afe50f834dd6ec9fb8a8e5401ec3a28342c73f73dd17f5c7ceb4ae0c01",
+      "hyperparameter_selection_scope": "all outer-training calibration labels",
+      "meta_fold_choices_change_when_own_rows_removed": [
+        false,
+        false,
+        false
+      ],
+      "independently_reselected_complete_branches": false
+    },
+    {
+      "branch": "qwen_shared",
+      "outer_fold": 2,
+      "record_sha256": "3f439ae1e3ccdfbc3a0276265040916cd8a9e0f5fe5371da86f119e854ebd83b",
+      "outer_predictions_match": true,
+      "selected_calibration_sha256": "2396c8342eaec8d75250f639a3a52d7dbb287a77883041a43eec2d05213a654f",
+      "hyperparameter_selection_scope": "all outer-training calibration labels",
+      "meta_fold_choices_change_when_own_rows_removed": [
+        false,
+        false,
+        false
+      ],
+      "independently_reselected_complete_branches": false
+    },
+    {
+      "branch": "qwen_shared",
+      "outer_fold": 3,
+      "record_sha256": "b908e5ab6b9da775226b26122f31e7cf32791bb3da9215726cc4675d4fb62792",
+      "outer_predictions_match": true,
+      "selected_calibration_sha256": "c2bd1b2e1bac624ad6a48b6b45c91f4435c9926926db470fb275387fcbd9315e",
+      "hyperparameter_selection_scope": "all outer-training calibration labels",
+      "meta_fold_choices_change_when_own_rows_removed": [
+        false,
+        false,
+        false
+      ],
+      "independently_reselected_complete_branches": false
+    },
+    {
+      "branch": "qwen_shared",
+      "outer_fold": 4,
+      "record_sha256": "66eed61b3b38d0645bdd8505784d3521134f52b5acaedfd7fb06d6efbdbb0516",
+      "outer_predictions_match": true,
+      "selected_calibration_sha256": "615dfe03505191caf3f78d6005632b51bbe99b29beb3457f9540bc7ad2f262c4",
+      "hyperparameter_selection_scope": "all outer-training calibration labels",
+      "meta_fold_choices_change_when_own_rows_removed": [
+        false,
+        false,
+        false
+      ],
+      "independently_reselected_complete_branches": false
+    }
+  ],
+  "historical_models": [
+    {
+      "name": "current_shared__global__all",
+      "metrics": {
+        "RMSE_global": 28.900044009417602,
+        "RMSE_medio": 28.868097635099566,
+        "por_rasgo": {
+          "agreeableness": 29.644034258976035,
+          "openness": 26.927117474388876,
+          "conscientiousness": 29.203038998162118,
+          "extraversion": 27.964377615453568,
+          "neuroticism": 30.601919828517225
+        }
+      },
+      "predictions_sha256": "f69e16bbc3390f001bab3f0481f9d61b183678d820252c88c5ac818f1ed2d520",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__global__base",
+      "metrics": {
+        "RMSE_global": 28.921220795143363,
+        "RMSE_medio": 28.889160159286625,
+        "por_rasgo": {
+          "agreeableness": 29.601130539990702,
+          "openness": 26.896595458136886,
+          "conscientiousness": 29.209656590488073,
+          "extraversion": 28.090261476642876,
+          "neuroticism": 30.648156731174588
+        }
+      },
+      "predictions_sha256": "0eb8e545cbe5ddf990cf1ebb525dc56c36eb9a377e0d488d24323505e5bb2c9b",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__global__shared_plus_luar_htsa",
+      "metrics": {
+        "RMSE_global": 28.921220795143363,
+        "RMSE_medio": 28.889160159286625,
+        "por_rasgo": {
+          "agreeableness": 29.601130539990702,
+          "openness": 26.896595458136886,
+          "conscientiousness": 29.209656590488073,
+          "extraversion": 28.090261476642876,
+          "neuroticism": 30.648156731174588
+        }
+      },
+      "predictions_sha256": "0eb8e545cbe5ddf990cf1ebb525dc56c36eb9a377e0d488d24323505e5bb2c9b",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__global__shared_plus_luar_mlp",
+      "metrics": {
+        "RMSE_global": 28.920485563433733,
+        "RMSE_medio": 28.888385879355972,
+        "por_rasgo": {
+          "agreeableness": 29.601917568931025,
+          "openness": 26.893814681840684,
+          "conscientiousness": 29.21098270756539,
+          "extraversion": 28.088701064232154,
+          "neuroticism": 30.646513374210627
+        }
+      },
+      "predictions_sha256": "3a00171f2592dac72eb3f17232f594cbf6dca4b28b86c238423b7015f4e3ed35",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__global__shared_plus_luar_ridge",
+      "metrics": {
+        "RMSE_global": 28.917152849789936,
+        "RMSE_medio": 28.88480842177831,
+        "por_rasgo": {
+          "agreeableness": 29.6068368750549,
+          "openness": 26.89026325896022,
+          "conscientiousness": 29.221900112089642,
+          "extraversion": 28.059777369869888,
+          "neuroticism": 30.645264492916883
+        }
+      },
+      "predictions_sha256": "574bfe0f9334c4350c20d6950b6b8f7b83aa3061291673be0579cdc39be3d415",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__global__shared_plus_qwen_shared",
+      "metrics": {
+        "RMSE_global": 28.906011424481484,
+        "RMSE_medio": 28.874269166692706,
+        "por_rasgo": {
+          "agreeableness": 29.644134948332667,
+          "openness": 26.931422805464358,
+          "conscientiousness": 29.195972259499527,
+          "extraversion": 27.99379826641729,
+          "neuroticism": 30.606017553749687
+        }
+      },
+      "predictions_sha256": "fc7c5f5151973f1024d2c5e97c42aa5729fbc6976548aceb8b79e6265e11aec2",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__global__shared_ridge_htsa",
+      "metrics": {
+        "RMSE_global": 28.917152849789936,
+        "RMSE_medio": 28.88480842177831,
+        "por_rasgo": {
+          "agreeableness": 29.6068368750549,
+          "openness": 26.89026325896022,
+          "conscientiousness": 29.221900112089642,
+          "extraversion": 28.059777369869888,
+          "neuroticism": 30.645264492916883
+        }
+      },
+      "predictions_sha256": "de0195e2cce37f54c7bddd94403ab81ac669d07d785b84114f69771bf4c01608",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__global__single_luar_htsa",
+      "metrics": {
+        "RMSE_global": 28.921220795143363,
+        "RMSE_medio": 28.889160159286625,
+        "por_rasgo": {
+          "agreeableness": 29.601130539990702,
+          "openness": 26.896595458136886,
+          "conscientiousness": 29.209656590488073,
+          "extraversion": 28.090261476642876,
+          "neuroticism": 30.648156731174588
+        }
+      },
+      "predictions_sha256": "0eb8e545cbe5ddf990cf1ebb525dc56c36eb9a377e0d488d24323505e5bb2c9b",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__global__single_luar_mlp",
+      "metrics": {
+        "RMSE_global": 28.920485563433733,
+        "RMSE_medio": 28.888385879355972,
+        "por_rasgo": {
+          "agreeableness": 29.601917568931025,
+          "openness": 26.893814681840684,
+          "conscientiousness": 29.21098270756539,
+          "extraversion": 28.088701064232154,
+          "neuroticism": 30.646513374210627
+        }
+      },
+      "predictions_sha256": "3a00171f2592dac72eb3f17232f594cbf6dca4b28b86c238423b7015f4e3ed35",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__global__single_luar_ridge",
+      "metrics": {
+        "RMSE_global": 28.917152849789936,
+        "RMSE_medio": 28.88480842177831,
+        "por_rasgo": {
+          "agreeableness": 29.6068368750549,
+          "openness": 26.89026325896022,
+          "conscientiousness": 29.221900112089642,
+          "extraversion": 28.059777369869888,
+          "neuroticism": 30.645264492916883
+        }
+      },
+      "predictions_sha256": "574bfe0f9334c4350c20d6950b6b8f7b83aa3061291673be0579cdc39be3d415",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__global__single_luar_shared",
+      "metrics": {
+        "RMSE_global": 28.921220795143363,
+        "RMSE_medio": 28.889160159286625,
+        "por_rasgo": {
+          "agreeableness": 29.601130539990702,
+          "openness": 26.896595458136886,
+          "conscientiousness": 29.209656590488073,
+          "extraversion": 28.090261476642876,
+          "neuroticism": 30.648156731174588
+        }
+      },
+      "predictions_sha256": "0eb8e545cbe5ddf990cf1ebb525dc56c36eb9a377e0d488d24323505e5bb2c9b",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__global__single_qwen_shared",
+      "metrics": {
+        "RMSE_global": 28.90604218218257,
+        "RMSE_medio": 28.874308788460645,
+        "por_rasgo": {
+          "agreeableness": 29.643630353444085,
+          "openness": 26.932464673456966,
+          "conscientiousness": 29.195655298110967,
+          "extraversion": 27.993174810898225,
+          "neuroticism": 30.60661880639298
+        }
+      },
+      "predictions_sha256": "5a5b329530c282ba373b542a98f22ca86fa68c03f0af217b5264ecc3f7bc5094",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__global__without_luar_htsa",
+      "metrics": {
+        "RMSE_global": 28.900044009417602,
+        "RMSE_medio": 28.868097635099566,
+        "por_rasgo": {
+          "agreeableness": 29.644034258976035,
+          "openness": 26.927117474388876,
+          "conscientiousness": 29.203038998162118,
+          "extraversion": 27.964377615453568,
+          "neuroticism": 30.601919828517225
+        }
+      },
+      "predictions_sha256": "f69e16bbc3390f001bab3f0481f9d61b183678d820252c88c5ac818f1ed2d520",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__global__without_luar_mlp",
+      "metrics": {
+        "RMSE_global": 28.900044009417602,
+        "RMSE_medio": 28.868097635099566,
+        "por_rasgo": {
+          "agreeableness": 29.644034258976035,
+          "openness": 26.927117474388876,
+          "conscientiousness": 29.203038998162118,
+          "extraversion": 27.964377615453568,
+          "neuroticism": 30.601919828517225
+        }
+      },
+      "predictions_sha256": "f69e16bbc3390f001bab3f0481f9d61b183678d820252c88c5ac818f1ed2d520",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__global__without_luar_ridge",
+      "metrics": {
+        "RMSE_global": 28.90549023169843,
+        "RMSE_medio": 28.87370740194039,
+        "por_rasgo": {
+          "agreeableness": 29.645005338981147,
+          "openness": 26.92877499356657,
+          "conscientiousness": 29.197494941130163,
+          "extraversion": 27.992561566987597,
+          "neuroticism": 30.60470016903647
+        }
+      },
+      "predictions_sha256": "b4237d6f34bb276f738aeed2ef0921312e038d5d817c60164c4aaa3090277745",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__global__without_luar_shared",
+      "metrics": {
+        "RMSE_global": 28.900044009417602,
+        "RMSE_medio": 28.868097635099566,
+        "por_rasgo": {
+          "agreeableness": 29.644034258976035,
+          "openness": 26.927117474388876,
+          "conscientiousness": 29.203038998162118,
+          "extraversion": 27.964377615453568,
+          "neuroticism": 30.601919828517225
+        }
+      },
+      "predictions_sha256": "f69e16bbc3390f001bab3f0481f9d61b183678d820252c88c5ac818f1ed2d520",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__global__without_qwen_shared",
+      "metrics": {
+        "RMSE_global": 28.917152849789936,
+        "RMSE_medio": 28.88480842177831,
+        "por_rasgo": {
+          "agreeableness": 29.6068368750549,
+          "openness": 26.89026325896022,
+          "conscientiousness": 29.221900112089642,
+          "extraversion": 28.059777369869888,
+          "neuroticism": 30.645264492916883
+        }
+      },
+      "predictions_sha256": "de0195e2cce37f54c7bddd94403ab81ac669d07d785b84114f69771bf4c01608",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__trait__all",
+      "metrics": {
+        "RMSE_global": 28.910602827731694,
+        "RMSE_medio": 28.877950420796576,
+        "por_rasgo": {
+          "agreeableness": 29.630050747899638,
+          "openness": 26.916318730782855,
+          "conscientiousness": 29.23043180619158,
+          "extraversion": 27.964977334165706,
+          "neuroticism": 30.6479734849431
+        }
+      },
+      "predictions_sha256": "5710fc3d2c0b2459083692fcb78b4121ea8c4121b7a4e7615dfab0bb9566a89a",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__trait__base",
+      "metrics": {
+        "RMSE_global": 28.921220795143363,
+        "RMSE_medio": 28.889160159286625,
+        "por_rasgo": {
+          "agreeableness": 29.601130539990702,
+          "openness": 26.896595458136886,
+          "conscientiousness": 29.209656590488073,
+          "extraversion": 28.090261476642876,
+          "neuroticism": 30.648156731174588
+        }
+      },
+      "predictions_sha256": "0eb8e545cbe5ddf990cf1ebb525dc56c36eb9a377e0d488d24323505e5bb2c9b",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__trait__shared_plus_luar_htsa",
+      "metrics": {
+        "RMSE_global": 28.92486929983788,
+        "RMSE_medio": 28.89280969325815,
+        "por_rasgo": {
+          "agreeableness": 29.60768884611849,
+          "openness": 26.896595458136886,
+          "conscientiousness": 29.210161834758114,
+          "extraversion": 28.10025209717239,
+          "neuroticism": 30.649350230104886
+        }
+      },
+      "predictions_sha256": "3db1b6fc9e08d5a2c1adc415f88895451dae12154548cb7ff48ca6e8feec3730",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__trait__shared_plus_luar_mlp",
+      "metrics": {
+        "RMSE_global": 28.923884002012716,
+        "RMSE_medio": 28.891729622571546,
+        "por_rasgo": {
+          "agreeableness": 29.60588904205071,
+          "openness": 26.892624687236836,
+          "conscientiousness": 29.21864739936752,
+          "extraversion": 28.09333025302809,
+          "neuroticism": 30.648156731174588
+        }
+      },
+      "predictions_sha256": "70ee84a5d261b25ac2f4bb70c3b1485824b64982b05fd1dffb450da3cea3e4b1",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__trait__shared_plus_luar_ridge",
+      "metrics": {
+        "RMSE_global": 28.915829350059045,
+        "RMSE_medio": 28.883720139930567,
+        "por_rasgo": {
+          "agreeableness": 29.589379060594602,
+          "openness": 26.905563783161217,
+          "conscientiousness": 29.213185801105418,
+          "extraversion": 28.05683755802116,
+          "neuroticism": 30.65363449677046
+        }
+      },
+      "predictions_sha256": "e4aa0bc3cbec0fa6a5b51bc3fd0ba2d6449bfa23a59f3d566258d0eebf951094",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__trait__shared_plus_qwen_shared",
+      "metrics": {
+        "RMSE_global": 28.91493733867682,
+        "RMSE_medio": 28.88240193336794,
+        "por_rasgo": {
+          "agreeableness": 29.632321408381472,
+          "openness": 26.903708576349604,
+          "conscientiousness": 29.222331668203626,
+          "extraversion": 28.00947185005382,
+          "neuroticism": 30.644176163851196
+        }
+      },
+      "predictions_sha256": "e128da2594fb646c121c903faed1660f90efbe6e5d266cd7be7522bbcf086046",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__trait__shared_ridge_htsa",
+      "metrics": {
+        "RMSE_global": 28.918491248480176,
+        "RMSE_medio": 28.886374104267418,
+        "por_rasgo": {
+          "agreeableness": 29.596273367932938,
+          "openness": 26.905563783161217,
+          "conscientiousness": 29.21369098433855,
+          "extraversion": 28.062593813739205,
+          "neuroticism": 30.653748572165178
+        }
+      },
+      "predictions_sha256": "668035bd57dae662f12c0c09845aa892a5845e60304a43e8fef88c67bc11a9b4",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__trait__single_luar_htsa",
+      "metrics": {
+        "RMSE_global": 28.92486929983788,
+        "RMSE_medio": 28.89280969325815,
+        "por_rasgo": {
+          "agreeableness": 29.60768884611849,
+          "openness": 26.896595458136886,
+          "conscientiousness": 29.210161834758114,
+          "extraversion": 28.10025209717239,
+          "neuroticism": 30.649350230104886
+        }
+      },
+      "predictions_sha256": "3db1b6fc9e08d5a2c1adc415f88895451dae12154548cb7ff48ca6e8feec3730",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__trait__single_luar_mlp",
+      "metrics": {
+        "RMSE_global": 28.923884002012716,
+        "RMSE_medio": 28.891729622571546,
+        "por_rasgo": {
+          "agreeableness": 29.60588904205071,
+          "openness": 26.892624687236836,
+          "conscientiousness": 29.21864739936752,
+          "extraversion": 28.09333025302809,
+          "neuroticism": 30.648156731174588
+        }
+      },
+      "predictions_sha256": "70ee84a5d261b25ac2f4bb70c3b1485824b64982b05fd1dffb450da3cea3e4b1",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__trait__single_luar_ridge",
+      "metrics": {
+        "RMSE_global": 28.915829350059045,
+        "RMSE_medio": 28.883720139930567,
+        "por_rasgo": {
+          "agreeableness": 29.589379060594602,
+          "openness": 26.905563783161217,
+          "conscientiousness": 29.213185801105418,
+          "extraversion": 28.05683755802116,
+          "neuroticism": 30.65363449677046
+        }
+      },
+      "predictions_sha256": "e4aa0bc3cbec0fa6a5b51bc3fd0ba2d6449bfa23a59f3d566258d0eebf951094",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__trait__single_luar_shared",
+      "metrics": {
+        "RMSE_global": 28.921220795143363,
+        "RMSE_medio": 28.889160159286625,
+        "por_rasgo": {
+          "agreeableness": 29.601130539990702,
+          "openness": 26.896595458136886,
+          "conscientiousness": 29.209656590488073,
+          "extraversion": 28.090261476642876,
+          "neuroticism": 30.648156731174588
+        }
+      },
+      "predictions_sha256": "0eb8e545cbe5ddf990cf1ebb525dc56c36eb9a377e0d488d24323505e5bb2c9b",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__trait__single_qwen_shared",
+      "metrics": {
+        "RMSE_global": 28.910415961744594,
+        "RMSE_medio": 28.87778205260468,
+        "por_rasgo": {
+          "agreeableness": 29.63224970684061,
+          "openness": 26.903708576349604,
+          "conscientiousness": 29.218309825711252,
+          "extraversion": 27.990377888430743,
+          "neuroticism": 30.644264265691195
+        }
+      },
+      "predictions_sha256": "839b8da4e65bbbc47bbedd0d670664e480e06c895390ca30272e9e527a50e1e6",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__trait__without_luar_htsa",
+      "metrics": {
+        "RMSE_global": 28.908405991170365,
+        "RMSE_medio": 28.875756847702014,
+        "por_rasgo": {
+          "agreeableness": 29.62495188212577,
+          "openness": 26.916318730782855,
+          "conscientiousness": 29.230431806191575,
+          "extraversion": 27.95966796632274,
+          "neuroticism": 30.647413853087134
+        }
+      },
+      "predictions_sha256": "506f867ead950e9dfa2cb61dccadb2508d12dc78a5b5b06acdfd360d81a314b6",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__trait__without_luar_mlp",
+      "metrics": {
+        "RMSE_global": 28.908136040830083,
+        "RMSE_medio": 28.87548317663414,
+        "por_rasgo": {
+          "agreeableness": 29.626732485037017,
+          "openness": 26.913936786521795,
+          "conscientiousness": 29.223795792503072,
+          "extraversion": 27.964977334165706,
+          "neuroticism": 30.6479734849431
+        }
+      },
+      "predictions_sha256": "d4d60a726cc11eb76656faa6c5c6867bc7c32e0b6e880fa7fc60d2bc075e2d9b",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__trait__without_luar_ridge",
+      "metrics": {
+        "RMSE_global": 28.919834837976083,
+        "RMSE_medio": 28.887194482851704,
+        "por_rasgo": {
+          "agreeableness": 29.642171682910003,
+          "openness": 26.900857884235283,
+          "conscientiousness": 29.230431806191575,
+          "extraversion": 28.016342514607825,
+          "neuroticism": 30.646168526313826
+        }
+      },
+      "predictions_sha256": "00417c0806afb75ada49e150c7aae5faf64f884889c5ff08e793bbefa0176537",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__trait__without_luar_shared",
+      "metrics": {
+        "RMSE_global": 28.910376581941076,
+        "RMSE_medio": 28.87772867008271,
+        "por_rasgo": {
+          "agreeableness": 29.62997904086401,
+          "openness": 26.916318730782855,
+          "conscientiousness": 29.229245530140723,
+          "extraversion": 27.96512656368286,
+          "neuroticism": 30.6479734849431
+        }
+      },
+      "predictions_sha256": "c0134d0fc2281dfead681cc23af8e27257a1b52ea1d9ca4c18bb7af0fa526214",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "current_shared__trait__without_qwen_shared",
+      "metrics": {
+        "RMSE_global": 28.92066162238514,
+        "RMSE_medio": 28.888554165981,
+        "por_rasgo": {
+          "agreeableness": 29.59959504541534,
+          "openness": 26.908131948542117,
+          "conscientiousness": 29.218701450043156,
+          "extraversion": 28.062593813739205,
+          "neuroticism": 30.653748572165178
+        }
+      },
+      "predictions_sha256": "e8037deec6bc9b76662d2ebc4ab87b5243d866fc48eae9ea670053c2f802fa18",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__global__all",
+      "metrics": {
+        "RMSE_global": 28.890498646679628,
+        "RMSE_medio": 28.857862551895597,
+        "por_rasgo": {
+          "agreeableness": 29.67659254166037,
+          "openness": 26.914347192713315,
+          "conscientiousness": 29.1892438631258,
+          "extraversion": 27.90730328773095,
+          "neuroticism": 30.601825874247528
+        }
+      },
+      "predictions_sha256": "baf62f287bfb0a5722ffaf97b60043a7eb5393971794a4004a8a5035924f8b45",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__global__base",
+      "metrics": {
+        "RMSE_global": 29.00821336483705,
+        "RMSE_medio": 28.975749137994757,
+        "por_rasgo": {
+          "agreeableness": 29.619559545324933,
+          "openness": 27.000185813857165,
+          "conscientiousness": 29.221775705030257,
+          "extraversion": 28.193576156513366,
+          "neuroticism": 30.843648469248045
+        }
+      },
+      "predictions_sha256": "30381f3a39d34d56e8197de9e419fb5b7f53c12f136061cfd4f5937afd88af6f",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__global__shared_plus_luar_htsa",
+      "metrics": {
+        "RMSE_global": 28.902513177774438,
+        "RMSE_medio": 28.86958126093283,
+        "por_rasgo": {
+          "agreeableness": 29.637797301786883,
+          "openness": 26.868865236888116,
+          "conscientiousness": 29.193303816132676,
+          "extraversion": 28.01133009309313,
+          "neuroticism": 30.636609856763325
+        }
+      },
+      "predictions_sha256": "374858580b74e1566c625260629c2f449febf1898d300254bdd1b7efc11615cd",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__global__shared_plus_luar_mlp",
+      "metrics": {
+        "RMSE_global": 28.904726402647274,
+        "RMSE_medio": 28.871793733303473,
+        "por_rasgo": {
+          "agreeableness": 29.63752234795181,
+          "openness": 26.868539979006457,
+          "conscientiousness": 29.193679670287594,
+          "extraversion": 28.01928533085596,
+          "neuroticism": 30.639941338415547
+        }
+      },
+      "predictions_sha256": "b163b517d447079585f33fa70c8e2acf3526efaa49f0e6748fa60eb5b9678aff",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__global__shared_plus_luar_ridge",
+      "metrics": {
+        "RMSE_global": 28.904455975391407,
+        "RMSE_medio": 28.871312346047823,
+        "por_rasgo": {
+          "agreeableness": 29.643105669262997,
+          "openness": 26.877961384043285,
+          "conscientiousness": 29.20632135150604,
+          "extraversion": 27.982119357268875,
+          "neuroticism": 30.647053968157927
+        }
+      },
+      "predictions_sha256": "004de0f624eb7349a6d793dc4f9c4d90701783fdf0e3d189372bca0edfd8977f",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__global__shared_plus_qwen_shared",
+      "metrics": {
+        "RMSE_global": 28.889369342394698,
+        "RMSE_medio": 28.856862980189312,
+        "por_rasgo": {
+          "agreeableness": 29.676728781809555,
+          "openness": 26.907944910346767,
+          "conscientiousness": 29.18213775238126,
+          "extraversion": 27.924529686263966,
+          "neuroticism": 30.592973770145008
+        }
+      },
+      "predictions_sha256": "7808ca86ffd76100e87f4c6e2017dae29c7544d33f41b0ddd0b80bdf2be8f117",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__global__shared_ridge_htsa",
+      "metrics": {
+        "RMSE_global": 28.904455975391407,
+        "RMSE_medio": 28.871312346047823,
+        "por_rasgo": {
+          "agreeableness": 29.643105669262997,
+          "openness": 26.877961384043285,
+          "conscientiousness": 29.20632135150604,
+          "extraversion": 27.982119357268875,
+          "neuroticism": 30.647053968157927
+        }
+      },
+      "predictions_sha256": "89a2809736b8f5615838aadd63f990ea96b9ac21b41d4e6b45306c64ac6298af",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__global__single_luar_htsa",
+      "metrics": {
+        "RMSE_global": 28.94135032459846,
+        "RMSE_medio": 28.908190229711124,
+        "por_rasgo": {
+          "agreeableness": 29.67947671403447,
+          "openness": 26.911946477526147,
+          "conscientiousness": 29.22133723502148,
+          "extraversion": 28.03241419893894,
+          "neuroticism": 30.69577652303457
+        }
+      },
+      "predictions_sha256": "c9f3a2654eb16e1ab64b20876d36806895c3665ddfbb128507ad589871417ef4",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__global__single_luar_mlp",
+      "metrics": {
+        "RMSE_global": 28.96011660143724,
+        "RMSE_medio": 28.926672301604373,
+        "por_rasgo": {
+          "agreeableness": 29.64303231800087,
+          "openness": 26.929342298841878,
+          "conscientiousness": 29.218356134908408,
+          "extraversion": 28.06887834845711,
+          "neuroticism": 30.773752407813593
+        }
+      },
+      "predictions_sha256": "ab97363d186d9bc815e7e0484fb357ddc22088f74da57c0beb1465103305e413",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__global__single_luar_ridge",
+      "metrics": {
+        "RMSE_global": 28.968552551284485,
+        "RMSE_medio": 28.935069196494954,
+        "por_rasgo": {
+          "agreeableness": 29.628336830347692,
+          "openness": 26.95320857404686,
+          "conscientiousness": 29.241495998770304,
+          "extraversion": 28.05190542996322,
+          "neuroticism": 30.800399149346664
+        }
+      },
+      "predictions_sha256": "c0dad5dfcdd3bef6349d4fb798e758adeba2a2ebbc924e89176f5dbea68b09a8",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__global__single_luar_shared",
+      "metrics": {
+        "RMSE_global": 28.902513177774438,
+        "RMSE_medio": 28.86958126093283,
+        "por_rasgo": {
+          "agreeableness": 29.637797301786883,
+          "openness": 26.868865236888116,
+          "conscientiousness": 29.193303816132676,
+          "extraversion": 28.01133009309313,
+          "neuroticism": 30.636609856763325
+        }
+      },
+      "predictions_sha256": "374858580b74e1566c625260629c2f449febf1898d300254bdd1b7efc11615cd",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__global__single_qwen_shared",
+      "metrics": {
+        "RMSE_global": 28.97050030616415,
+        "RMSE_medio": 28.938658081062407,
+        "por_rasgo": {
+          "agreeableness": 29.66349934063319,
+          "openness": 27.03737159094076,
+          "conscientiousness": 29.21924724831465,
+          "extraversion": 28.024782610576782,
+          "neuroticism": 30.748389614846655
+        }
+      },
+      "predictions_sha256": "4001b98d6bdedf619ef40cd7064de56bb9601c26b850878a8c4f0a64ddf5f245",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__global__without_luar_htsa",
+      "metrics": {
+        "RMSE_global": 28.890498646679628,
+        "RMSE_medio": 28.857862551895597,
+        "por_rasgo": {
+          "agreeableness": 29.67659254166037,
+          "openness": 26.914347192713315,
+          "conscientiousness": 29.1892438631258,
+          "extraversion": 27.90730328773095,
+          "neuroticism": 30.601825874247528
+        }
+      },
+      "predictions_sha256": "a421b802c6199221f584fa0f377a2a1b3dcd51951ebf30eb4784dcdbb27a6c8c",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__global__without_luar_mlp",
+      "metrics": {
+        "RMSE_global": 28.88825773959055,
+        "RMSE_medio": 28.85560121223216,
+        "por_rasgo": {
+          "agreeableness": 29.676122646684625,
+          "openness": 26.914794883178985,
+          "conscientiousness": 29.189256368938093,
+          "extraversion": 27.898217902591075,
+          "neuroticism": 30.59961425976802
+        }
+      },
+      "predictions_sha256": "fd2df33bfed709044a98540dc02aa75f2fee5098b0f12b816baa559b8511fc85",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__global__without_luar_ridge",
+      "metrics": {
+        "RMSE_global": 28.890932590300054,
+        "RMSE_medio": 28.858429413583565,
+        "por_rasgo": {
+          "agreeableness": 29.67474384253115,
+          "openness": 26.906728718491205,
+          "conscientiousness": 29.182696986069097,
+          "extraversion": 27.932107702202643,
+          "neuroticism": 30.595869818623736
+        }
+      },
+      "predictions_sha256": "e42744e7017a33dd5fd7dcad921fcd72bb378691537df8ae35c0d915bd72f590",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__global__without_luar_shared",
+      "metrics": {
+        "RMSE_global": 28.933984397316316,
+        "RMSE_medio": 28.900964758020212,
+        "por_rasgo": {
+          "agreeableness": 29.7231343218275,
+          "openness": 26.962683881432657,
+          "conscientiousness": 29.229319246934836,
+          "extraversion": 27.91957842134803,
+          "neuroticism": 30.670107918558017
+        }
+      },
+      "predictions_sha256": "55343d10b44664fcd2fdb68ae176856886c599b4f1fcddc32f99895652089ea4",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__global__without_qwen_shared",
+      "metrics": {
+        "RMSE_global": 28.90601994377175,
+        "RMSE_medio": 28.87289669150282,
+        "por_rasgo": {
+          "agreeableness": 29.64327211529212,
+          "openness": 26.877681583206034,
+          "conscientiousness": 29.205633408865953,
+          "extraversion": 27.98937972078852,
+          "neuroticism": 30.648516629361456
+        }
+      },
+      "predictions_sha256": "ebba3a002676b296cf67d63d3b5578d399678c0146b8d0ad98c94f1cf7b64044",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__trait__all",
+      "metrics": {
+        "RMSE_global": 28.916035399188907,
+        "RMSE_medio": 28.883550026286713,
+        "por_rasgo": {
+          "agreeableness": 29.636912958097273,
+          "openness": 26.944116050449644,
+          "conscientiousness": 29.229547643487113,
+          "extraversion": 27.948780725497116,
+          "neuroticism": 30.65839275390241
+        }
+      },
+      "predictions_sha256": "081add6881196544612c87e32060c3002b2b6c58fcfea9c468dd7cb482022924",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__trait__base",
+      "metrics": {
+        "RMSE_global": 29.00821336483705,
+        "RMSE_medio": 28.975749137994757,
+        "por_rasgo": {
+          "agreeableness": 29.619559545324933,
+          "openness": 27.000185813857165,
+          "conscientiousness": 29.221775705030257,
+          "extraversion": 28.193576156513366,
+          "neuroticism": 30.843648469248045
+        }
+      },
+      "predictions_sha256": "30381f3a39d34d56e8197de9e419fb5b7f53c12f136061cfd4f5937afd88af6f",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__trait__shared_plus_luar_htsa",
+      "metrics": {
+        "RMSE_global": 28.928719958218245,
+        "RMSE_medio": 28.896323793090225,
+        "por_rasgo": {
+          "agreeableness": 29.623585027783665,
+          "openness": 26.896595458136886,
+          "conscientiousness": 29.209759804533522,
+          "extraversion": 28.086887784672147,
+          "neuroticism": 30.66479089032493
+        }
+      },
+      "predictions_sha256": "323ca5b05cefc66c8c3f10cb089ec8ef15a9fb483968f876eee7ade4a109761a",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__trait__shared_plus_luar_mlp",
+      "metrics": {
+        "RMSE_global": 28.930443581180608,
+        "RMSE_medio": 28.89880341975155,
+        "por_rasgo": {
+          "agreeableness": 29.604077736886136,
+          "openness": 26.922009626447675,
+          "conscientiousness": 29.21751633978813,
+          "extraversion": 28.102256664461216,
+          "neuroticism": 30.648156731174588
+        }
+      },
+      "predictions_sha256": "eb0f4db28b9006520fb768911527d16f0b1cb7689500b00af01bb1e7bfb410df",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__trait__shared_plus_luar_ridge",
+      "metrics": {
+        "RMSE_global": 28.914100252559276,
+        "RMSE_medio": 28.882171830583495,
+        "por_rasgo": {
+          "agreeableness": 29.586872818740538,
+          "openness": 26.925728140622333,
+          "conscientiousness": 29.212066618406453,
+          "extraversion": 28.031711379603138,
+          "neuroticism": 30.654480195545013
+        }
+      },
+      "predictions_sha256": "1f05cf03fee729bc455d4a0ff75ea4880649e9e64978269e8c0eac3a5864295d",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__trait__shared_plus_qwen_shared",
+      "metrics": {
+        "RMSE_global": 28.914080540284935,
+        "RMSE_medio": 28.881572708102404,
+        "por_rasgo": {
+          "agreeableness": 29.627612007684316,
+          "openness": 26.904022102747877,
+          "conscientiousness": 29.222331668203626,
+          "extraversion": 28.00947185005382,
+          "neuroticism": 30.644425911822367
+        }
+      },
+      "predictions_sha256": "f3c85744aed1c7e89573b2cd76cee4015225b87c399de5f3edcd028e4b0b579f",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__trait__shared_ridge_htsa",
+      "metrics": {
+        "RMSE_global": 28.92184280405939,
+        "RMSE_medio": 28.889556687677477,
+        "por_rasgo": {
+          "agreeableness": 29.60732333046716,
+          "openness": 26.925728140622333,
+          "conscientiousness": 29.212169823936655,
+          "extraversion": 28.02872103074143,
+          "neuroticism": 30.673841112619822
+        }
+      },
+      "predictions_sha256": "aa4262bb0475a50ae8971691e06d1c29bcd156ba8bc0a4be5d537ae9d5158128",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__trait__single_luar_htsa",
+      "metrics": {
+        "RMSE_global": 28.962459667776045,
+        "RMSE_medio": 28.93010645270717,
+        "por_rasgo": {
+          "agreeableness": 29.638763111617997,
+          "openness": 26.939250483389852,
+          "conscientiousness": 29.23031102526059,
+          "extraversion": 28.121796601494616,
+          "neuroticism": 30.720411041772824
+        }
+      },
+      "predictions_sha256": "360cb32eb51799c29f5b95dae9982220185e102499d2ccf06c86b4dfc91313f3",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__trait__single_luar_mlp",
+      "metrics": {
+        "RMSE_global": 28.96773139513983,
+        "RMSE_medio": 28.93463163632446,
+        "por_rasgo": {
+          "agreeableness": 29.606403346528595,
+          "openness": 26.929105962113745,
+          "conscientiousness": 29.23837630534511,
+          "extraversion": 28.12021938900029,
+          "neuroticism": 30.779053178634566
+        }
+      },
+      "predictions_sha256": "1bef3483e60230901299dcae5386a56d140883997b3f38a14c1626d76e593cc4",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__trait__single_luar_ridge",
+      "metrics": {
+        "RMSE_global": 28.976573036834896,
+        "RMSE_medio": 28.943293545989537,
+        "por_rasgo": {
+          "agreeableness": 29.596603081875458,
+          "openness": 26.961376940491782,
+          "conscientiousness": 29.250895424024673,
+          "extraversion": 28.08721361086685,
+          "neuroticism": 30.820378672688918
+        }
+      },
+      "predictions_sha256": "be0f86cea6c38c77155e807f7eccfcd9fdb56248fdb3f7c23f390a3483e7d8cf",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__trait__single_luar_shared",
+      "metrics": {
+        "RMSE_global": 28.921220795143363,
+        "RMSE_medio": 28.889160159286625,
+        "por_rasgo": {
+          "agreeableness": 29.601130539990702,
+          "openness": 26.896595458136886,
+          "conscientiousness": 29.209656590488073,
+          "extraversion": 28.090261476642876,
+          "neuroticism": 30.648156731174588
+        }
+      },
+      "predictions_sha256": "d795c8a0b5bbec2a5ff0b763dafcb6dc94370915129f50248beb118364737a6f",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__trait__single_qwen_shared",
+      "metrics": {
+        "RMSE_global": 28.976253503315796,
+        "RMSE_medio": 28.943845247770298,
+        "por_rasgo": {
+          "agreeableness": 29.65329930597836,
+          "openness": 27.00972755076808,
+          "conscientiousness": 29.24672025845141,
+          "extraversion": 28.04167921488464,
+          "neuroticism": 30.76779990876899
+        }
+      },
+      "predictions_sha256": "ff83b3440241edb0d3360cc3639161fb09670cfc1045dfe8d73a163ae5709170",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__trait__without_luar_htsa",
+      "metrics": {
+        "RMSE_global": 28.91003022913702,
+        "RMSE_medio": 28.87781643613453,
+        "por_rasgo": {
+          "agreeableness": 29.617475426176775,
+          "openness": 26.944116050449644,
+          "conscientiousness": 29.229547643487116,
+          "extraversion": 27.951779626566967,
+          "neuroticism": 30.646163433992143
+        }
+      },
+      "predictions_sha256": "a32cbe1bc214a3e408e55ad334a0732d5391640e1efb15c1e975dad151f7f996",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__trait__without_luar_mlp",
+      "metrics": {
+        "RMSE_global": 28.912492134538986,
+        "RMSE_medio": 28.87982849948143,
+        "por_rasgo": {
+          "agreeableness": 29.6374372558393,
+          "openness": 26.931476108856742,
+          "conscientiousness": 29.22305565331158,
+          "extraversion": 27.948780725497116,
+          "neuroticism": 30.65839275390241
+        }
+      },
+      "predictions_sha256": "d12d34701f86ee50acf341c2f917ce8320b242161190ba9434f07f182bfe4a6d",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__trait__without_luar_ridge",
+      "metrics": {
+        "RMSE_global": 28.928361627265474,
+        "RMSE_medio": 28.89601279699171,
+        "por_rasgo": {
+          "agreeableness": 29.650849886430244,
+          "openness": 26.92857535984859,
+          "conscientiousness": 29.229547643487116,
+          "extraversion": 28.016971877668333,
+          "neuroticism": 30.654119217524258
+        }
+      },
+      "predictions_sha256": "b3343114b2826a05147f04ffecb48ea107ce41788eb4c7d194e9c7f0d75c6682",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__trait__without_luar_shared",
+      "metrics": {
+        "RMSE_global": 28.940632830323246,
+        "RMSE_medio": 28.90724439782226,
+        "por_rasgo": {
+          "agreeableness": 29.653400697929087,
+          "openness": 26.952826793242096,
+          "conscientiousness": 29.250640201281165,
+          "extraversion": 27.948461360219035,
+          "neuroticism": 30.73089293643993
+        }
+      },
+      "predictions_sha256": "1907a8f773dc81b1f2e1a64362a8b2413141f7bd1698eab41b2cc3db11a4fdcb",
+      "actual_original_outer_fit_scopes_checked": 5
+    },
+    {
+      "name": "original__trait__without_qwen_shared",
+      "metrics": {
+        "RMSE_global": 28.925152764694968,
+        "RMSE_medio": 28.893049467841074,
+        "por_rasgo": {
+          "agreeableness": 29.606798499446846,
+          "openness": 26.93834783944449,
+          "conscientiousness": 29.2175388569528,
+          "extraversion": 28.02872103074143,
+          "neuroticism": 30.673841112619822
+        }
+      },
+      "predictions_sha256": "7f9579aff7226e3b0ff66f0ec40cb30f84f1f446fb825e38c06c14790402da4f",
+      "actual_original_outer_fit_scopes_checked": 5
+    }
+  ],
+  "current_complete_reselected_branch_crossfit_requirement_met": false,
+  "reason": "Historical fusion uses fixed-candidate calibration selected using all outer-training labels; each meta row participates in candidate selection. Base compound weights also use these meta-training rows. This differs from current full tuned-branch crossfitting.",
+  "interpretation": "Original outer folds remain held out from fitting weights and branch selection. This diagnostic establishes procedural incompatibility with the current stricter requirement; it does not establish external-label leakage or invalidate the historical outer evaluation for its own procedure.",
+  "old_results_or_artifacts_modified": false,
+  "promoted_to_current_study": false,
+  "test_labels_read": false,
+  "new_fits": 0,
+  "new_inference": 0,
+  "post_embeddings_generated": 0,
+  "historical_complete_sha256": "36dacecde1110382fd7659508be294aeeaae945da76503027ce7a8aa90608947",
+  "historical_manifest_sha256": "e97679a509a3e784cd506a495688307e653a6af2836f2e3c0d21257e273d02ce",
+  "native_semantic_manifest_sha256": "bc3b1cf3ef8299b2ebd04151728ec964546babf12880168c6a8a66d564bb706e"
+}

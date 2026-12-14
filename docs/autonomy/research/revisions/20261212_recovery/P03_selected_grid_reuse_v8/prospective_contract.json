@@ -1,0 +1,12 @@
+{
+  "created": 1797111033.9944963,
+  "old_plan_sha256": "3babbe57debcdf19746a7c94ecda0058c9a776f6d106421fc517765155ccb10c",
+  "new_plan": "docs/autonomy/research/AUTONOMOUS_CORE_GRID_REUSE_V8.md",
+  "new_plan_sha256": "1f73dba3365d48bd2b2afc05fc175692582a1937e1e2a87f0995ab96d06ef77b",
+  "grid_adapter_sha256": "086a7024d955838bcdd4719b5343bf4a6ed63d9244a288dbda9078ea3d8a76f8",
+  "execution_adapter_sha256": "508a2419cc490fa4e89b6c86fd6b3ac197773514d3e38fa9a6cf36253f0569a3",
+  "benchmark_sha256": "022c4531de28926632fb32fc947cabe2d0910d1d878c0ddd734b2b0385eb918d",
+  "tests_log_sha256": "a1824971c2b5c312632525972f348ec654183b53ba65b40a56f827e1b09e92eb",
+  "original_core_not_stopped_yet": true,
+  "same_scientific_procedures_and_budgets": true
+}

@@ -1,0 +1,224 @@
+{
+  "timestamp": 1797075196.6206295,
+  "status": "autonomous_research_running",
+  "current_stage": null,
+  "active_run": "experiments/results/research_bigfive_v1/autonomous_c0_recovery_v5",
+  "supervisor": "experiments.autonomy.run",
+  "supervisor_modified": false,
+  "human_dependency": false,
+  "human_validation": false,
+  "human_review_optional_posthoc": true,
+  "research_complete": false,
+  "accepted_phases": [
+    "p00",
+    "independent-p06"
+  ],
+  "corpus_audit": {
+    "samples": 376,
+    "actual_independent_model_reviews": 752,
+    "agreement_rate": 0.8643617021276596,
+    "disagreements": 51,
+    "doubtful": 217,
+    "per_decision_agreement": {
+      "supported": {
+        "agreement": 0.8856382978723404,
+        "cohen_kappa": 0.09351872617178611
+      },
+      "explicit_bigfive": {
+        "agreement": 0.976063829787234,
+        "cohen_kappa": -0.004750593824228161
+      },
+      "uncertain": {
+        "agreement": 0.8377659574468085,
+        "cohen_kappa": 0.1560200176626437
+      }
+    },
+    "c1_conservative_consensus": 0.53,
+    "c1_threshold": 0.95,
+    "c1_allowed": false,
+    "fallback": "C0",
+    "human_validation": false
+  },
+  "old_veto_preserved": true,
+  "audit_certificate_accepted": true,
+  "new_synthetic_tests_passed_in_P00": 40,
+  "protocol_revision": "3.1-autonomous-flat-fusion",
+  "protocol_sha256": "fe2f15f477382d98a6e0d49877d512053e9029234c20941a0cfc5564ddcf4629",
+  "revision_chain": "docs/autonomy/research/revisions/20261210_llm_audit_v3/change.json",
+  "native_manifest_sha256": "01f035910261fc895ec209cb6ec9f93c67d985241c5c6ac8426a4edb2a31382f",
+  "state_sha256_at_report_time": "c9a44ae13429e47fbf98aefc46ca8b18d9473e61acf0c2567141adccf755ca62",
+  "new_external_scores_released": true,
+  "test_labels_used": false,
+  "post_embeddings_regenerated": false,
+  "Q1_actual_comparison_complete": false,
+  "neural_ROME_implemented": false,
+  "neural_ROME_next_step": "Only after valid Q1 accepted; already authorized; no human input required",
+  "remaining": {
+    "seconds": 2402060,
+    "codex_calls": 45,
+    "gpu_hours": 58.49329472209918,
+    "cpu_job_hours": 159.20758639636992,
+    "fits": 22783,
+    "disk_bytes": 7544843607,
+    "input_tokens": 23374256,
+    "output_tokens": 5892750
+  },
+  "spent": {
+    "active_wall_hours": 2.2991188815309047,
+    "cpu_job_hours": 0.7924136036300844,
+    "input_tokens": 625744,
+    "output_tokens": 107250,
+    "gpu_hours": 1.5067052779008212,
+    "fits": 2217
+  },
+  "technical_correction": "docs/autonomy/research/revisions/20261210_llm_audit_v3/flat_composition_correction.json",
+  "scientific_process_running": true,
+  "preflight_minimum_P03_subset_fits": 42120,
+  "original_global_fit_limit": 25000,
+  "supervisor_budget_gate": "fit_budget_gate_v3",
+  "budget_limits_changed": false,
+  "next_action": "No numerical restart under current contract. A new complete, internally validated and native-reviewed feasible procedure is required; budgets, folds, masks, promotion isolation and test protection remain unchanged.",
+  "technical_pilot_running": false,
+  "technical_pilot_run": "questionnaire_resource_pilot_v3_corrected",
+  "technical_pilot_accepts_scientific_Q1": false,
+  "prompt_token_packing_regression_tests_passed": 2,
+  "item_embeddings_generated": 50,
+  "numerical_training_resumed": false,
+  "scientific_run": "experiments/results/research_bigfive_v1/autonomous_A_v3_flat",
+  "technical_pilot_generation_complete": true,
+  "technical_pilot_certificate_accepted": true,
+  "technical_pilot_certificate": "experiments/results/research_bigfive_v1/questionnaire_pilot_inline_certificate_v3/pilot_certificate.json",
+  "technical_pilot_certificate_sha256": "1195d786c48aab9cc578be7a4d461145bcb293460b78a939b3c05fe9fc8c8d2a",
+  "technical_pilot_original_receipts_vetoed_and_preserved": true,
+  "actual_pilot_tokens": {
+    "input": 337833,
+    "output": 78068
+  },
+  "projected_all_1611_authors": {
+    "input_tokens": 17007780.09375,
+    "output_tokens": 3930235.875,
+    "generation_gpu_hours": 58.280562592646376
+  },
+  "pilot_forecasts_are_estimates_not_guaranteed_lower_bounds": true,
+  "psychological_quality_validation_complete": false,
+  "native_integration_certificate_accepted": true,
+  "native_integration_tests": 18,
+  "completion_audit": "experiments/results/research_bigfive_v1/feasibility/incomplete_completion_audit.json",
+  "fit_count_limit_removed": true,
+  "local_tokens_advisory": true,
+  "real_budgets_preserved": true,
+  "predictive_metrics_report": "experiments/results/research_bigfive_v1/autonomous_compute_v4/existing_nested_metrics.json",
+  "new_nested_predictive_reports": [
+    {
+      "phase": "independent-P06",
+      "experiment": "S0-ridge",
+      "RMSE_medio": 29.321681674504408,
+      "report": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/reports/independent-P06/S0-ridge.json",
+      "sha256": "3ce8524a03cbc05bcc42be9d4def77d80edc9c76251f06e881889580c17c9e1d"
+    },
+    {
+      "phase": "independent-P06",
+      "experiment": "S1-ridge",
+      "RMSE_medio": 30.061030189063615,
+      "report": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/reports/independent-P06/S1-ridge.json",
+      "sha256": "181d8ee84464ecc5c0353ee9963873d7d647eefa8a39e608a9b57d30eb2ea123"
+    },
+    {
+      "phase": "independent-P06",
+      "experiment": "S2-ridge",
+      "RMSE_medio": 29.382480000453903,
+      "report": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/reports/independent-P06/S2-ridge.json",
+      "sha256": "8b926532b1b6c8a56175a5a730a02c1f3eda98e0835bd48bccc8e96439ed912c"
+    },
+    {
+      "phase": "independent-P06",
+      "experiment": "S3-ridge",
+      "RMSE_medio": 29.3829416868924,
+      "report": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/reports/independent-P06/S3-ridge.json",
+      "sha256": "9e08c9f19c2209ab1b86af0fa96cef3c2a78833ab335fc56790f43fbb791a93f"
+    },
+    {
+      "phase": "independent-P06",
+      "experiment": "base",
+      "RMSE_medio": 28.975749137994775,
+      "report": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/reports/independent-P06/base.json",
+      "sha256": "56a3b22f903d46fefc7d5512b905426761b7717da8961e935569be60a7ca38ef"
+    }
+  ],
+  "active_inference_benchmark": "experiments/results/research_bigfive_v1/llm_incremental_batch_v4",
+  "first_batch_speedup": 4.259150042454177,
+  "first_batch_legacy_answers_not_identical": true,
+  "actual_current_task": "attempts/independent-p06-01",
+  "new_nested_predictive_report_count": 9,
+  "inference_benchmark_running": false,
+  "inference_findings": "experiments/results/research_bigfive_v1/inference_cost_findings_v4.json",
+  "inference_executor_incremental_promoted": false,
+  "scientific_work_blocked_by_inference": false,
+  "active_parallel_fixed_fusion": "experiments/results/research_bigfive_v1/fixed_late_pooling_v5",
+  "active_teacher_chunk": "teacher_bfi2_v5_chunk07",
+  "teacher_cached_authors": 32,
+  "teacher_chunk01_native_accepted": true,
+  "R3_individual_native_accepted": true,
+  "goal_active": true,
+  "scientific_innegotiable_constraints": [
+    "data_integrity",
+    "nested_CV",
+    "no_leakage",
+    "test_labels_protected"
+  ],
+  "economic_spending_authorized": false,
+  "live_runs": [
+    {
+      "run": "autonomous_compute_v4_entry",
+      "status": "running",
+      "current": "attempts/independent-p06-01",
+      "controller_live": true,
+      "command_live": true,
+      "pid": 1556415
+    },
+    {
+      "run": "fixed_late_pooling_v5",
+      "status": "running",
+      "current": "attempts/fixed-late-pooling-01",
+      "controller_live": true,
+      "command_live": true,
+      "pid": 1707847
+    },
+    {
+      "run": "teacher_bfi2_v5_chunk02",
+      "status": "running",
+      "current": "attempts/teacher-bfi2-chunk-01",
+      "controller_live": true,
+      "command_live": true,
+      "pid": 1760477,
+      "new_teacher_calls": 52
+    }
+  ],
+  "agent_goal_active": true,
+  "latest_authorization": "docs/autonomy/research/SCIENTIFIC_AUTONOMY.md",
+  "native_controller_stopped_for_source_transition": true,
+  "P01_training_worker_continues": false,
+  "kernel_contrasts_accepted": true,
+  "autodesc_contrasts_accepted": true,
+  "BFI2_accepted_authors": 796,
+  "Q1_CV_required_training_authors": 1288,
+  "Q1_plan": "docs/autonomy/research/Q1_BFI2_FIRST_V8.md",
+  "old_P01_worker_interrupted": true,
+  "recovery_P01_worker_running": true,
+  "large_ensemble_solver_integrated": true,
+  "active_autodesc_text_run": "autodesc_text_independent_v6",
+  "retrieval_all64_native_accepted": true,
+  "updated": 1797079200.004909,
+  "autodesc_text_document_authors": 1611,
+  "autodesc_text_control_equivalence_synthetic_cases": 2000,
+  "autodesc_text_control_equivalence_real_authors": 13,
+  "kernel_ablation_all37_native_accepted": true,
+  "minimum_descriptive_RMSE_medio": 28.315295497651203,
+  "minimum_descriptive_experiment": "base+kernel-without-style-global",
+  "active_kernel_ablation_run": null,
+  "scientific_csv_rows": 348,
+  "active_gpu_audit": null,
+  "P02_audit_native_accepted": true,
+  "P02_source_quality_passed": false,
+  "semantic_mean_all13_native_accepted": true
+}

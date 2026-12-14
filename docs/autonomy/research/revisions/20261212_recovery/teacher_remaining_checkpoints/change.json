@@ -1,0 +1,18 @@
+{
+  "time": 1797077206.2103097,
+  "action": "Predeclare remaining identical BFI2 checkpoints through1611 authors",
+  "source_plan_sha256": "6978ea4934f65721f85398e125b8140e632edc1d1d570dd7fa6959d43092c6de",
+  "autonomy_JSON_identical_to_chunk07": true,
+  "plans": {
+    "docs/autonomy/research/TEACHER_BFI2_V5_CHUNK08.md": "4eb97bda6e984139b60638c1b0f9fb12ffbf6fcf0196b10214f944107d7fcb12",
+    "docs/autonomy/research/TEACHER_BFI2_V5_CHUNK09.md": "228771bae1be1bf61eb06e863ff1698fa924d66705689132eefe6c61721fde27",
+    "docs/autonomy/research/TEACHER_BFI2_V5_CHUNK10.md": "22a7fe98a294689affc6b7b490bba72d530bf7379daa6648c7c984d3cc093e30",
+    "docs/autonomy/research/TEACHER_BFI2_V5_CHUNK11.md": "31bc849350d03b0c4440e5cede376a5a98b0f57bed3b47999d336376276e7d02",
+    "docs/autonomy/research/TEACHER_BFI2_V5_CHUNK12.md": "8beaac25ce4cffb766cca875c1c1e74d038bfd099d6220b2cec433d26c2f36d0",
+    "docs/autonomy/research/TEACHER_BFI2_V5_CHUNK13.md": "2049f15311d1584ca90ca539693e123225c844065bb4c9773ad8303dc616e156",
+    "docs/autonomy/research/TEACHER_BFI2_V5_CHUNK14.md": "7865e498fc30b6e412a33c848a39b540345a45964e944597fed88356e843a867"
+  },
+  "all_not_started": true,
+  "methodological_or_budget_changes": false,
+  "supervisor_changed": false
+}

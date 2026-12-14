@@ -1,0 +1,37 @@
+{
+  "created": 1797111211.292964,
+  "reason": "measured execution optimization with actual bitexact full-baseline and31procedure identity equivalence; not an observation-timeout restart",
+  "old_worker": {
+    "pid": 398920,
+    "identity": [
+      "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+      "1483096"
+    ]
+  },
+  "old_command": {
+    "pid": 398921,
+    "identity": [
+      "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+      "1483099"
+    ],
+    "started": 1797086432.816436,
+    "step": 0
+  },
+  "old_actual_process_resources": {
+    "actual_process_user_CPU_seconds": 30788.06,
+    "actual_process_system_CPU_seconds": 5356.28,
+    "actual_command_elapsed_wall_seconds": 24777.93691635132,
+    "inflight_native_meter_scope_may_be_unclosed": true
+  },
+  "old_worker_result": {
+    "started": 1797086432.8156228,
+    "steps": [],
+    "returncode": 1,
+    "error": "InterruptedError('Worker interrupted by signal 15')",
+    "ended": 1797111210.9698792
+  },
+  "old_state_after_stop_sha256": "5afc1b17d740eda6cb528d94260b35a3ebcade5c708eed988a283419a39cf33c",
+  "accepted_ancestor_digests_unchanged": true,
+  "past_usage_created_limits_and_caches_preserved": true,
+  "all_partial_artifacts_retained": true
+}

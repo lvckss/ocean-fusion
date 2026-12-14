@@ -1,0 +1,7 @@
+test_exact_packing_both_kinds_and_authors_with_bounded_pure_caches (experiments.research.inference.tests.test_evidence.EvidenceTests.test_exact_packing_both_kinds_and_authors_with_bounded_pure_caches) ... ok
+test_interrupted_format_retry_is_resumed_once_and_exhaustion_is_preserved (experiments.research.inference.tests.test_evidence.EvidenceTests.test_interrupted_format_retry_is_resumed_once_and_exhaustion_is_preserved) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.132s
+
+OK

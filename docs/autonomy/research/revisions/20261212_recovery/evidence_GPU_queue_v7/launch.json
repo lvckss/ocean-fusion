@@ -1,0 +1,37 @@
+{
+  "created": 1797107241.7063112,
+  "plan": "docs/autonomy/research/EVIDENCE_GENERATION_V7.md",
+  "old_plan_sha256": "d7890ed0ce50f2e56763b59c8dcdb301ba97bbcda0029540d5356cbe87258058",
+  "new_plan_sha256": "6b63b0c1a8ef7cc80b7f8921f3df9189876d5024bb08049a6a51980f1a6b4831",
+  "predecessor_whole_worker": {
+    "pid": 2001700,
+    "identity": [
+      "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+      "3561445"
+    ]
+  },
+  "controller_pid": 2004203,
+  "controller_identity": [
+    "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+    "3563988"
+  ],
+  "protected_files": 41,
+  "generation_sources_modified": false,
+  "labels_used": false,
+  "budgets_modified": false,
+  "supervisor_modified": false,
+  "argv": [
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/.venv/bin/python",
+    "-u",
+    "-m",
+    "experiments.autonomy.run",
+    "run",
+    "--plan",
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/docs/autonomy/research/EVIDENCE_GENERATION_V7.md",
+    "--output",
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/evidence_generation_v6",
+    "--codex",
+    "codex"
+  ],
+  "preserved_existing_consumer_output_name": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/evidence_generation_v6"
+}

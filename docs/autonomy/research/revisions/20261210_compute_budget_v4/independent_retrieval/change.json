@@ -1,0 +1,10 @@
+{
+  "time": 1796936673.6123657,
+  "plan": "docs/autonomy/research/INDEPENDENT_RETRIEVAL_V5.md",
+  "sha256": "0abeede39300c4d97c8773f273c75bf7182914872dcc2be38a840182275bd09b",
+  "job_sha256": "03a1b74940daa126fa2418724ced7f84f19a26c2275d43197d305d5205a3d610",
+  "reason": "Advance all planned CPU retrieval contrasts while current P01 and BFI2 workers run. Matched random and full-corpus controls plus all complementary cases. No new selector, encoder, supervisor, human dependency or external-score tuning.",
+  "frozen_core_changed": false,
+  "scope_not_reduced": true,
+  "economic_spending": 0
+}

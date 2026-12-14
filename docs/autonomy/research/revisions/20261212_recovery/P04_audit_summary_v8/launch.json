@@ -1,0 +1,26 @@
+{
+  "created": 1797093994.5752254,
+  "argv": [
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/.venv/bin/python",
+    "-u",
+    "-m",
+    "experiments.autonomy.run",
+    "run",
+    "--plan",
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/docs/autonomy/research/P04_AUTODESCRIPTION_AUDIT_SUMMARY_V8.md",
+    "--output",
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/autodescription_audit_summary_v8",
+    "--codex",
+    "codex"
+  ],
+  "pid": 1045678,
+  "identity": [
+    "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+    "2239274"
+  ],
+  "new_plan_sha256": "ad7ed22fa7772e0cbd2574d2269e1e79d5bfe7a012fb292dd129388b46e39712",
+  "new_LLM_calls": 0,
+  "new_regressor_fits": 0,
+  "source_votes_unchanged": true,
+  "scientific_conditions_unchanged": true
+}

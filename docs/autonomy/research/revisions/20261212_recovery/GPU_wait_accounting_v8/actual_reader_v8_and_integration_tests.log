@@ -1,0 +1,13 @@
+test_native_acceptance_cannot_be_substituted_by_empty_or_partial_producer (experiments.research.diagnostics.test_evidence_reuse.EvidenceReuseTests.test_native_acceptance_cannot_be_substituted_by_empty_or_partial_producer) ... ok
+test_original_negative_gate_and_all_votes_are_preserved_without_regeneration (experiments.research.diagnostics.test_evidence_reuse.EvidenceReuseTests.test_original_negative_gate_and_all_votes_are_preserved_without_regeneration) ... ok
+test_conflicting_native_generations_are_not_selected_by_quality (experiments.research.diagnostics.test_evidence_reuse_v8.EvidenceDiscoveryTests.test_conflicting_native_generations_are_not_selected_by_quality) ... ok
+test_controlled_stop_is_ignored_and_actual_new_native_source_is_used (experiments.research.diagnostics.test_evidence_reuse_v8.EvidenceDiscoveryTests.test_controlled_stop_is_ignored_and_actual_new_native_source_is_used) ... ok
+test_all_original_pooling_controls_and_primitives_stay_in_full_graph (experiments.research.diagnostics.test_retrieval_cached_study.CachedRetrievalStudyTests.test_all_original_pooling_controls_and_primitives_stay_in_full_graph) ... ok
+test_ancestor_prediction_paths_resolve_without_rewriting_receipts_or_states (experiments.research.diagnostics.test_retrieval_cached_study.CachedRetrievalStudyTests.test_ancestor_prediction_paths_resolve_without_rewriting_receipts_or_states) ... ok
+test_descendant_borrows_accepted_questionnaire_without_new_generation_or_votes (experiments.research.diagnostics.test_retrieval_cached_study.CachedRetrievalStudyTests.test_descendant_borrows_accepted_questionnaire_without_new_generation_or_votes) ... ok
+test_exact_original_fixed_prediction_reused_and_changed_inputs_rejected (experiments.research.diagnostics.test_retrieval_cached_study.CachedRetrievalStudyTests.test_exact_original_fixed_prediction_reused_and_changed_inputs_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.098s
+
+OK

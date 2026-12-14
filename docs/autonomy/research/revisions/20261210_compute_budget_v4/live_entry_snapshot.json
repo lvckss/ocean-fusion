@@ -1,0 +1,45 @@
+{
+  "time": 1796925963.185826,
+  "plan_sha256": "01af7e3ee3fc3028c5be4f9596f575a5f649ddd86e6a96629295b76ba24fce18",
+  "PHASES_sha256": "6922cfb419574b9f8a81ee5d15817d970eccf7d77fe2ed14d850a86d61cfb385",
+  "native_manifest_sha256": "262942ad5292f48756809babb84b96bcb61e80b38c99d57bdb115d635dd2d86e",
+  "predictive_reports": [
+    {
+      "phase": "independent-P06",
+      "experiment": "S0-ridge",
+      "RMSE_medio": 29.321681674504408,
+      "report": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/reports/independent-P06/S0-ridge.json",
+      "sha256": "3ce8524a03cbc05bcc42be9d4def77d80edc9c76251f06e881889580c17c9e1d"
+    },
+    {
+      "phase": "independent-P06",
+      "experiment": "S1-ridge",
+      "RMSE_medio": 30.061030189063615,
+      "report": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/reports/independent-P06/S1-ridge.json",
+      "sha256": "181d8ee84464ecc5c0353ee9963873d7d647eefa8a39e608a9b57d30eb2ea123"
+    },
+    {
+      "phase": "independent-P06",
+      "experiment": "S2-ridge",
+      "RMSE_medio": 29.382480000453903,
+      "report": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/reports/independent-P06/S2-ridge.json",
+      "sha256": "8b926532b1b6c8a56175a5a730a02c1f3eda98e0835bd48bccc8e96439ed912c"
+    },
+    {
+      "phase": "independent-P06",
+      "experiment": "S3-ridge",
+      "RMSE_medio": 29.3829416868924,
+      "report": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/reports/independent-P06/S3-ridge.json",
+      "sha256": "9e08c9f19c2209ab1b86af0fa96cef3c2a78833ab335fc56790f43fbb791a93f"
+    },
+    {
+      "phase": "independent-P06",
+      "experiment": "base",
+      "RMSE_medio": 28.975749137994775,
+      "report": "experiments/results/research_bigfive_v1/autonomous_compute_v4_entry/reports/independent-P06/base.json",
+      "sha256": "56a3b22f903d46fefc7d5512b905426761b7717da8961e935569be60a7ca38ef"
+    }
+  ],
+  "source_numerical_cache_optimization_sha256": "38150bd04815df6032bebaeb822b001fadc9b421a0561e92dfc4cfbd45a40e6c",
+  "supervisor_sha256": "d7a8c01bfd737fccb906cf223113fc0d987b45141c9483bc871f7ca01f1bc064"
+}

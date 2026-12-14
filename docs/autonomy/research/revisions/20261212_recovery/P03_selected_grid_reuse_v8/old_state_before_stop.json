@@ -1,0 +1,73 @@
+{
+  "status": "running",
+  "done": {
+    "p00": {
+      "decision": "continue",
+      "analysis": "P00 se ejecutó y verificó en esta corrida con código 0 en ambos pasos. Los hashes de folds y máscaras coinciden con la referencia original, se verificaron las cinco calibraciones y pasaron los dos controles de fuga. El consumo registrado está dentro de los límites informados. No consta ningún fallo de entrenamiento ni ninguna violación científica. El umbral 0,9 de P02 no se alcanzó, por lo que MBTI queda fuera del núcleo y P03 debe aplicar el fallback registrado con M4 en cero. Los resultados predictivos de MBTI crudo siguen siendo exploratorios y el RMSE externo es exclusivamente descriptivo. La decisión permite avanzar a P01.",
+      "evidence_sha256": "08c112b6f81c9400b13da4aba18970d5eff7851c327b23be522aad35869ae632"
+    },
+    "p01": {
+      "decision": "continue",
+      "analysis": "P01 se ejecutó y verificó con código 0 en ambos pasos. Pasaron los controles de fuga y se conservaron los resultados negativos y de complementariedad. El consenso automático de restauración fue 0,53 frente al umbral de 0,95, por lo que C1 quedó bloqueado y se mantuvo C0 sin restauraciones. El RMSE externo fue exclusivamente descriptivo. No consta ningún fallo de entrenamiento. P02 no alcanzó el umbral de 0,90: MBTI queda fuera del núcleo, sus resultados predictivos brutos siguen siendo exploratorios y P03 debe aplicar el fallback registrado con M4 en cero.",
+      "evidence_sha256": "1f6a4bf151b3c288fadf6fd2abddc9d7882e8652ea99edbb0056cc1032c51469"
+    },
+    "p02": {
+      "decision": "continue",
+      "analysis": "P02 se ejecutó y verificó con código 0 en ambos pasos. Pasaron los controles de fuga, se conservaron los resultados negativos y de complementariedad y no consta ningún fallo de entrenamiento ni ninguna violación científica. La auditoría reutilizada no alcanzó el umbral de 0,90, por lo que MBTI queda fuera del núcleo y P03 debe aplicar el fallback registrado con M4 en cero. Los resultados predictivos de MBTI crudo siguen siendo exploratorios. El RMSE externo fue exclusivamente descriptivo.",
+      "evidence_sha256": "e5ccd67060313fc834369daf23db24e12a1b634814728170bc96cdc969ebb963"
+    }
+  },
+  "attempts": {
+    "p00": 1,
+    "p01": 1,
+    "p02": 1,
+    "p03": 1
+  },
+  "codex_calls": 4,
+  "current": "attempts/p03-01",
+  "stage": "execute",
+  "reviews": 0,
+  "updated": 1797086432.7831736,
+  "controller_pid": 374182,
+  "controller_identity": [
+    "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+    "1383316"
+  ],
+  "job_result": {
+    "started": 1797086272.8028803,
+    "steps": [
+      {
+        "argv": [
+          "/home/lvcks/Documents/CUARTO/TECLIN/P5/.venv/bin/python",
+          "-m",
+          "experiments.research.pipeline",
+          "run",
+          "--phase",
+          "P02",
+          "--output",
+          "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/autonomous_core_v6"
+        ],
+        "started": 1797086272.80295,
+        "returncode": 0,
+        "ended": 1797086402.5948203
+      },
+      {
+        "argv": [
+          "/home/lvcks/Documents/CUARTO/TECLIN/P5/.venv/bin/python",
+          "-m",
+          "experiments.research.pipeline",
+          "verify",
+          "--phase",
+          "P02",
+          "--output",
+          "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/autonomous_core_v6"
+        ],
+        "started": 1797086402.5948505,
+        "returncode": 0,
+        "ended": 1797086426.1190703
+      }
+    ],
+    "returncode": 0,
+    "ended": 1797086426.1190937
+  }
+}

@@ -1,0 +1,7 @@
+test_native_acceptance_cannot_be_substituted_by_empty_or_partial_producer (experiments.research.diagnostics.test_evidence_reuse.EvidenceReuseTests.test_native_acceptance_cannot_be_substituted_by_empty_or_partial_producer) ... ok
+test_original_negative_gate_and_all_votes_are_preserved_without_regeneration (experiments.research.diagnostics.test_evidence_reuse.EvidenceReuseTests.test_original_negative_gate_and_all_votes_are_preserved_without_regeneration) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.007s
+
+OK

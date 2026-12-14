@@ -1,0 +1,3622 @@
+{
+  "created": 1797103878.3226633,
+  "scope": "actual_18selected_components_all20_original_contexts_each_not_new_predictive_experiment",
+  "native_feature_dependency": {
+    "run": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/retrieval_features_v8",
+    "task": "retrieval-feature-reuse",
+    "evidence": "features.json",
+    "evidence_sha256": "8f54b7939a4680e7675b6b3ac3e3b1a56856efbb13fb8b90b12d467e764dc66e"
+  },
+  "actual_selected_component_identities_checked": 18,
+  "actual_cached_selected_contexts_replayed": 360,
+  "actual_outer_prediction_arrays_bitexact": 90,
+  "original_inner_folds_checked": 3,
+  "original_outer_folds_checked": 5,
+  "current_target_values_read": false,
+  "test_labels_available": false,
+  "predictor_training_or_inference_calls": 0,
+  "note": "Requests use original accepted fit audit hashes, IDs and seeds. Real learner requests still derive their own target/mask hashes; no target values were loaded here.",
+  "source_sha256": "3de1b189b2b68a51ed4a9938b1af1de1655f3175906d70fec38bc8b0364f9a6e",
+  "checks": [
+    {
+      "component": "R1-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/mpnet/3dc749327dd2108a0f285a745ca7379ba283bd22eafb1c9649142487782384d4.joblib",
+      "sha256": "f839ea9975088fe6b1868e69f834d1034d4b522d625ea33a2a46987512ad38b8",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261126,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/mpnet/a71243c16366089cf62eac367cbd076fdf4c2e6a43fe110317b27d4e7725de62.joblib",
+      "sha256": "17aa3e1648b28ad42c23b7a20fcc7dd46fcc1de8924081034cfbc97242d297df",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/mpnet/b5a621770affe6451a723a6f40ef6c80de15249c8a4eb0ec0abe91ae59582a15.joblib",
+      "sha256": "5cce107305bdd7873a71953305562d0da6ebe7bf55ba5c4680e4668b5dab6eb4",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/mpnet/df9f4b5427cad08437ff6eeffc9efd6503a20390d43d9f1ea4d0b0b0478efa5b.joblib",
+      "sha256": "641153fa281bad3868b1c7dc0481b20b960cccbf7a15176ef7aadab385240266",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/mpnet/0845d556cc22df0c1694711ce25088dbe8f7ad2d41b900a235dc98c50876be9b.joblib",
+      "sha256": "921400420af3c57e87aa223035ff78b0d4850effa53ceedab0c552380b5b1f15",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/mpnet/20bcd6f826811ad93d24aee4ebf87be01419f43a73ac328ac3d3892d7f6c582b.joblib",
+      "sha256": "cc3b270fcad5c3a4e2cf04e6bb66c161e55a361a8d586da257bd869a0e4fe42d",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/mpnet/b8e472736c6b86e26936e0f5cd67c05f331b6ef466c0632271a3de15b2edbc57.joblib",
+      "sha256": "7c469b2f70187154f189ed935d5e54097b907f6c9a9d1913e3ebbb407f8619b8",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/mpnet/7a251c1d5d19f661bcd9dc903a19a42193ec8f2cb181ebc4a2a169c51c92f9bb.joblib",
+      "sha256": "1df0ca23ccc72eb00c9a18a865158c9dc34d2f7a0e370ec8034d8e4a6122fc73",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/mpnet/84d04a87cf003ca44649ed1819051fe20782402b9a127b6cc981da026efcdc6f.joblib",
+      "sha256": "9b9d428eca3e5ed4bec37cdffd0efc6e57e6e80d626dfad939f2a0e4b0f6378b",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/mpnet/a6baa0baf61d6694d79a53eac4fb99b685b6d30e74a2dd8f17111d2bb7e19c94.joblib",
+      "sha256": "7eb44b83f18f4070806c7f1f8a6b1da9fb904742b2b4e0ff85ae7c50f21aa4b0",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/mpnet/0b3a0adad7dd32dc6451209956bfaa38e7d50a8ed6aa8d6566fba42054f76b53.joblib",
+      "sha256": "7b000dfeaa72e7b98e341cd59dba454eb7d94ea23059e8fa564cf76aa1c9fe0d",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/mpnet/0b3bdb5a9f282d4cfe6f827acb3c17a8028da32516aa853b6033902987c81a70.joblib",
+      "sha256": "4e4beffe6759fd0325053434ad5b43a1a78a1008c413fcba83ad057021926e36",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/mpnet/2513e055ece7c886950818bdf5a26d4db11ff28b90e5491aea5ee3d752fb712e.joblib",
+      "sha256": "af58904821ed84a8dacfec996d5c70f8f3c2e8522983d3637e9551d9ae9d5191",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/mpnet/6999ecad3497aa5e7b7cacc51118971a1866a121e35eff7452ef99f10c668bc3.joblib",
+      "sha256": "314d3606c0417bf6fe51ddd79fdb4669c8df8b299d791a6edcbc69a2c52decbd",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/mpnet/4199bbe7c04277e2a06bd9149f4150f88e076382d8d67d2730d1534c7cfd40d6.joblib",
+      "sha256": "3f65a99912f13e505d650dec0e938bf29c125e6f0065f6e96727efbf22481da3",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/mpnet/a6fdf78bc8321f0be457d296c2981c21a38902362b87a18eaec376f0178deb05.joblib",
+      "sha256": "c7f3318cbe4b8c401057d9b6ff387059ddbf514e88f9bfd3048ee5f31247b69b",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/mpnet/1d63bc6be3c30a96b3ec0ba40ca70666e96d4aea83177838b71b7e4f5c8bc23c.joblib",
+      "sha256": "b22986698d3772ff44a11e577e0309d4b0e1803634661a86b08bf1f7a2bf15e6",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/mpnet/d4be43a7adce65cd428d011d3010700e950aceb924db0543862467118e8ec93d.joblib",
+      "sha256": "2345b947268f854031a26a34dd3532f27e769c09a94d6b36369001ad022fccac",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/mpnet/42cc3f7c45551c1b21b885d4c634620366f091ee306c0736130d8fb685a5ed98.joblib",
+      "sha256": "14c2be25b89796e11d16c619f17f688ecb11c8f32c5c6bd76e2b9b1648664287",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/mpnet/be6b907cca4d58d5c125292cab7b90e993ca678edfd0c16e288880d3af26c2bd.joblib",
+      "sha256": "1c169fdbb8481eb8163272c641980bafa259898540ecd79e83f627b133fdf976",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262133,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/luar/db2815040077ca2d43b62fe75173b4a1b246d6ea544d084bc6e9de020f370138.joblib",
+      "sha256": "45b7deab9d257027c9fd6da07b85da8ac5f6336225fd0ee1a217d98d8ebb998a",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261126,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/luar/2875d310b7c0f32e720c43cba6c7500f4f3279950d167889da5a38f842c8b24c.joblib",
+      "sha256": "ada6f7c505dceda7aab2a2e7a0de228d5dd4f7f72ccc53071afe177d985772dc",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/luar/ce9b22078f39f1b10eee2e32848da70861812aca3cdbfbc8bab7db87c9e6c77f.joblib",
+      "sha256": "a987f6636c74a5cfaa228f7104900269c62d6b941673a79ceab921eacdb7efbb",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/luar/993c383e7860e7d0814d197b54c32cf26eaab7ae1fa1c29a131ed421ba24033e.joblib",
+      "sha256": "9f49aa5b201e1cc531aacd446ade7a5c6a09c2f9eb220c893d72644a46904742",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/luar/ee88f38980858b1e52d27afb3cf1aea8723b3a38d750cc435884e1cc2b7f0b5c.joblib",
+      "sha256": "9366d6e339be2f7b29eabb2db534942aebd661a817af07f9b22a2829fc279e1a",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/luar/ff80db5afa8b1a9d822e0fde162a6e96b6902fd40cc13e1e8929909143025774.joblib",
+      "sha256": "fb24246550fd3e5d91cd9073565ee08ecef6eb443b83b53c350cbd94e08fbe90",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/luar/4658765b2f83c6ef5e442b9b3cd760cefa122bf81d43fa94e0ac981b842441ae.joblib",
+      "sha256": "6ca1cb5e1dc4dadac3b5c20eebe7d79b8dea3e4242e3ef000671e541b48e5e91",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/luar/755c78451535f811cc85ad9fe25aab6e249954c6d22eac9b923f4217a628da05.joblib",
+      "sha256": "6a7ac542013dbae83170c7de652a2f3795bc81e3b37a2b040ad99cdf9407992e",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/luar/52d0f648e63442ba91f6f41aff636790c0cf8030ecad1218318fcd76c3205704.joblib",
+      "sha256": "9762984b27b5dbeed85842ef71911f45896c54e947346016c9c6cac1250aea95",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/luar/83155704849b2de8630c3574ca75d0356238bf14d39b386c9fb389d5d28d46b2.joblib",
+      "sha256": "da66d95bec68a9fc8ab2ca0acc3bdab704ac069225873b842734b9649705770a",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/luar/ad17989bb0e253fa0d5372d11a4a79ad4d0d8df4280104f2fb4fe93516682497.joblib",
+      "sha256": "704e8f46b054e3b2f7fc71dad92b7b0e7a77aa5597ffd4bf08427a9bc680109c",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/luar/eb8ab5242034f994c21fac2085e91362ddfb50f3761efc3f0684d4460b14a3b4.joblib",
+      "sha256": "24aa9c47bc1b1faf10be1fa7661b636bd361292ac0717eeefd26d6c609636f50",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/luar/f3428eb641328525d9211aba8719f405d419ce3274a2fff010e9ace28a54236c.joblib",
+      "sha256": "7ce268a98b6e3a76308097ef2fb467ff985c5819053e7a965a6209cfcf74a3f0",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/luar/f0c364a84580fbcb90b898aa553be3cac508538a5390088b6c7dd832e2c53dce.joblib",
+      "sha256": "6fa3fc0d4e110e99c8f6e237a1355bda27090efb3a7cebfcfe3b39a0573fb3d6",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/luar/97567ac3ff324327056a89901a897c49438320c2d2ee234b5492301e1f2cbfe9.joblib",
+      "sha256": "e48e6d09f982b1e34ee385298e083dace5a40bf5c5288f0fa8676664d3e146f6",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/luar/1abe23d582aa75d4b8106f111da601630fe6d15f7d7eb6e6a03d49092ed8fe2c.joblib",
+      "sha256": "6bc2ba23570411ecf0b1600c2b561990468920d4ff01a811a9e72ba3cdb0f4c1",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/luar/33306393188addf721fe98b7ac68e08a87a77f61dead78e889fe4fcfb3ac92e0.joblib",
+      "sha256": "860ddb8f9c8c160d49924cc046f0cbe03c1ff9c2a1e9f3314d30fa7bcc49f627",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/luar/fde3d9a6bf135f7dc434d5934fca6546687b46de5ffa902c454dacd62616e7ed.joblib",
+      "sha256": "3d896ee564fe54d926bae8a08b0323520ba8ec4af11a8e056cd6fe435a0ad5a6",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/luar/f1be580aaa6e4111a7e6ad6014e5be90ae8cf37cad8e2feb8e76780f98b1a2d8.joblib",
+      "sha256": "653ff1e41526dc3e3270f96e35247494d8f52ad9425d14b1be19d2fb7fb57a88",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/luar/f307837cda7a079c142a08e53c5bd25ac018372f47f2a020359be13900e52c66.joblib",
+      "sha256": "b6123d8814217c169a008706dad6b0335b7d5834682805c6aad78e50bd63b758",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262133,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/tfidf/ab2af487a6947a20d9f4f72587b66b9e756b97aa0c5139f5b2a94068796fdee8.joblib",
+      "sha256": "1ea705333a4add317265f743aefebab754b2bcccf9f81a46e1a6bad038bb6336",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261126,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/tfidf/a889338f899d95907eb2680bdd2335001b4819083ad20a1d8e42f4ed063d12da.joblib",
+      "sha256": "a0afa8fc8d8db8ead179f08c88209be7be7f64b20feb8af0d5c2125db1ff0c19",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/tfidf/093262f17b0da6d2fdd16e7c70040b1e244cf35eecf27335b0f1cd3f01e3a4ca.joblib",
+      "sha256": "937b1bf388d20c7037b27a6918ed64dade091d2a31801bbc1163c296b4ad8041",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/tfidf/65a8b6e98d715aec6f38e1b46f3558dafc3f13679084cdaa3518ab1ca3892176.joblib",
+      "sha256": "7df9505fb99005422f30b9b5a13f015993809e342b7086bd53866a52bc720904",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/tfidf/506c3ef9269c9cd1356b5afa9f9fb33988ec4e461b9796509e6b5a0c0f536cdf.joblib",
+      "sha256": "ebe796ffa9b2ec4b0839c37ad213c01d4b70ea295295c9076d8ed421d445247a",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/tfidf/044226e06247adb37bded51da25e21c8e3d247611964261b292b53abfd7c27e9.joblib",
+      "sha256": "44a8f2cacccaa99d2c42e2162e9772797d312c146044f8273dab78e86c945037",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/tfidf/d96c4d1ec3eabad1183ad8bacbf5dc78cd1143ccc505dd330f7dbef160273aa1.joblib",
+      "sha256": "64b5aa025daebd9f8617e4bc16b2cb8b5dd3bf0a68f45b78217d4e4a612163a9",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/tfidf/c608e001eea07a06e29a960aa9db944ec53f3c88ac16ceee4dfc2be891923def.joblib",
+      "sha256": "0346bf272c7ccbd73025db198cc226394a77788d09f1efd377e62947ab1cabb6",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/tfidf/cc5105682051e82f0e0d9d66671ff98671f9290aab0b406d8cacf1e71242d999.joblib",
+      "sha256": "7129f9957a05f21139b614e729d9b4bff5f4ff79c96666b09825c2b9bc48b596",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/tfidf/9f2226ce74f4e9ac4a049b9eb998217bb6eee129c1fdf23d5420130e70d1aa7e.joblib",
+      "sha256": "07f91dd398230fae5d2126b311e7da1c0c24b33a713602ff854ad9dfe4e90a4f",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/tfidf/21d2e6857b3e7b1cf5e04d20ec1c3ae93719c9fe49ad05bee3da8bc2a50fe8bb.joblib",
+      "sha256": "6b32d17c9d8a0851362e269267546ed816db729aa7c54f6835fb230ab0204303",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/tfidf/0976fbdf052189190c6234a80dab3125731ef13951ea0ac7d2891d2923a8d953.joblib",
+      "sha256": "d87f6a7fdffdaa71476ff4624d870bfab5de49266363f4307cd14a69ee064dba",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/tfidf/d411be1d21e4b54cb1219b1fb34280eceeaa86917b6672b1ac18957b5498f2f9.joblib",
+      "sha256": "729e48fd7ff16c5c98c6d687b36bff8d7002ce4051b47966f27fb815a2621cfc",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/tfidf/669eb5c25e71cf6125ac81019efaa17a53d194088e297762d74fd9924a8bd749.joblib",
+      "sha256": "8d05b1dff04d8456c0dd66e9e816e9b505de9243c3f3e8e5e772fe61a9c34834",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/tfidf/826cafdf1c11b0b6c465786ebce320917ff49f49bd7d4480261210c88c19d3ac.joblib",
+      "sha256": "25cbd5cc0e58d62eb5b7f8e05204b08e8c0bca25c8c2c281e617fbbb05eb7865",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/tfidf/f43fb1cc1efad1177a0d1803d70e100c8ecf8fb43244f241ad1de8dccbeb3769.joblib",
+      "sha256": "a8a24d1b7711e19e0da3bbd0d7ca92065863c82611461a0249cc128b922ee4b5",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/tfidf/3ce3be156c8fdf1daece5565d17270f5d19cdd6627306284839f2ad7b38dd82b.joblib",
+      "sha256": "adae787e3875d9e3eecea88b1ad31fa8411c188f89467557c002c2434251eff7",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/tfidf/c171e3e485ed37c34530b9c54cf861fa2061745174c4e30af78356a30875ae53.joblib",
+      "sha256": "7336a63fe75bde83a98af7293933ffefd45b922a69bfe307fc0e91ddf49353fc",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/tfidf/5a7ac2f31ddef44050b4624c34179e5f6f35ada9c5822153f96fb35ca8008d19.joblib",
+      "sha256": "9fc333547ed0c449eb3f67313074685aecaf7b2137b52c6e80109a855969bf76",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-32/tfidf/6e15eabb70ece331e67234a8f25dcdf8c021c3cdb2ed8887fc7866e6d123768f.joblib",
+      "sha256": "178931fc1db7acc35da9259b31bd657bf3f7de13ee2342b7173281500171c58d",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262133,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/mpnet/aece44a8add7a8b63091cc8992af4d0cda2a1a630a400fd4b64d77d4559f01fd.joblib",
+      "sha256": "bdfba739bf8f41aba18ae63040d7afe14b634eb13d4fd1114823747fff26a1b5",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261126,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/mpnet/cbd927bcb328c0f39f6321d68c370bfb45494afec7a4cda29698a83746241bd8.joblib",
+      "sha256": "c956f149e4e97f0ba0b947151ec35cf0ec4a3826ba660e175f73b297ee41397f",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/mpnet/7314959d2f4d32720c1db5155b101f5b4d2147faba8b4710a861405dfa21b38a.joblib",
+      "sha256": "f5bd507c2aab27755764c89afb4edd2df582f40f388a34ec8b513d08c8028584",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/mpnet/efece4b02f3e64cb4dc67001d314385b1ab4bc1316009e11592edfc13548a133.joblib",
+      "sha256": "b51a0f5f2ad1ec9c7d5111093a8219cdf87c50939fb03cb57665cb2503f4d58c",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/mpnet/24ee791441dace06186aa71d7ee6538b3aebfdab5438478cc96251992374254c.joblib",
+      "sha256": "6519345f67043c74bb4e98dea78f9eb3c128d54a31a74cb142be06a2f908d655",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/mpnet/fff4069c53bc28c484f8ed4f6a4d7a98ea9701a2f8814181f9e76767ce5763f6.joblib",
+      "sha256": "30628c9c38cadc7d8324590b6ed264d4ca7ec9528dc6370051b0349af02cfd41",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/mpnet/85b1b95d82770c03624450d0718ee64dcf55767d2d5a7ea916b776fe4d337e53.joblib",
+      "sha256": "3b20a216180e23bb3501a56a2391a5872f7dbedb30180c794f7cfe90267fbba0",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/mpnet/8c879e6ca54f31cdada9ae61bc836ec804e4134eaa3439c251288413fe50181b.joblib",
+      "sha256": "0a1396750b2e4ecaf7e5c19f2cff3ec70315e4918967ffc4d2dc8138cf58125e",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/mpnet/dd756a14f647409a8d5ff5dd241995d121f04a9c60da9096d272fd01dfa892da.joblib",
+      "sha256": "b131fb141d743d41dc79d73f573ad6bdb71522e63ed4815dc9a957d330bff9c6",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/mpnet/fcd7ff723c5d3d016bff28ddffddab028f7f30d1d4a6c55517d2da70511b7da4.joblib",
+      "sha256": "7a30a3263b54d2d8139bd3eeae7a02b6edc6ed93b9967a267711871554217fc4",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/mpnet/acd6764391ead040a3dd431b030a50e2a88b7926febcee2af3c44f7b876589f6.joblib",
+      "sha256": "2f462977e34ae0b3f6585da541860e7dad2a16457405345fd3e4e2eca53a67d4",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/mpnet/5194ebd43e3c071526e9c3dd7c2a07fbf2bc6defd1704bb4e94868c9e0df4c2c.joblib",
+      "sha256": "5d1c07a55ab37d4f1096c399b85c4454d706f27035b5927b6c763f45db863162",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/mpnet/b1fd05f132fae217e565320523be2910ceec5ea8650615d6fa5ee7b217cbe377.joblib",
+      "sha256": "ba95a9ed9de9fbb5e7f5c577f477c04761e457415f10b0db7fead396793777d9",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/mpnet/7def181a89120107674cb60ec7631b9465641656b835b22d24a5729faeae6bb9.joblib",
+      "sha256": "ef775b2b690a9c841cf4d20bb1030e80dcc3e92edb28bc21fc67b5895bd1c101",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/mpnet/2943aac5f4ba319ef7b72ee473ff1e4db6368715eb31c2f5e0af3d97884a923e.joblib",
+      "sha256": "7be25ddab79e12bae3951bcbb82fbbcd54d4681ff22f880a6194c89fe364dc34",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/mpnet/8a99bfb7c11a5af8db658fb79e97f578eaf92da4c3b8e9cb1ef9dbf0b77c0306.joblib",
+      "sha256": "30140927455e19743a7c872c539e404befd9e66b0dd524365f7f5b1161e139da",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/mpnet/542ae7e8ab46b3b130b557d16c7fe546b0bcb8e926d28328842631ccd74cd326.joblib",
+      "sha256": "3b0c3d8c1a9a573af25c7735b8c91b94d4c46541436cb2c200c39ee5ffe1670d",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/mpnet/8c3176d166f8c73c77873bbe2ef4cdd66dacbcbec901959991c636d5378d34ed.joblib",
+      "sha256": "22690cffaa4c482bdf104e6795762e3fe752d369134dbc1373af273448ee7d6f",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/mpnet/d43ef5155b4ab52b1df2ad758719e38297bd612c28d3063ea06553540589937e.joblib",
+      "sha256": "15d297937eb77f9f57f696ce21a637f1b61724bdb284b10f538dd3b2623b976f",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/mpnet/2442ace0ed044cc8af09f44f727dfd938780c7e76d41b6e7015f9a939c3f4d33.joblib",
+      "sha256": "77569a1287c1f8bcbe4c6990c4a0a4606e0fb32ae5d17ff809e6fe702a0ca4da",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262133,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/luar/26acbfb5e4a969d7f8345fc853952073e024ed27ce552232d809de83c9ae89b7.joblib",
+      "sha256": "9de9c7911783dff7a3aa4f94b3da49262fe00fc308997cdb1b03ba4a478bce0f",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261126,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/luar/1042aa1662088842cea72c941d991b60e3bffec69f644590af1db34389b67fdb.joblib",
+      "sha256": "1aa33ac7bb11635f5fd8572fb7969a1ec576c9c689ecadfb344d60ec933cd6f7",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/luar/fc1dc190f34986f545606c9d845199cb38fa69816120fc93c7a3d15df0789615.joblib",
+      "sha256": "102918f1ac58fae6964f52a98e22ee03f181ec263ff7ada5bd34c8873aecfa8d",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/luar/492322acaeeccc4e8871d30b21472ff6c16902a05311a75e8b94ea1dba0b9914.joblib",
+      "sha256": "2d0051ed6271abb0b22a073971b28aa88cf4d2d686111b572a0467af42948bb1",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/luar/57e6a54c535d909a9789688cca8f4e98bef2ca7136eefeb59dad2c4658f8d66a.joblib",
+      "sha256": "cffa8cf18fef43d4c22b7d4ded9aa92b70b72775e4bbead6996917b797e4ef62",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/luar/c0946d544e72d0e22e1631e09728ba4236a29fc6bf19aebd68d020fb3559b0dc.joblib",
+      "sha256": "83e61f1620eb3f457d99ee15e26f27c1e1b15276361faa86e92c5ff8f3482b0f",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/luar/a5714fe7a51d19d315555ff78bf7f8dec9c046d2f5ccd09d2f80926daeb2d20e.joblib",
+      "sha256": "c7bc8d4e519b6292584ae7d2ee0cc4aa98ce0905bcda960b42815c0ade75be41",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/luar/3720b7f8374a9682a67987f25dbda35980a8e7b63d575ddf80df7076f736a4e8.joblib",
+      "sha256": "8e17fe2956a5644104f14d9ccb2d09ddd65242f11ecb5913efea88b2c5fa56e5",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/luar/2e47b36fcee8313fcdd5c82f2b5f462271aa2ce4cae3f2f2ffce1f94d04dfc07.joblib",
+      "sha256": "9c76b636bfb88822a340326c585fed0c040d1d59e9e7c1d888a23b8528e08cf6",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/luar/6ab7550e2d42504c65ddb9235b48779bdec2ca74b09ef2b0890305cb078f080b.joblib",
+      "sha256": "c0dc7caf88f904e50c5c11d3964739ba7fd7866fa2c1107f572cdc30ea4a8870",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/luar/d015f4ebb67f959195133745169b455e986656a97f9a9013eb24d71e465bcd9b.joblib",
+      "sha256": "0fd26029011bc4b4b6b27ee340d09b63e8f2c3f6e6c914820e83696abcf5d469",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/luar/e5ccdd10e24453139f5abbee44d8976d1faeb1c3def6b0a13965c86be15ddd03.joblib",
+      "sha256": "395d95f782cfdb4bd934d980dc3b81a926cebc48f89e89f27fbb0b2ce2d805c2",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/luar/3b33d8765d8967766b953d55513ebfd8c923f79cf62b6df4454d2ebfb4d09bdb.joblib",
+      "sha256": "134370ba03a4648d56e345405168a2a02f5a383332f767aede45ab886738d7f9",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/luar/ef6bcc95434a52d9dfa14b622d5f784ff17fb66b8f25911b3c6616b76d4bebb6.joblib",
+      "sha256": "37badf806bd5168df5c7ee9062eac9a15f21dbe1cd6e69cd065c2bb0746128d0",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/luar/a1fbe150545b9c52476b0fd80181ad28929b9f48a48273f1d4b3d90a5d8346db.joblib",
+      "sha256": "80a9d27998064472f7544510cf4153807bf373b684bfd2058e2d77ae5a68e0d8",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/luar/263c488961250c45703ba41be417b18231fd6c0014825731e3c005d156c9c82e.joblib",
+      "sha256": "6dfd23428fb7f9937fbe9435295939e71dcfa3ebbf302bb534f379c15899bd73",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/luar/61fb42c8d2923f6e440ee182103935ebd9a37a2ec9b7b63702b5e13f3f3bf39c.joblib",
+      "sha256": "34509d2d4b1cadb6cbfcd1f2affd196ba29eb386fc3882de15276f16e86206b2",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/luar/07985496b1f095db508ad0f3de5c703b563a8e0e153d66259078182d0ef28285.joblib",
+      "sha256": "022b511a5b5b60975e79dbdbfc29c1fda8a8ae1f086cf43583ecd0c6e2b82437",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/luar/3c0333905d2993891c425f84b0ac357055a58e34eb653c48cbc1acc5ccc68569.joblib",
+      "sha256": "45938ee09f0819423e28f597e542b69727b171216674d875d49a88f12eb73d8e",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/luar/1399d6e034f78d05080304d799f7deb73ecb7c70e5bb71b31183480e8d570a11.joblib",
+      "sha256": "dc51f88b14939d7ee3536604846cad386af5981810479bc27e6f4d515c546170",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262133,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/tfidf/4c84608d550facbd0f65399d875ad0b9da079ae042f2cda79044c7a1b84179d7.joblib",
+      "sha256": "d2f8505bd8a88a74f08f1c2c6492e17a61638a2145faf9471c9d867690cee32b",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261126,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/tfidf/d7198c6c84adce4e09a36b765c08b23c062269ee619869d8ea38b482689769b6.joblib",
+      "sha256": "a719d5f1d22593df90d20f2fa082b39b1ca2062b54f782a5afa40d14d775c088",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/tfidf/1508d6f95584d310bf5315ca34e4eadf9ec7154a2620c8a0112a28961256ce94.joblib",
+      "sha256": "53b2095608ed99b24e9690587499ec067f895d079b4638f0dbb5aa350828849b",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/tfidf/4f0895b5c63b1dbdd5f5e0105200ee9bc8dea65ffd574a0f3f15cf6adf7f18c8.joblib",
+      "sha256": "b55a4965f3505d8cf70bd9781a3fdb044b55a60b5f4ed51dc78f5fcb0736fc18",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/tfidf/2c1f770723b2708436a475e05a7ba7fa1fa544df80268d17622216c47bc88400.joblib",
+      "sha256": "26fe9e694a9bed34e162d2fdb477ea2158e3517975280e419f7c1115bb3ec0b6",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/tfidf/42a9be5b81ef0a86fbbb9a75534f47e288c974ebea099851393cca3e52e3ed06.joblib",
+      "sha256": "d9689918bbe301b6bdcf5ac2e4d9ddbc55dff7797bf2ba178e3bad6b6c59ced5",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/tfidf/1b54b78175ffc28e924571935cac6d76e4d946da8d8604309aac13b5ff8cc0c1.joblib",
+      "sha256": "cf510a6bcee025bba93d987afff27bf9b7cb2eabc86f1e64fda3423e426cff9d",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/tfidf/b5a9326ac36c6f33411271634930cd8cb67efe54e095eef51e2b24a5c06de569.joblib",
+      "sha256": "596d68c30290c8da2767eb984886d6c84d561666513367129de00d183a0105e6",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/tfidf/1244f432b6ccec2043a61d4d6e5ebaaf51237721e4e8096ecbed74b20ddd2570.joblib",
+      "sha256": "f00e6be60f5fb611ace65a64b7398c9ac4235883868b198c9e5e52bad585afe2",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/tfidf/9f0cef09cc3835b73e74f3deae87e0c69c7728cf6f23c4e29a9397cbdb166027.joblib",
+      "sha256": "69da845d4e6bd28003fab70ab5e7516c1cb9f273160600c4822f58d3e90109c7",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/tfidf/5dc4a73bda1defe6cf50e7b7d1462061e3c91812eb920b4ed86234b0726bae4e.joblib",
+      "sha256": "20f9ddb0d5d8ff6eb3c4c1110ced58a458a1dec5eefd7a992bb9d5f0761f0d48",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/tfidf/e44db0f091ad5dcc30b6d4f6d531c2ccf74728e09a87cb4380e75c80518fd51f.joblib",
+      "sha256": "47139d7cbcd1d8a86ff615f0f37607fa71d9a7606b322d28d447ca9dff790e65",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/tfidf/14e40bf667b0f23919a285dfdbdcd00fe728cb72c94ca0ce52eb4cdf94992b60.joblib",
+      "sha256": "6f99594d51eefe3746f10b32253aaf07bef9b0ddb1ea30badb360ad1b0c0082d",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/tfidf/ceebabceb1696ce1ebb8416a13e39b41455fffcf959552886c98123032d783a2.joblib",
+      "sha256": "f353fe0939f26a0ef4e8e137fa04d551a775a83c9333c427c3a2dfcb128b5646",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/tfidf/814e48380350a1b59e355fbbf83ed1e0975a4f68f67b93ee7dc1fa77cbf943ea.joblib",
+      "sha256": "483de207eb84b33d45742227bdc8fd03a82c2f591fe9e60dad3f89707b1f4b3c",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/tfidf/7e984e8455dbdbbc883ee61e8962b6f8a2a012a4b8ed6668b718919a7e954dfe.joblib",
+      "sha256": "94c0080f3a8b3cd098c510fbaee3854f09bcbe6a2f4cc5250b1e075d82da713e",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/tfidf/e3bbbfd99123474db337019b2207172c1c83b494942c4c1becd890e5c299379c.joblib",
+      "sha256": "4b7c79161a5f8c765de326e6c6256acb3c56f9ba5903cf4a96e3fa6aba5c9a12",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/tfidf/729eb3f25b66541c6541d21fd43a58a639ac37366a6caaeced42a338f6f79feb.joblib",
+      "sha256": "bcedf991c5124da21ed0231b95e7775f259222168e4b0d0fd769d398c0c35412",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/tfidf/7ebd0de4e8362e84cf5a90e62c16821037bc1147e7b9d5d1d0b6a1c70eb211f7.joblib",
+      "sha256": "366321a7a4b53e4ece07dce3aa3d013f69fc127c8dce0a3b93ef3ba748e95ae1",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R1-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R1-128/tfidf/ff82da39b558199cc20bebb7fd43ac7e852bb94f0e009db915161c59ae330f8f.joblib",
+      "sha256": "59f33649739afb3b9dfdaf37da94e52bbd98378fa2765092f414ffae6c39cc94",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262133,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/mpnet/e8deea920414260ad35075327014fa183eef896343a4bd1ac06e63b22cbb50ad.joblib",
+      "sha256": "69378a9488e579d638337635f424facf789d157a6eda6d1b0f99453305428e34",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261126,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/mpnet/fafc09d0b2540c3b1f6ad7e712a5481651bcce4ff4d98cf4d5f9c263cc8d617f.joblib",
+      "sha256": "b923b407ba20a0993513403fd6337151394e2e9c440b199032d232ccabc95a89",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/mpnet/306dba8b8b6533f13fe4e29f89548d584294f612f4c4240cea6fb43b8b9dedb9.joblib",
+      "sha256": "45500927a18f60d980c70b08ea7ce365b19656372f491ab5f841748f12a438d9",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/mpnet/2d08b0e0e28c9eebdc92ad67a55dc849414e1728d925f03d0e844ba5ae1ed642.joblib",
+      "sha256": "9087a27030683a6942e4d8485a34a1ddb51ebe44c27a242492bdfce6ca5d7165",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/mpnet/2e9698d256f1effc0d13195265030564af248b8a0df75ed227f3d4f09bcd44e0.joblib",
+      "sha256": "40116d4294e2d98a3e65ea653fc98189b04f18f126d0df11d08e449aae3fb035",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/mpnet/3ac5b559b68693caeb0e423dbc9a436ef70fbdb66d9ce4c8144acdf027e1be5d.joblib",
+      "sha256": "143bd76bf8be7bb2c2d1b4543a1e5e5c52439a8a16bb74eefcecd5ebed16f51f",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/mpnet/7172c1664c0b72db45048eff05e6e25f80bc44addbb6e42a6c6009b81a797ef6.joblib",
+      "sha256": "6611d314321cdb1ff186a93aa2d501687e423753947212ecca556407b291720a",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/mpnet/e856b4554b9ae4b2a9072d91d9a5e78fc3ca2a82fd9e550cfca243d95ef23bc3.joblib",
+      "sha256": "3f79c915dc45d47011dff91cb0e814621136dd36fd1910c0645d18b9073397a9",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/mpnet/b5fdf1b962d5c5db104639666a12d5c295a1bb474025edd60636970dd0b1c1a0.joblib",
+      "sha256": "305d91f007edb6f12396ae7d92f750f0e09e7a94c098b32c67ffa339746976b7",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/mpnet/cab546fd42c6317b1e1e26b86efaeb905bbb53d830670c1ae69f3b07d2f5a7a8.joblib",
+      "sha256": "8d09e52faef497f76774e221089936d040940738e5f9f013268af8bcf322f011",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/mpnet/5a60d476505633e6815ca042d501c18edb8f0aa5a92406d142feec0ef4b25f9c.joblib",
+      "sha256": "f3cf6a40bb44206e25a8b429c64cfe581827289184058ef33cbb6a55bf10f6c2",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/mpnet/ba6951b43752ace494e59785bf9044c21a6a1058f181a7960a034fc6e70ec5df.joblib",
+      "sha256": "5fc5d6723e0060ea4396565540fe4a8f6c573f34e9f2d8666cfc58d77cdcfb5a",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/mpnet/c464183e8ae5f9f2b2aa4345ccf323b57c0b8061b15eb533f68bcb263349317a.joblib",
+      "sha256": "16f7b1f1763ba2054c2257f569d11e289bee20a01879bf843bec214f0560a933",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/mpnet/73a62c822033343737026b1e3023756d9fe3d239bcf37fdaa0f0bc44448e7df2.joblib",
+      "sha256": "c78e4df7c64f4a46835ec9f5dc86b21aa05690279e39f617bf56945933d253f6",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/mpnet/38b6d72fa48e8ec4db11f9600a61aafd87d792d1553136f4c5ddeea688ffe9c4.joblib",
+      "sha256": "c1d7e6da2ff4272a59d680c0fef62864a1d5d15b84c0464dfef560b1f9f144cb",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/mpnet/7a0d0ebbe95d93df7d55fe241671a7e6a511772a7aa2aa88af5ed50b8266a2d7.joblib",
+      "sha256": "7c328633c96c77f8c0e916eedbd5b1e77ddfbdc3e8d6428eb8cc08666c65dd8d",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/mpnet/0b320718a423506041db0986f1c134aa436aaa27c1d51033709f21b4dbf77f0d.joblib",
+      "sha256": "910740168685ea9889f125407fd32f5a4e2b04166c4afea12d2cfc7dd72cb328",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/mpnet/3b31b3331a3410d7dd1fb450a6ec235ec478c180f24534965c4beb404668aa05.joblib",
+      "sha256": "344c3138addb6b91ed85ed953a8258efdefef37f021fbaa9c17bc49e00d72be2",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/mpnet/561aa223e24df73d6b0eef9eef0d5a928ad3fb9bd05f77a0292356a9339d4af3.joblib",
+      "sha256": "c7a4e676452bc3f80d26c28adc6f6b90c71cfc1185055d5a7ea92b7ddfc23203",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/mpnet/2f854a7ec733fa2996f0772c540cf03c4fb80b6e9acb4449f64029a51f984b9d.joblib",
+      "sha256": "c79223841b89b1fefea4c6fc9abc2cc6bf35d13cb5d8994430f908a3a24939c9",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262133,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/luar/a441a58204caf272ed40827296c5418e599f312b6222bac6413bceab9f5fb59d.joblib",
+      "sha256": "1a5e30e7f5da49835c5ac9e695879ed57d318391eff4d8352218729b9b3d41dc",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261126,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/luar/c7de43408a3579b97bd69dbb34dd7e39df7dbc4a056cbf07610fab49196596fa.joblib",
+      "sha256": "a4c982bcbabfa26cc30df5c478726ee4514434066e6d179916784b901032292e",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/luar/5eff16d9da01c51011481fa497f148759cc85ff54da02332e375d68c220d6ccc.joblib",
+      "sha256": "14d3a423cc7842ae95497b1b6da3a65e86bc04bdd5030125d3570f06644748c4",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/luar/64134782dfbf07995a294c5ab5bd172fe706016182e92d2487f75bb738300880.joblib",
+      "sha256": "788894c8d1f6ae7431af06a1b73bd9e17266f060a6592f27a4e5ba8211fb9f18",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/luar/a9ce8e7123a75ec525f34bbc7437c7ee4695ed86cf77714d863f2d7fd46e5a2d.joblib",
+      "sha256": "40883b6b8979d155c08229ec2315a8cc6538ea4d92098d9f84dee4f40ae945de",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/luar/bd4e0a7ba73b7eed82216f9b1bb7f37b04a991e364f4ed6e6441802354b49cf7.joblib",
+      "sha256": "24521315e8d7d50b21d5f669782cce7edf3919cd370a80a0ff310d21733df4c2",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/luar/cef7875cb3ef41c9030dd1889a80734280eae6015271e5fb1d8ff2a7959ca0ca.joblib",
+      "sha256": "9a4603b36d55367ad78d6458edb85b3bab6b87402a1c8ec73eb2b4f2a6d3dfb3",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/luar/faa0ae2b32615bfff13605fef8189143e562989fdea09796e15bfffe263f2485.joblib",
+      "sha256": "4d13fc74440fffbc509c8a8bb8de9435a9c212cea32486c542ff180cbbaccf8f",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/luar/85f45ff6402ea7bf5d769adb2f462dfe2e591616df26c938edd93d6b4d88a5dd.joblib",
+      "sha256": "a2db48ce0c6b60b25690d12ed0b8bc79edaded55e205315999b1568338596234",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/luar/4ca579bf41f1fbee001239fe078704e83bee48dafea96ce6dea6a96af063cb65.joblib",
+      "sha256": "d7f26f2c21287722a84cb41296bbe032e3c1dd9f538cdbbc6cd5a8e407de07c7",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/luar/16ce964c7555cabdd76316e01de0da68b5b43e08965ce1796c6f05307d65d8c2.joblib",
+      "sha256": "80414ae7132d133c748676120d48e5455134df8638ef476ceeb851eda6d99512",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/luar/bc9152b85673fcb4c734c3fc50dbb09512d0fc8f1aa5ee1f649680d7f61ba5d6.joblib",
+      "sha256": "425008fac0daa5c8f1784fe0ccc32ce2b611edb50aae8a38ade5ce726d1900b1",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/luar/c7d67c3e5e48b72c2306326d204d775636c92e2b9de023866b433ed6b3dded80.joblib",
+      "sha256": "985be4283d6b6d880deb34799c1f7f1dd4d09f208b5a6fa9b7f4e224946c5b79",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/luar/b2111d07e45af00e17a30971be20190bb9a22ff43bdea26afbe9f82b9e99d9c2.joblib",
+      "sha256": "5d5a37d4bdf4e703d3b03ddae037576820c3b1e3caacc2ecf85eaeb2c1a6417e",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/luar/9f27430def9ad1a12a1ffbc0654906af206b761864e0f7084c3179d77c727a6c.joblib",
+      "sha256": "75b691c5449d206b8bfe5be0ceffb4f3f4ed92a707d89e07d307805b5afb2236",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/luar/b016c55b6061b3c4c6f198a6cb5c7fcb5cd0ead3801a09cb872eb98bded8866f.joblib",
+      "sha256": "28af2cc71815cc9f2a7fb638537dcf3f76f51ba0ab445e2fc17880a3c1755033",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/luar/0a397d7a0de1ea24cf4567d59d489b0727efa26a346e23adb9c10b67f0b97c78.joblib",
+      "sha256": "25d24c18e3a7c7411c16ff64b5d691938a30f16adea68d8aa66361c403b03811",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/luar/b7a8d293c690cb563f65e49eb8c052b263d9c816576aa952998bcae4bac7e3b2.joblib",
+      "sha256": "d21d7823cbb4bbae6e3901cfbc75721203a8e48824140dfe9ce6ed838ae06084",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/luar/e5aebf702b938fb12ea3293a90419e8883b6bbd7bee7848de222758540df1167.joblib",
+      "sha256": "c1b8012e1ce2c29d027bc60df3b77880db3f61421dddf511540be2b7d161ada0",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/luar/c1572a360dfdee0a45643016b80ff7daa920f11294ff8561b71c9c790b47f2a6.joblib",
+      "sha256": "e7138010aaeeef1583940b9551ecc5dc9cd6f93283f3e88476f7dcd2b998e883",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262133,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/tfidf/a04daaf5b821e875d4890f814c199777e02264d9dd54a341332194aecdcd7cfd.joblib",
+      "sha256": "bc8ec18bb03ef286baae82067442633e479f80696c5b288b89b2a70325a205f8",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261126,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/tfidf/bc81914c3e063455f2315abe946c99b16eab1143f5bd851ca03549c065db3777.joblib",
+      "sha256": "f7ae77e7008725a164f0064499aff53c2979cd41b188647805a22c3e29301df5",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/tfidf/5ed2b42ea7e544e948590adc4e30ae62922266602e9e89f5f450c1f2f8531f7d.joblib",
+      "sha256": "a007ac7e3768e826e323126bdec7786e5157a668156d52faf2c120fa806504cd",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/tfidf/22ea7c318ad2c5a0b9476a9fcf60268de558140437796119b16cc15e2fcda491.joblib",
+      "sha256": "a05a2d32fb8c6d0baf7137277fd9a27cd08468e1472996baa43597e56b8b23de",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/tfidf/b06103f1a93a3eb31cb08d35f9c0799be6b6d3b7771b7a6551e5287dfde52231.joblib",
+      "sha256": "5ed961cdd8bb814f596e784ec9c3787b34106a4c2e9e8f6667202f4e3cc8f804",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/tfidf/d586a2509c26744a4d3aa796038623b5234dc5482c571c240aaca644b8f839f3.joblib",
+      "sha256": "b43d57d42710fcf39ebf478628c97050d57e5092c370620b3c4fbab7eff61480",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/tfidf/6cc5bba730b8d09a3de3e5ad4c595ea2e90b7ba7b4f8ff3a5af77610cdb755c2.joblib",
+      "sha256": "0a3edd4acaacc894768f9e327f133b99df6753e9a4269bf9cee21b295b68f50a",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/tfidf/34160fc33c0463ab7563be066f5713053ebe20341dce8ecc00484880c27c32b4.joblib",
+      "sha256": "5812cb4cbd248fd1522b89e1c911f1adf414ce83fd473d17ee68a4ada2aa8530",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/tfidf/dfcbd48d7ab809bdb1f081a899143dd2841f62c909f5a91d3c29f77b0f339211.joblib",
+      "sha256": "2813ff9872f325ee89e42505dd966cc42dbb78e8ba5a1691102205ab4c330dad",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/tfidf/ba0025790f1b094dab64bf5dbe719004bef545096178998a169ceab63b4e65c5.joblib",
+      "sha256": "3dbc06d753f1d77d628e54cf0ef817265a976b3c8f65c955121e64a6634288ab",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/tfidf/e8cf9657fc62b460d8da8d74ddd3434f9a8306d281de7c2c58d034ce88b53c82.joblib",
+      "sha256": "4f6d379a894fb4533ee1e9ea1ee6aeb7a0e2a86a4a03534f2b9437b69df5bbac",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/tfidf/d4a257cea8b0e362c037ebeeddf09d7a21930529c83adb2b5957e835b777961e.joblib",
+      "sha256": "8c58c0f45c8e7b517f92a4177cd190ad6230637cafca8591a31ec6ed981edaee",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/tfidf/aa34bd036d50e1908a673dcb54cfb6898b1413b51c6ebfaee93460bd292f5c19.joblib",
+      "sha256": "a18a7e8af98784cee63db7041148f820031315c1678c81be4143898c720118a7",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/tfidf/2d0d0b4630cdabb819547ee9e92b9e520c4d1c1bfb858dc0fff5d4daca3307e8.joblib",
+      "sha256": "84e24d8aab9a4f1c853722f22e9cc708ca3dde93a3ed75856e2717ba12ccb5f1",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/tfidf/3dfc17ed2445d30440b56b4bd09f27359ebcabac86ab36d020e8910664f5b1b9.joblib",
+      "sha256": "4177fce3a67fd7e1423d88958bd976fcf2f150fb871bdc156050cf88b1061b82",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/tfidf/662f2db9bfc7b8e86e57de60fce207c8050a878e14145a4e0e345903daf8874e.joblib",
+      "sha256": "9475e0acbe0b8f72546a913dc0559e6178146f47c3a77da52b2507fbb06dcba9",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/tfidf/4e60e0dc569f194dbcc0788abd445b82dbd442d28f367a9ad085f052082216c7.joblib",
+      "sha256": "12eaa482cd90e94faa77a1eb21c851de93efaff209f34be7971b35f08bc67529",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/tfidf/ee51a0550abfc3edac4e2d3d0d6256b0ac563669f53ee78badaa682eb9d5fa8d.joblib",
+      "sha256": "12dce00590ae1fbc3b3196eeca95ae8ec01a0a78d1eac8a0c9d40fd5564d4020",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/tfidf/d32fb1ef90a7348416d99487c7417e6b74c89b6cbfc7129ca57890d322df1d21.joblib",
+      "sha256": "9a9e0501b07b85b2647f22fa0403ad443b051cd8b4f11089b66496a0dbc5af82",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-32/tfidf/a157e2bb36c14ab80bb80a33fdaa678ae199aa6f45090793998ffe03d9435cfc.joblib",
+      "sha256": "6c1eae5545763d4a63416862552a93c368439ef55ae5d569c5c26dad50af8912",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262133,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/mpnet/9866643b320b0d0153bccaa6c4149cae75ffbf68b142e8c270a8d1f6123e6e80.joblib",
+      "sha256": "a9127cd3e80b064de7f66639ea4a64f570baea27f63a82dcaeefc9d989cf780c",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261126,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/mpnet/92f6f9c435b575d022588d23994f018eed776a51d2509355a96f4dc8cbdf19c2.joblib",
+      "sha256": "98f5867005167e894dae9d9e733262da218b608785f52c9d046ffac4e1cf4b6d",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/mpnet/381e967e3a2e29782171e1b9622432159b99e017600187e5a5f1bef0a18f214c.joblib",
+      "sha256": "e55b83b96518bd6e131668f167c2bb3e6239e7a51a4ca0b1818b3c1086c434c1",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/mpnet/2efb2c7437fb1b96e5e003cff8dd1b69dbe3cade6eb8395fb33ef720f63ffaa6.joblib",
+      "sha256": "c6cd2166f2f7761c175dc7f1deaee3da494cc9b4a99faadb90ab4b3a4b9033ee",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/mpnet/12d3d3f8eb9c1351646db292442ae928bf6a15e9810a2e212ddd0c2b8aefcd34.joblib",
+      "sha256": "57df85673befa3cf748ba85bc8cd4569e1e905aede540e206cbacdea6feed7a9",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/mpnet/093ccc2a2c0fc5247fa1b3aabe7f40ace57ab315d67311e65a92488147814d32.joblib",
+      "sha256": "7d6b564f9fbb89ba069dc5bd0d74ba4c1e68399276ee6af2c02423442c34a027",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/mpnet/7a5586d6b8eb08828366a732ea20e96a97c0cd9d0c02853a4865ad69405968ea.joblib",
+      "sha256": "ca1c58031a38301cbff8d937691fd2b402eea665b724ee36efa58c97d9cbfcfe",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/mpnet/a49bd60eccf3cd8feed6ed49ebb9ed86214e246a643fb578b19ec27641672eb6.joblib",
+      "sha256": "898fd1de8d2ccec4c69c7d4581d92ace060c832591077a1194fecf5ca6d2bdc9",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/mpnet/8ebb05a00f98e02a24fb52207904b864e756211b7d28ae698a6037b78bf48095.joblib",
+      "sha256": "d1b7b70c41c12c375052fc07f9b408908733bbf89b5d2beb9e830353ffa5a035",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/mpnet/316729a7e296b8ec3925d8dfb6f6b2782c5c47f8df85c4d7a306410a434eea84.joblib",
+      "sha256": "2eddb9c11571771b15d19ea6fb8d9a9c5ed09435d09ff73ae4e772452c317245",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/mpnet/5af36164aab09b68ed61f1a47b21a502227d9d7ddf5289b12c91b8c89d45ddd0.joblib",
+      "sha256": "acab73d5e82bcb091d596152acc79e927d1363196ff966de583f58febc83741a",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/mpnet/e99627252c57bed47128b05ca31de1cab99ba66a33fe6d97a1240b9c710a1dfe.joblib",
+      "sha256": "a4669ab42e4ab854f45b8005746b00d457ee457d9424a7d42f9164a86db7b4fd",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/mpnet/6737a5d4f91b1dbcc668b1b8b2be9b286fe0dfd35cdfc85a39bdc630bef448dd.joblib",
+      "sha256": "2803d9597339054f66cb5795fec330fbb43244570aeab3fce85ce54fc98e1ed7",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/mpnet/d275b5f0aa378273a1b867a5e8ecfb0343fa8916777b73ade24bd4c0e999d3b3.joblib",
+      "sha256": "d46de848c6c78faa85f018e0a7a174668e41641c8e1e83e5f65acead9277f2e1",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/mpnet/e860f3def213313dac59b20a25f11323645f6f5f0b4821094ed9aa0d13c525e5.joblib",
+      "sha256": "4907524a649d31a2dd1835d2cd1ceac7418f2d64b841e82958eb73f0bd96fa26",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/mpnet/7afa1f343d2e3e77be94cf28135de187a0b70768761c4202c48a86483ec85470.joblib",
+      "sha256": "b5f3aa37c6011454de82e3e5bba1cbf0a2dff30fb885750b3cbc0d3686430f75",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/mpnet/440044ac315fe923e466df6ffef3203f51cda5fcb6981d89261d3eab3f6ad4f0.joblib",
+      "sha256": "d6be9c63c12e288cd827736e36e5ebe7760861de16bbfa8cbaf3582ff47e0d99",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/mpnet/f281e053e2483fb100608bff8c910ae46bae36088f65d53c8e5a90779403f51d.joblib",
+      "sha256": "7c323a707f13056ea31cc48fe6903317f74b1f6e8ed51a7b07e79cb2977d369e",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/mpnet/ebd7a96687fe6c7569b54e4ed2fbdc68f9b32de38b2e2c5993266902ffeb73b2.joblib",
+      "sha256": "9ce6ef1601fff23c0c6923ef157ba06bcde24d12360ad26eff6b924cc8215992",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/mpnet/dd9d31da2c07df2cc2fe72ad6f27affabda6f8dd02e7e4e0c9e56068005879eb.joblib",
+      "sha256": "359dbbe05cc70a208018000a585841fc2bca179f8003ba8245acf0c6e76285ef",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262133,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/luar/28bcf494bc4dd7b38ea62b16077ce20526891cc56bca8089c24fbd74ecc7ae51.joblib",
+      "sha256": "c3db13b546516bc12d05ce98db5c43efebc52339d46d4d8d3ddf77cdd19491d2",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261126,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/luar/90bc06d3ecd7b9f3e9367d521b5935a3d1d40ad619f116f5818837e93d3f2c74.joblib",
+      "sha256": "2b75642b9ac4cfbe7144fe627002829faef54e83260fbe4376c972e9dd793c7a",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/luar/7722ad82731ae73c421b677e60c7e60660054ea23efb92939edd27995e09e92b.joblib",
+      "sha256": "5300bbffb93a16fb369904d3cb84c32549fd039f6d4099c79ea18785ad744c33",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/luar/5c83dfcbcb25203787339cbbb827932de3155b0c51b6b2474cc56821f690428e.joblib",
+      "sha256": "2e60b5d7dfa803c43118b435d4aebb0195f2f74dcd8aac6736b64ef47b99939e",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/luar/a8d506a1d50fe882661c0f5cf7763d89890b4abba350f7645575be31e3a483f9.joblib",
+      "sha256": "18677c66b4ec0b1faa2faa94b7563610e737dfeda9a232d8e4909f3cec877425",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/luar/9ff4886efed1acd68c20378faa1a8d7258864f168463626033e1ef924846f3d5.joblib",
+      "sha256": "ed365906813134041afa51a9884daad94fa7f523f93adc67605cf88e5927d428",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/luar/5003ca74834d35b28e5b05251ed127d5ca31a3f077d9d0df6ef8f85e90d0a669.joblib",
+      "sha256": "d5d162a1212559c5505f729a5d6eb5880695a5b3562da160653f3974efee972f",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/luar/826e7f024b92ca58d425623f6ea1df2b266ebf43467741c25dfb54584abd1ba0.joblib",
+      "sha256": "312c7b31093f403a49706342e8ce8a654d5bbf0b40c6f4545d49751cb827806c",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/luar/71a89b018580baff3dc5c8d0f51a8fede7b936d2b4e7fe91cc967eeda88efb19.joblib",
+      "sha256": "04b29c3b77d6218e4ebda74e081ba08a7dacdec42bf5b59c3c218e4ee313e0b0",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/luar/38a3e4a61c8c79ad1ddc4d03f7aa3e3d8f8aa1111e3d1c963c6eebafc37057ca.joblib",
+      "sha256": "80d9e31ae2b6cc782e535641d10110ed770d22cda1bb6df6e8c00c63049370da",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/luar/59c2f2d14520d7be8310b2ff107ba62ed00b04c881b822b6f879e88d8e58befd.joblib",
+      "sha256": "d21e1863ab651fb1bec62541e68979af739296c41e95eb291b500b2cc77cbecd",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/luar/c76e19f55638356dd762120bbd15929578450434814534a0b1d942711492f224.joblib",
+      "sha256": "a55d3dc950c84be9656ada3dd1bbaf7978f5044e8e63137a6fd304798712a29d",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/luar/c09487f3c19d512f9de2b0613377fa9191bfdfb3827cbd359f833cdbc283ca57.joblib",
+      "sha256": "44b0da6838b70b265db9703b70c0583bdd0dead08c039859503c03c678c92eb8",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/luar/2afde6f40f46b089314decb2efea61c404c11d02596d41b223122c92f32bd47d.joblib",
+      "sha256": "e763464e3cdbff08c3585613dcb6e9a0a5b937d95e68508ab9150de113617308",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/luar/fee102fc1adc2b444345a3868a9f87ee6e1dd82d51d7911dd96f078da798831e.joblib",
+      "sha256": "d9bac5f81441a54215f4e0bcff2f7781ccdf6c154f2e712087402740972ce8f2",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/luar/b1144f54edb989f8b43df1414dd2341562c3c1b34b7334c4ae4e8a8231de02df.joblib",
+      "sha256": "72c7296e4dbe1c1c0b3ca5e9f24d9802337f57f8636f04bd5fd06e98e0dc51aa",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/luar/134bcf520bd1e165844ec2ea807b99eab71bcbba9277b574323683568bf3eabb.joblib",
+      "sha256": "81da82e2ff905c75b96177685a53961a1222f73b22cb0d76ba53b77650844d68",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/luar/733fc1c37af92fb253923d1df6486c934d99d0b306e4d04cc31431aeb3806b8e.joblib",
+      "sha256": "d162ac87d755a9ab7264f4178c7b10c03b58af06eee3ba52f95bb234b8e23fc5",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/luar/b81d89dc7d137462347d2c354687507e2ac54e4c11b11b25b0d5d668915d359c.joblib",
+      "sha256": "15aa545ecb0a103ea0f2176d69aca784bdeebe265aad32a9b326295c87c5f982",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/luar/3221965f4ddf0a3ea11b684b1903542b9e9e78e581707eb2aaa85cadbd002db7.joblib",
+      "sha256": "71c721a5a71ce1c2cd3d3918657e8cfc89568c1eb886e83f69f3cfee36d3170a",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262133,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/tfidf/774d670e59b4808de6f83db0b83a14c70fd605f05261929cc86f85411e862aef.joblib",
+      "sha256": "f73c929a1fd401bb726b2f051319731552e488f524188fa1699e964210d9082b",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261126,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/tfidf/595f04b3e04bcad23011975d2af5f324095bc152a78a45932c1af09341202a99.joblib",
+      "sha256": "d6c221d25676e1290cb5eb9382c98c2959c09d55d1fcb6c6942dd0928659b2e7",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/tfidf/1d4f84f09897329907901dc29c6cb0b98e35be7031420350bcecb1e2203b18c5.joblib",
+      "sha256": "93ff34a9b0128fe68495e76742f5ad449ab9dc76afa3009c0e848a0f26cf116f",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/tfidf/746f44df0860cb12317b86fa5a1db593f1652c5c2ebe73c79567219eaf0b02d6.joblib",
+      "sha256": "4bbdd9faa3ee72d5d3790617af30b47626b7076ea93e34dc065119d5595c9426",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/tfidf/e8b4b03e24cffc5dd6b8a3e2db467bf1e05e631996d0919a87bc20accf94f2b7.joblib",
+      "sha256": "2d6d26a190a5e851560d047d4f49bfff3d87b2a62abb522f75d76e63b26ab6e2",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/tfidf/9e248bc36e1d692c7a8f56d66ebcd74de59658ff6a87e2ee041163b67c9269e6.joblib",
+      "sha256": "202644faedcfdc5518565383d2dbd1b92ab27e3b8a741a2c6dd47036b0f2c16b",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/tfidf/1211264e93f9d2557de2307cac1d51a2f96f1c137af81f59d8736f052ea2554d.joblib",
+      "sha256": "f5a935739ed7a471d3f9694da05a6edb99030b03470c1e225378626f9299d759",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/tfidf/e4e2d97d55d7093678bc81422c547a1494e15f6786bbb6f89ea09295e0844346.joblib",
+      "sha256": "85677b8e7a6859b3afa17f85dbef03e6d0096b0fb178e49c33f55c8fff4a3f8b",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/tfidf/7fb07188e9f3d4d6b8271fa12b6d6fc99b6add7e2f442a5c6540152aa8d64bd7.joblib",
+      "sha256": "f224ce5e3a5fa4b6adaa61cba83fceb53af812a76c9e3e6a9b81bdf6077def27",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/tfidf/bb68205d4d8691612c1fe281ad74354125e8f37deb355c925465c208f0ee2b52.joblib",
+      "sha256": "580ef17dd87721d6aa291ee8d7d92515311af75c78e510afe7266d4694b95d92",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/tfidf/4538c0924f1d35a7ed956a125fd5582ffc7841b815d90d7e9fd9445fcd294afd.joblib",
+      "sha256": "bbb969851abce83d0d6b6373207b4cdb6eee3ff58766f6acaa032767a93b7b71",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/tfidf/c589b5aa96d9f5c02d97f4e9c5200628438dd5537d4ef7fc6a8a0d4ec0c5883f.joblib",
+      "sha256": "749be6618d98db8b1e77faeedfe4a7e8902ef1b68c689590cd0e690e4f551857",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/tfidf/aa272c5352ca97090b03e648d1cf693d8223f7b7a35d01225f4b0769c6a04665.joblib",
+      "sha256": "56be4444f1c30dc452a3c0ea9af1600cb162d5bb8ad7c00d24c8dd2cd97ca8b8",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/tfidf/347e5762fcf28d66d71516607b932c87e9ec6c97be8db65f516a47a73e16115f.joblib",
+      "sha256": "f6844d8f813c9cf2490253d3fc9928432babe620767c50b5c2af66fe5fea5d86",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/tfidf/7d5ec85bf179517c74417201ae186f046b581146cad7dd35eb316984a1e5832e.joblib",
+      "sha256": "a2fb728420164750d5d668e7da114153dfa4d31cca28cee9c75899b9179f3cd2",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/tfidf/cc80f84edcbd33195b378e9ec95f8ce71f15383a95562dc369d6a7e27be2b9b9.joblib",
+      "sha256": "060549b0b97ed7d7f010072760ef2f695a172e2fe41768aaf7c36fb42dc27f0f",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/tfidf/dfda5ecd1e0e5637764d82241486fe42dd5b8f2d94a10b0234ea481e753ed3a5.joblib",
+      "sha256": "a557be0e5ef5f66a04d133293e43396c193b1f9ec9f7ab0e40de822f0bac1235",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/tfidf/36e28c34774b5c5093078f454f2e046f5863e728536e0062fd7e1527ef25c386.joblib",
+      "sha256": "25ca5dd38fc3dfbf90e39ca9381ab1019619dd5ec2061e48cae3eaa7a24b0030",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/tfidf/9874407d462281f00fe5b6edb1fdc045f2e2a05a08d79523b6474b4266df0bec.joblib",
+      "sha256": "c5810364dfb570abe3a581381eb4deca84f2adadec6dcf0f95fda62bfc6b0693",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R2-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R2-128/tfidf/03bc93c6e084c533d39d1a9241e4b972578e5cdeb8481e46c6ab09da21cd4b88.joblib",
+      "sha256": "27302c6ba5fab4541ffe7a73025394781716b8099320ad9bbe9fdc1abab5585c",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262133,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/mpnet/35dfa2c7e968a1fb9e5b18625a7db9a63f39bb8306692fbda75d8b164b796380.joblib",
+      "sha256": "fbb2ec4ae82cbe7d73615dd6eed5f0f0174bbc3da716fe56c985ec91d0634155",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261126,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/mpnet/1733c96f3dce0d37addbe09747b775f4c20062515bc6c98352b7386530970fab.joblib",
+      "sha256": "0ae48335874b3919d36faca6b0c7a1ec34df427f2b91b38fe1dde336aa91161b",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/mpnet/7199a3abcdad52c8ee17b11f3db1f743768d5fca83ba04530158f508644cf320.joblib",
+      "sha256": "9e69b785490763dc8d93f2e3b8fbd6f61d4e69e0543e002f33f24378b2005767",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/mpnet/6bc0c1b477d29f5c93b4bdac36d59c42183716ba41428d2b95d1d2ba9c637715.joblib",
+      "sha256": "74d39b033128c48f7149739ec97b62c1ae9d77db5d0db7272fccb78b980c033c",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/mpnet/3058a72a4d8112888a6ff588218ed00c448c2780f758a57a8c8cd7add30ad732.joblib",
+      "sha256": "cd7ea547ba1ded89363005dcdb85316f60d1ce58a1bfcaf9ecceb564b1e8f1c9",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/mpnet/0eca035c355797b123a1fa2bdb7d9e29daa26148ad2f1074ddd8ddc7523a5023.joblib",
+      "sha256": "e4c40ff3ff3e24d25153a3efdd5cd945d111eca1f06118746413ab9c8d7148a9",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/mpnet/a4f00ada49b6a7de3a6433989ef74f00e6fdb563895ae1dd85059decf2c7bf70.joblib",
+      "sha256": "f6cd9147912e291d668308c5a39af353430f69b0d7fd7d059ee19fbbbab847e3",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/mpnet/faf102fdf4fc7e96f60c76685cab8bd5dcce5f860d1c1a2115b45e4fbade1009.joblib",
+      "sha256": "58e7998243ef60d023d2f848d7c1a202ebe59bf0b82f0446d4862bad9f992244",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/mpnet/de6eb986b7fa6f60119f3e9e471e5adc420b813f3a0a30d52635139ae75e9ee2.joblib",
+      "sha256": "92d233018493dc09bb7afaaf356664df9532ab244d489adef649b59c3be36315",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/mpnet/191d3dc7fc3de88568114355259a6a9ec131c41f5796b9ccb258787c4c311ed4.joblib",
+      "sha256": "23b85aa0a91e40058ad9390c2299fc58a6e0f489896ae5527fe8c58fe41495ce",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/mpnet/2359960a181cc1b4ba9729d3eaf32c41cc7d41605077616f6ec775e34cc0a8e7.joblib",
+      "sha256": "b0178c7782406aad8428ba663639a326970b5b0ce9d1a2c604cdc397621aedb0",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/mpnet/fefedb07e198acb2fb17380fe531017bb56ee6b08346a1b196fbedaa3dbce70d.joblib",
+      "sha256": "ce80fdd9cd98c3ef6fdb2db2ef798adfe1943af48ed61892f7961295f4037922",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/mpnet/6dc13a01c9ab2201f4710d4b92cb3ebdfa10563044940d8c164dd33a8fe5bdab.joblib",
+      "sha256": "4a0be01888cac95449f4b9db999251945a56947184fb1a9186f8544afa351423",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/mpnet/4fdfef663f1ff0b8392efa3173aa0d3a30357a7b74c920d282e8933a55580434.joblib",
+      "sha256": "a359f7dd49a7a2c3a98ae95efca20e262a74bb3bd489bcf80820c2e0a3a227c8",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/mpnet/e6c6112b3163673834345acddfb08a5a3a5e86fbdf87d87ed6dd73f4157a6893.joblib",
+      "sha256": "8751690b6fd29f0f769b04734c8f6ce1ebc114ef0476b00d17edd27970690c48",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/mpnet/99e54c1873750c5c977fdf21f6545951880a1aa39c5c0a4169e0f4773c619175.joblib",
+      "sha256": "821ff3d975156b7b14a6148f7050fb15c96c965194c39c053a9ea2c0b858e40b",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/mpnet/b6ecd1a6ac43e831ff9b34dd9b3aa859f5fca6c1703035f7cedf0a9ff067de25.joblib",
+      "sha256": "e03bc1671ae266521a3d961e9109d7e93e7c326126a49071d12b413bb229ac2f",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/mpnet/ee9c3c3dcfd69bad1c5d179d6223b3e34329f82e69874d2cf71f2d404a947e42.joblib",
+      "sha256": "1505e5fbedeabc8d7709ea6e395f63f78a50dbf0fd2012cccb27e4cf942dde84",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/mpnet/3f5bf8a4c290840e3f64daea768623b37cbdc0a1e87ac349eda37ac6cc02310c.joblib",
+      "sha256": "476c00d35f35f7e6b2ce92986ecf22d024466074f629610e8e82162af1ac1282",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/mpnet/93fffe0d06dfcb79a87a6c13731dbf425385d162005b44b0e8b2d61a19c0ef5b.joblib",
+      "sha256": "9d9636f0df8c12742095d23cf1c1d08543899aa63a9b96b40573dfef558c15d7",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262133,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/luar/81ec259237e37aa44b5c3389ea05dce026960edf3d21e33e775084b93531b205.joblib",
+      "sha256": "5e5494940a0cdc3a5fdd8d1e6cb9ac29a7e38b4f2a99c5553a1873ad58f0cfea",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261126,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/luar/2d752b2ff0550e80f0babf494e67afd1b6a5768d8b69f436eac1f29f1b9686ea.joblib",
+      "sha256": "dd9901318bda917212ac33664e78a74db7276a04c26f47a790184755ff85e91e",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/luar/b79c7208fa40c5b91ff5f8176d5664512c779159bf61cb2c51b43bfb86ce0cf8.joblib",
+      "sha256": "62c034367ff81fced14f52bd79544b830e3a194c28a957a17d53d81161668155",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/luar/71889a994a97bb92ec4c0ae7fb9f16b65f1b05c5132990e299d4bdf1a483a301.joblib",
+      "sha256": "bdd29a84bf900094a9598d69fa6f8d62c0304d381bf299837449d2c7b68ee71e",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/luar/f37572134a19127ec844a5bb9ad1b1ad02dd4f6f9b34c0891ec46c7e994109de.joblib",
+      "sha256": "fb2fb80a04b2f982b1669680b3edfc03b2772a2dc302adc19fc23221eff2394f",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/luar/cb53a93dc4632c69faf4ea1a251d6e709b8da051ccbd64a093ef6fda3a1a5391.joblib",
+      "sha256": "79a07b7028dabb129e3e317616415da2777f84c53dc293ec1328c917f94b7e2a",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/luar/a15a941f27a7736eb53f7e6198ae34708dea0ae93f3c5aae48c6304a91676212.joblib",
+      "sha256": "5d880e8783bf109e2f8a3a9cead9c52d10f17d41cef213c7a9d51aeec672a19d",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/luar/4d061d986b0d8de0b6a479aa9626145f28811773e642cf80dac108db289ba868.joblib",
+      "sha256": "b8d0b32ebb40c8a3697f0b6b040a487bb714df160f436fb09ff8268f29383f78",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/luar/390447b035e15e4c910e179445654ba4cecf8989e9dc57bf91194d1eca09eda9.joblib",
+      "sha256": "c7f1bcb3c72f9ecc2d8971561b96bf25b9b71e9e3087c6dfa70d9b6970d0fc94",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/luar/b062c74805d25cb55a6c980a1dfcb3713697139b3ad5ced17d049a3ff40b3398.joblib",
+      "sha256": "1f801c0f1bc213b5c743b591ca9d18ade9058431d9e4ca93cb40b1fcab86600f",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/luar/f79c5bffe41cea55b9f78e5a8f0d8f7954f2abd265812c7cef2d9c2398ddb565.joblib",
+      "sha256": "70db2d974a91f4ecd05285df22d548023e8f047768c4e850b3aacac39c2a4220",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/luar/d2392f4b738dfdb0c8c5ffd896adf0d4ec81eef2636549d85debaeef7f6e5062.joblib",
+      "sha256": "8ad16faee27e9edec0a3adc574f264ec674e0aedb7e59f1a6ee85ddaf5d577a2",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/luar/434a374525993c809f9a1bb44585de733e67779bca0f5435c9b154aa06650c28.joblib",
+      "sha256": "5b71185bcf16d36357ef743c3c2cc33c8a0d4664fe7c57fd38633f7716dfbdcf",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/luar/2d747efd422db449718583ebfa1c0102cdf43239b21689dce1219877e4173862.joblib",
+      "sha256": "1fd65a865cf23d42299974f747fdba000802fcedc2a04df761fb3c39f8017760",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/luar/3de2d267614596a99a7271b06e5d045b03565ff985f6f877007633c474ac9728.joblib",
+      "sha256": "4e6727f1f407568001bb211fb0f47431f6253e17726d2d669b19f3ae929431af",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/luar/9f4b9f86836a321f33d455dfa76002e8aab236df43ca6930ba367e440b2d6610.joblib",
+      "sha256": "765672e016c4d1caa0215022fac2f2c5288df03c362526b026c0368a3d46c389",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/luar/c23ba638c17b06bf6bbf229b23400bb0b1ab39e82be07bee74985ce6667ad70d.joblib",
+      "sha256": "d38087de6aac65c021ffde7d1711cff7e2a49c4c8cff00ec7626ba02a8dfc037",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/luar/d62acdbcec40f849b3029c3fa37bc4630336afcd1146795c65bfbb13a8ffccd2.joblib",
+      "sha256": "63f773e0936957d10ab7745f210c66534eceae70e497c931c0a570a74f0583fa",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/luar/23bfee4c8b6d9bddc5f291ac6e54ab7f0713c220f0f82a384de8a3267126e661.joblib",
+      "sha256": "d1f599d585b3cbf7c7d3f2214bb937506a2241730aa451c49cd23d0a0f8033a4",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/luar/077fd9b09b5ae5c3950cd7d4b6135c06a404dea5179208df957a1a3c776b3afe.joblib",
+      "sha256": "1cc0b05660612a037fb73b6ff0d6bf2f95324c13aee3a0f580b68d3be37c1256",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262133,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/tfidf/4a4155a3c71c795461ca3d75cef304a1b775c5a1631bf1682d7586fc4a162260.joblib",
+      "sha256": "239550ef51ced03c2e39ba0cc9f9e59b8f2df5324f17883c81b62dc4521498df",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261126,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/tfidf/0e4f8f4c92a04a6a9e38acbc070d20dab55d80239ab45af7c28f01212989b272.joblib",
+      "sha256": "0a8609aefd64e68e4de4ab7fbe4c09da630d8be58560f07677b533d77069ad8d",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/tfidf/3b01059acd0fcaca7761199d5b9fc5811596fea466d52e13f99fdf5d4b3ed99a.joblib",
+      "sha256": "ac0f1a1df1e79417054cc478ae99b3159fa200746ecdd2d6ce7f0bdc49142d1a",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/tfidf/db747a068e37a39e997363273742a84b95c8496a5e64ad9ed9b0afcbaafb8774.joblib",
+      "sha256": "847356f62299e22f4141e50209a6169fb9e34fa89c53215cd0dec71d6f5aa702",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/tfidf/087e0387424436eff6e8b69a7a91d376fa15e64b40192da3c7a7b06fd8839e4a.joblib",
+      "sha256": "dd4039b1bb75aaa810752c808b572915f2b94937b57f3ab83fd983da184dd9bf",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/tfidf/da872f73f424cc9374285a1c3387d5b4ee768533394fbd139d96fd9a38d98834.joblib",
+      "sha256": "d1e0ef6ec203be661f29dd8697f5893bc2971ba15211015c05442bf9451209a0",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/tfidf/7d02709ad52f15b2d533fdba9d52c1f47f2e5fb140953af4baf5f16270bb175e.joblib",
+      "sha256": "10e1cd044141fd527c4c2cff8f0dfd618508d62132aedf52853782f5130004d3",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/tfidf/e5df67a940079d675d6dcd122653a0fb087da1383a12f15461c30e9c3110f13c.joblib",
+      "sha256": "8946e3879ac5d2b9352fad820ccf039fab420ec6d1412fe434e736b19833509e",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/tfidf/cb33507a5f7ef05065ec018d7208353c59d7be4eb9554151d556220f7c064f4b.joblib",
+      "sha256": "d3a020fb97c25f4a62c8c904c0b67163780b2c0f09f5bcb5b77771704c14da37",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/tfidf/0f0edb172759f15eeb0b27a00b1a0ae10adeec51bfffcd7aa279d451021480ad.joblib",
+      "sha256": "f3afbd7c9727f177e47c5b357f065ac0edae296fb9911bcc728cf44b662b9951",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/tfidf/d5c8393df80094a4923398a01e31ef8b182cd8ff57aab76c68b769728779b16e.joblib",
+      "sha256": "04f5fc62eb7fcff1a8f3223aee52e3e2e93476e9210dfd9ede6d4e0caee694a0",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/tfidf/53f73e0f70eab5f337a5db7606ddb0f86232f43aafed257ff3422fffd0dab91c.joblib",
+      "sha256": "d49d61fab32a98299010423727d9756395b5a4b4e578caec9ab88290a7da0652",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/tfidf/8a49c88fbc047b349c8478f9ef2433caec0d20636cd03b49b3e941c1a5500dc4.joblib",
+      "sha256": "ab7ae41de0df814ae51e4379905a914749454e0bf6ab62ef81e4b5b6c70b2847",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/tfidf/9ea2f9aa17af6bcef4c6ba279be96fd1083f6f4f9fd3021b934688ad6c15756b.joblib",
+      "sha256": "44475fee26f94c4fc8715727ef8db0d4f057194537150f091aaee399762eb911",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/tfidf/d5a658efc9958dc0a497935a8700949bb1322a132973c92cffd22468a64c994f.joblib",
+      "sha256": "1c21a23015c646d60e63352ee79bdb13acb62532b07e384d80c2105808f2b10a",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/tfidf/ce30183404415de3b315de52aefac4f9a24f87ec40ce42fc6cfd5f7845d20b35.joblib",
+      "sha256": "d0bb287a342404ed0d88ed6a727b8f162b0dcc4d97809bb1594f85a74be3be1f",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/tfidf/e05cdfd0d4d9460cb174b4e5e5d4ba235a868480b09292161b82b111d2bc9332.joblib",
+      "sha256": "0552ecfacfed4c07c6b7e712cf584f616c1b71551665bee31df4402e9045210d",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/tfidf/1e7253a99a09224f075d537d6b793c4cf52624e24be1508bd1ce2f3e57c7c52c.joblib",
+      "sha256": "f9e5b9f889826c159a9079b550dca38f8eb319c6756d50dd3865a840d0bc4dc7",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/tfidf/2e1a4b0bee7f1061a1555766dae701a584a4b2e40090fba4e3018738392e0abd.joblib",
+      "sha256": "332bb425acfe962b66d4621ad95608ca602c7731f4452dd335b1984dd7858059",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-32-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-32/tfidf/01a9e67b3033247ca02a2f46fb72f9ceafc192dbf8b1aeca8bc5e9d4fca750bb.joblib",
+      "sha256": "90ae7e4fd0be2a7555e321721a5ece557ed86463ee9fe7c8030782ae55c65cee",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262133,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/mpnet/048d2013ce47c962928e6df856421e19112588dd88569c433e9723aeb90cd8b3.joblib",
+      "sha256": "f88d34dd670a059662872b89d20a5c00a027067efd437ad91a15005a30e1aa91",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261126,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/mpnet/9b729e5e5983691061fdbb288389c516f684d714f59938c583b58a941366d5c5.joblib",
+      "sha256": "93139761a05a0cc48192ae65360c7f580c59f1cdf187f11d9b4b581e4fa6e55f",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/mpnet/a54fa93fdf9fb5f5cf97913be4a316dfcf5fbb97c250c577fffa16214da24f4a.joblib",
+      "sha256": "80f220fad419359b66260e381acc2e7b5d78be237997a14927a69935c60af615",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/mpnet/73af09891afbff4850f02ad2986973c3b5fd1d11b8ceb86e232149ce25c5973e.joblib",
+      "sha256": "6dc43bad8232b238b574070773834f184b5af56bb2bc11f10a847df13cf3350d",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/mpnet/e39e7f3eb7f45f64ca4f1ca68228a2acae27c3b03c0e52119f8ec97600081fac.joblib",
+      "sha256": "4db954d57c0f19b09db8209cc0bfedd4d4156c3ba9c8f3f0298d2a532f4bc121",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/mpnet/abc645083baf1d33523a982c8facc0b4ae965581bb726737523edec15a053bae.joblib",
+      "sha256": "247f14f9a47cc2d85d2b61f9d7fa3e380a8e82e0a1abfb0db9e6f6be9b1a1d1e",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/mpnet/3c7fce1ed1d7d16aeea9dd9233c699db8728cc2c9cf76032e50210687a01f0ea.joblib",
+      "sha256": "839e0812dbfa0e4e970fd526574f36071eb3c165179c11c4546e5cb147474d1f",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/mpnet/62ec6a4a0479340db3603a202ffa411ddf85ab85a5d66bdf805d9ddd2df09e51.joblib",
+      "sha256": "35678c3563cd69a974c99fe81f4d81795910f05f9b4d404e2ddf91fc7f53cbae",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/mpnet/3e9a44a951fc2253fbe343b7bfb2cc29c1db4140a697c82bbe5443bb41a2bff5.joblib",
+      "sha256": "dd2e80a4cbe1a62b795437a6df7bbf76445e89890f95cc1a18ad7384ac637590",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/mpnet/0e8d6eaa77d999833fd78440c7c0c1505300b4dc8651cb429794058ac76c6587.joblib",
+      "sha256": "e4a3253cb8526dfa135fa03dde5d2a78a1270c80399e4c5254063578e94a026a",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/mpnet/16981c7a7f89fae73638e5974751f0c4e84803392ce261079a3155fb3160589a.joblib",
+      "sha256": "77cb9b73f15a853bf0c2a46029b1f617e675a91df1e398093b32a4b5750cf1ab",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/mpnet/618970cc3cb778728bc9d25551157921b4549cee974ad08c96a765978f4a2494.joblib",
+      "sha256": "959bc498fc347d68ff32e65c3c80b45b33747fb3ee446cba07ca80bfb02138de",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/mpnet/e4ea79a13cbec7199ab488492821d414f95910387b4344b8e1d45fdf3cf005eb.joblib",
+      "sha256": "2ea098fc1a00e483e2096443f01edb8af6143295390882d34d506d61fe6b4023",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/mpnet/91ee6d7070bc13f12a56de2313fd9af246428ac1a46793e71e356cff753dfb51.joblib",
+      "sha256": "8c1e0bc515158aa3da11b2192f0879a8d4a345d6fe9f7e15d764d9f02db2b28c",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/mpnet/141559cc190975091e8b9ef32afcedc448d7856e0e74bb6667fddea16d996b38.joblib",
+      "sha256": "4cf1ead9ab0b35042e772c490b40a6559506db62113b54ee44b071fdae7f82d6",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/mpnet/b84f7c448cf35ceec96b83923afd2fe13ea96599f6701797357ca91016b67fe1.joblib",
+      "sha256": "d4791f881a3aa7fa59c50ddb0826ee678a855733d01ee5daa6d7b025cd17380a",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/mpnet/1cc6ef22a5100de7e5034480da444e0e3677c2d08d79ac489eab11b36d067266.joblib",
+      "sha256": "a12a878762ed2cecce978cde2ce728fc799cd83a71bd1a1bbb99196cb737f851",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/mpnet/ca6d13b9773ce87e186755b1a0a34bec126831feaa0d103b9417a69c39fedb17.joblib",
+      "sha256": "8c260c496557e3de3d840c96a66f5786a3350eec782939d5c4f93427cf38d4a3",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/mpnet/895e9ed522b81c54ab2f8b207ffc762779afa5a84b6bc17bc7589ac0e522e74c.joblib",
+      "sha256": "3fadcd1f7b8c7fd82108bff862ec3513c220d7f998992ded13d8497c66c6409d",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-mpnet",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/mpnet/a2ea5158edbefd3a712ba604ea9754c3105c5860ee21f5ee49514f9c5735f21e.joblib",
+      "sha256": "26a88958dd58d8411cd516f649c5a13bd3b88a53e6b63df0aa757d7cc2e380e4",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262133,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/luar/b4c8e40b0a517c41b1a45377e5680639667235ebeab2d87b5b0a21cfe1bc9d7a.joblib",
+      "sha256": "1017c704f91d68570868db2ddf7d9387b35ce71c2bd60a5a74b4dab5387cc705",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261126,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/luar/f9535d517b05cfba8af0e881dee6fb03f590923f41ee36d5aa7d53f0a22b44bc.joblib",
+      "sha256": "32540c6812c6881ddebf25e80e76370ff107fbca2bd66ae1ed93564900f32fa6",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/luar/4bd31e3aaac5ebfa7ee070c501fa2ce6e773181ce385be9a8c18349ab8871bd8.joblib",
+      "sha256": "a87db3848d5163cb0af5bcb36134dab2834f7a8c90ed241f05ed88febce0db8c",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/luar/ef2f03d00d6d27326a4cf3abfc5c267e0330f0fd20b43bbaccc3ccac3b85f962.joblib",
+      "sha256": "55178f570fd813f8b1adca46e39b4159ce826fcea76f7383cd5a367caa0db272",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/luar/ba99e74f716a0e8ed5b527dc2ffb9bd791fd2b0506b3a891e74f8ef8691c9a81.joblib",
+      "sha256": "91ed9bcacc04298391680ffbe893e9d6f6d0c1974eb1e9189db417a63b02051d",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/luar/de40178cde27053959d1a546c2180d20baf9ecc6a571895195ca44866b0db722.joblib",
+      "sha256": "98b6d540cb0011ba54ae80b61670bcac6c9fadb82e9f2b396cd16b52a8869883",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/luar/303d66e2d8530a5f9a6ed529923623d637893ed8a2cf2ac9c989d547ef7f872e.joblib",
+      "sha256": "644321eb7b9e6a954c95040500d9c43050dd9f7d98a22e122ad05a62ddfdd0b6",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/luar/f964affe0ec9dd0e402b28ccf2221cba67be3e4ecf3c38eab8e905057b282aaf.joblib",
+      "sha256": "b500ac4e841e53adeb0e76603004a9c9c80e57b4a6d68261abe13c0ad8fed521",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/luar/e00e2f7f045b1b2e2ed4cf87e88b320f1c14ad31749576aedfe60c92cf1ccf37.joblib",
+      "sha256": "c7cf300df0db358bdf04992adf04d8638a505f96dc24b95fc0e146a0ccf33f63",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/luar/7d2394490451b97171c50cea3a2df05e1b0a9a36193192a82e9d9c3d4ea042e3.joblib",
+      "sha256": "fac3feb2db261a81c0b627c5cd493e9edbef9873727dce6a4c533ea8ef271196",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/luar/e81d8851bdf72ccb1396b78e1dbc7defa14dc2f008cda922feef034a616690ab.joblib",
+      "sha256": "6556d248550b38e736e53efb73531cf98c5a79bcf5bac96ff2ab5db99852a352",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/luar/001a0b52287fea2247eb6b66852c0093db5cd1f97a63edc5da4cf52ac025e966.joblib",
+      "sha256": "8745e09c0d2d0cca44ead92eaad4827d12373ff1bd1d6b7d49f6d277b8b62781",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/luar/ca33d9d2a0c2a5ef18a37308947bf9c4bb30d3b599ddc989242f772a19442ca7.joblib",
+      "sha256": "520dbb0a163216a1c270724a30600bcd45a4c4df51b18a7d2bc09c25813fbc72",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/luar/81dfb57de54121c7aea9d451d249287f7efe5df877af9b21b9c3387feacae62d.joblib",
+      "sha256": "6db3ce1258cf1ec34bdeb7aadb741569ade5bbd966ca010283f340072721e382",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/luar/f09400f44ad0870bf2337873f7b030f6b6f92dd6104dc6028c919be9c7254c63.joblib",
+      "sha256": "b1a54d0dc71c1fa60bc447f1ac9f0f492f5acb03f35fb372774fc22d3faff41a",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/luar/f21b433dc8af900948f21d5a08baf81d03ac1d00ef3e32bd50b64d6997612630.joblib",
+      "sha256": "f5a4b8a11a5d5825bee2788634b9fbf1658267c9a765fc8328c0a0f7a69f0d06",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/luar/4183cbf07439060d303ab89408b16759c3d876d1222f57f984f47e3c42e41051.joblib",
+      "sha256": "86a5e67f3c54c73e7cfc06fd59419ae34f7c16e2b5338c3e3aac843efc876593",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/luar/7eb9f7d69bdb1edb72a31a3a53dee60f170ec496c9d528593edfd65a4c87f211.joblib",
+      "sha256": "e59ea1b6d982e4e4283aa45e252fbd0eeb4399e4711b3caa967ff257dfd5cc18",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/luar/7e5ae90576fbfcc9a2e3361e831524fe689d48e7f22b85f22c3c326d291f46e7.joblib",
+      "sha256": "d6e940559d1592637a5f5ab65acf0ae0cd078cddd2e411596d4df2e9eecf4dab",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-luar",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/luar/4974003f8f0969b59825916e33f3f91ab149ba5f3d75273fb5aca60c0f52b9c8.joblib",
+      "sha256": "bb52f1019a5ab044a0417ee64aada8137f20144a253808918863beac146c60d4",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262133,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/tfidf/6e15f6dd36c89faeba91b6a56c8cf841b5d4400a3cc492a724a3552e03b0d4b8.joblib",
+      "sha256": "2d52ddd17e229127cb51539fbf9b42b5bce2be331fae207292f93968f41f2bc6",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261126,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/tfidf/0c43844f5f8bf5b5706830a10bbb7b8c25a1f989187f0a94eaca2daab6d721da.joblib",
+      "sha256": "3f53ca41e32d5cc0d3f03ddbd913e8374dcd23afb8c1b2ae790e10ae09459882",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/tfidf/65733d17a535e88eb99a16311bf2b95f43c9f292edde49aa062aafc2ae9b5066.joblib",
+      "sha256": "3a2c7dafedf2160e6df63566235b24e1ef99bf15eee4f5529395eb5594b5bcc2",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/tfidf/1213b805089ab702a1b2becfca7e298f0edf9d404dd7100b2b662df03a46b140.joblib",
+      "sha256": "d05d1f422e8884897419f6835158e42c5f04f8f3d363801cf0beb5b4c6ee101a",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/tfidf/86b998b258586539cbd3a09bc90ca66b440a1abdaf93d2c7144332ce4fd2c813.joblib",
+      "sha256": "283ed61ffc2a5395a9e3c94cf3b480e918a26f44fd9fbe5407e1a3c00944122f",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261127,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/tfidf/ab26f050c8c56e3912786e4c9fd016eaebcb96b2a5dc25dbad1e3b75108cc2ce.joblib",
+      "sha256": "f8cb1f588d23e3bf781678c3ae44caa17a92fa3b6bb4be508fb04851c296dde6",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/tfidf/6964787c0035209146a4d510200927a1c0631630a443775799dcab7f475e679d.joblib",
+      "sha256": "a190746eafc894a629cd40c3c42803d542b4da158edd6740b07878dbaa881b00",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/tfidf/fb69c6315f3ec796f55fd6b4bc23d0a495b64fdc94db2028e0f107d3aaee1810.joblib",
+      "sha256": "c42abf1e48364f9bb6127610649c33784e14d9a233daa03b16e0170808462693",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/tfidf/5ed27c6e078ead40a823a81f07c63898942407e64acec4b9249b26b98a1d67c7.joblib",
+      "sha256": "1ac144d65874a048133ee040d208318591882357b51c5eb0cd7d70e9e8a3c087",
+      "fit_authors": 1030,
+      "valid_authors": 258,
+      "seed": 20261128,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/tfidf/a694245e62eb7f4241654ba0fe4cf3f678e2db1bd28b9a93747b910087127d65.joblib",
+      "sha256": "85127ce838477ebbff9e058cfb442a36fac2bcf41ce36785128aa2b36006000d",
+      "fit_authors": 686,
+      "valid_authors": 344,
+      "seed": 20262129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/tfidf/86b549f6c05c62cc43220a836fa77fdb44942975514b7fa95911bd600c5c2cca.joblib",
+      "sha256": "cf9b60ddd2808395b8820b72b1a9bc69c4dfc0deb0fa0305e5ef6b0b23d07dc8",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/tfidf/146c16c1ab9701c9556e014fe7658642b519e7b89571ea25a9516e19e49826ea.joblib",
+      "sha256": "48e77447d83050cebc0c274bad855a73e6493826b597b559b5b2fabeaef340c9",
+      "fit_authors": 687,
+      "valid_authors": 343,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/tfidf/a87510cafdfdbccdab50b33ba42415fbcbf02a355683e4f08bb36ac159720b7e.joblib",
+      "sha256": "4829b93743dfaa534135002e08faa0dd3ea35cf5170e195ef922fe61dc9266e2",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261129,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/tfidf/f3bd9ce55a3e31bb01848aeb34632f4cf9fa721a27f4465a5d0ecf45048c594c.joblib",
+      "sha256": "8dad74778e29289c4aff7138d82069a321c432dd83380f46baf0daf4023717d8",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/tfidf/6c65c693b796db7a0df0e02e5ee0ab8fbf99905ac6aac6eb3d9cf2693d928b68.joblib",
+      "sha256": "f5ebabc28f9d570a96db07d933086a85b0b038d454279bea97df029c58aea6b1",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/tfidf/d14ad289ebcd327789e40c76c10fd8174b778cacc8660430738904b86cdd2920.joblib",
+      "sha256": "6758538ca0236e86741a9af675e1dfacefc8ea7aaa1efa1794d88d2cb2b5f274",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/tfidf/b4304a7529668bc02fea415ae104f73a4f50b2ea0b96b50df7243318eb1a4c94.joblib",
+      "sha256": "c9ebd6c5b4ca06218ad1d64fcc87304aec9f1904f1856de3b19ecd5007269ff7",
+      "fit_authors": 1031,
+      "valid_authors": 257,
+      "seed": 20261130,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/tfidf/75937c48f84d6000fc4ac21378996fa0688cbd361a395afb339eb794eb3aed62.joblib",
+      "sha256": "df1a3b58927d6dca7180cfb2bc3ffe4ca0bce8f301928d57215467d6b63318bc",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262131,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/tfidf/6445102bff4bd1f91055f3b446194daa2e562a1399f645271187dcb5487ae94c.joblib",
+      "sha256": "1fb0f88d73e57bc4810edc8549295f27d4dea2c9760d5e44243e21bb124349e4",
+      "fit_authors": 687,
+      "valid_authors": 344,
+      "seed": 20262132,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    },
+    {
+      "component": "R3-128-tfidf",
+      "cache": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_cache_v3/P07/R3-128/tfidf/ce7e9cb6991adba09e2a41cf56100ef43c58095501e59e82035299be4c984af2.joblib",
+      "sha256": "18bc8c45be6fef51759c31c2bea3ae0ef9e37537374fc25544e55ea9436169cc",
+      "fit_authors": 688,
+      "valid_authors": 343,
+      "seed": 20262133,
+      "original_fit_target_and_mask_hashes_preserved": true,
+      "no_new_fit_or_inference": true
+    }
+  ]
+}

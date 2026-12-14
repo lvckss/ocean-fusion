@@ -1,0 +1,30 @@
+{
+  "created": 1797111211.3146641,
+  "plan": "docs/autonomy/research/AUTONOMOUS_CORE_GRID_REUSE_V8.md",
+  "plan_sha256": "1f73dba3365d48bd2b2afc05fc175692582a1937e1e2a87f0995ab96d06ef77b",
+  "execution_adapter_sha256": "61bc9a6f2ed7a5b965a18a141aaa30f44c848743c04584da20da8452d6655f8b",
+  "grid_adapter_sha256": "086a7024d955838bcdd4719b5343bf4a6ed63d9244a288dbda9078ea3d8a76f8",
+  "controller_pid": 2290745,
+  "controller_identity": [
+    "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+    "3960948"
+  ],
+  "protected_files": 118,
+  "actual_technical_switch_sha256": "1b8d23309504e1d080b67d3f046cebf2ae359ac0d1565872fc594509fc0e7287",
+  "argv": [
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/.venv/bin/python",
+    "-u",
+    "-m",
+    "experiments.autonomy.run",
+    "run",
+    "--plan",
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/docs/autonomy/research/AUTONOMOUS_CORE_GRID_REUSE_V8.md",
+    "--output",
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/autonomous_core_grid_v8",
+    "--codex",
+    "codex"
+  ],
+  "scientific_or_budget_sources_changed": false,
+  "original_supervisor_unchanged": true,
+  "global_usage_created": 1796858587.6563814
+}

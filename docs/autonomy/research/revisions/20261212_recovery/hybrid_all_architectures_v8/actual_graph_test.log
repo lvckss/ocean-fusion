@@ -1,0 +1,6 @@
+test_all_architectures_survive_individual_selectors_and_group_ablations (experiments.research.diagnostics.test_hybrid_all_architectures.FullArchitecturePoolTests.test_all_architectures_survive_individual_selectors_and_group_ablations) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.132s
+
+OK

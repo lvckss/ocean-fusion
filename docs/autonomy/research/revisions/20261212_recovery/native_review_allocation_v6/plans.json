@@ -1,0 +1,26 @@
+{
+  "created": 1797085434.8186028,
+  "plans": [
+    {
+      "from": "Q1_BFI2_FIRST_V9.md",
+      "to": "Q1_BFI2_FIRST_V10.md",
+      "sha256": "cf57c11ca2d23d1349e1cfc83c49f14cc5299eefcb6adf5df5476146477023e5"
+    },
+    {
+      "from": "TEACHER_BFI2_TEST_REMAINDER_V6.md",
+      "to": "TEACHER_BFI2_TEST_REMAINDER_V7.md",
+      "sha256": "fb8a9ab7a7042ddf0f63779a6f0ea01ae2b8d7af9857b28cf33d191089f03754"
+    },
+    {
+      "from": "AUTONOMOUS_CORE_V6.md",
+      "to": "AUTONOMOUS_CORE_V6.md",
+      "sha256": "3babbe57debcdf19746a7c94ecda0058c9a776f6d106421fc517765155ccb10c"
+    },
+    {
+      "to": "TEACHER_BFI2_TRAIN_CERTIFICATE_V7.md",
+      "sha256": "6ba1073720c9785d5fb1617f507068396489c2bfe42dd07854a5e8b760fbe4ed"
+    }
+  ],
+  "supervisor_unchanged": true,
+  "methods_unchanged": true
+}

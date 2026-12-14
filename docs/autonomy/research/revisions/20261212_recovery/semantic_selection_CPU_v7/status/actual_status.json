@@ -1,0 +1,68 @@
+{
+  "updated": 1797101259.1520174,
+  "actual_live_runs": {
+    "autonomous_core_v6": {
+      "run": "autonomous_core_v6",
+      "status": "running",
+      "current": "attempts/p03-01",
+      "accepted": [
+        "p00",
+        "p01",
+        "p02"
+      ],
+      "actual_live_command_handles": [
+        {
+          "pid": 398921,
+          "identity": [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "1483099"
+          ],
+          "started": 1797086432.816436,
+          "step": 0,
+          "actual_proc_state": "State:\tD (disk sleep)"
+        }
+      ],
+      "reports": 2
+    },
+    "rome_bfi2_v6": {
+      "run": "rome_bfi2_v6",
+      "status": "running",
+      "current": "attempts/rome-bfi2-continuous-01",
+      "accepted": [],
+      "actual_live_command_handles": [
+        {
+          "pid": 972036,
+          "identity": [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "2136317"
+          ],
+          "started": 1797092964.999565,
+          "step": 0,
+          "actual_proc_state": "State:\tR (running)"
+        }
+      ],
+      "reports": 13
+    },
+    "teacher_ipip50_train_v7": {
+      "run": "teacher_ipip50_train_v7",
+      "status": "running",
+      "current": "attempts/teacher-inventory-01",
+      "accepted": [],
+      "actual_live_command_handles": [
+        {
+          "pid": 1493759,
+          "identity": [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "2803541"
+          ],
+          "started": 1797099637.2370577,
+          "step": 0,
+          "actual_proc_state": "State:\tS (sleeping)"
+        }
+      ],
+      "resource_state": "waiting_for_gpu"
+    }
+  },
+  "native_accepted_new_run": "semantic_selection_cpu_v7",
+  "full_study_complete": false
+}

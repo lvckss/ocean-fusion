@@ -1,0 +1,25 @@
+{
+  "created": 1797107047.0619218,
+  "classification": "progress",
+  "before_sha256": {
+    "experiments/results/research_bigfive_v1/execution_status.json": "6345a6230da7e1a0a3d6777501164e9162137a1de9cf12aa6b2d1b2b49341393",
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "83cf0c8075c5e65523ebaf9cd1b6d4961419c8d7a15ba75a91566e0bb454b991",
+    "docs/autonomy/research/EXECUTION_STATUS.md": "31d73d1b68259fba786b610b83ad4ed60b88cdc187caf4c60655826207d60544"
+  },
+  "after_sha256": {
+    "experiments/results/research_bigfive_v1/execution_status.json": "3b6d029af5ebe63e9acf7dc94f2d337a3bdc002374335b5a458853bd01af3efe",
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "40f6eac1efd5553b32e27b84999b7c024e24bcd8d6031a4bf45acd5b1984e444",
+    "docs/autonomy/research/EXECUTION_STATUS.md": "f09c929e67f14752ca2ce549d6025bc82e76c62e5bad4a63e6f3e658b27b91d4"
+  },
+  "scientific_sources_or_protocol_modified": false,
+  "old_receipts_preserved": true,
+  "actual_live_command": {
+    "pid": 1983761,
+    "identity": [
+      "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+      "3537181"
+    ],
+    "started": 1797106973.6403742,
+    "step": 0
+  }
+}

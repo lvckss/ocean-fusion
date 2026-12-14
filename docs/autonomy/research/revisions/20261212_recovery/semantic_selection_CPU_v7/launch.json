@@ -1,0 +1,17 @@
+{
+  "created": 1797100370.6296434,
+  "supervisor_pid": 1542829,
+  "command": [
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/.venv/bin/python",
+    "-u",
+    "-m",
+    "experiments.autonomy.run",
+    "run",
+    "--plan",
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/docs/autonomy/research/SEMANTIC_SELECTION_CPU_V7.md",
+    "--output",
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/semantic_selection_cpu_v7",
+    "--codex",
+    "codex"
+  ]
+}

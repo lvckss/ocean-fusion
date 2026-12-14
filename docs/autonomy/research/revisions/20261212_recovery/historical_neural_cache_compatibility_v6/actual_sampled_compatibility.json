@@ -1,0 +1,253 @@
+{
+  "created": 1797090473.1122222,
+  "scope": "read_only_one_checkpoint_per_original_neural_family_no_scope_or_result_acceptance",
+  "current_native_code": "8a8b7e250da7048bae1cbdb2b553682b88615e7d77112455791dfe6c345f0d4a",
+  "records": [
+    {
+      "encoder": "big5_mpnet",
+      "architecture": "mean_mlp",
+      "available_completed_fits": 84,
+      "sampled_checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/big5_mpnet__mean_mlp/fits/02ef3bfe98bb41c575b2db18cd872c89933770e43640a0ba5b0e4b99058801be/complete.pt",
+      "sha256": "765b6a7ff49899a8ac3f72c2a641b77ea0219f801f1fd7cb630b8a417c7373ae",
+      "actual_sampled_fits": 1,
+      "compatibility_checks": {
+        "native_code_exact": true,
+        "data_source_exact": true,
+        "native_protocol_exact": true,
+        "device_is_historical_CUDA": true,
+        "original_author_scope_in_training": true,
+        "training_target_hash_exact": true,
+        "stopping_target_hash_exact": true,
+        "training_mask_exact": true
+      },
+      "sampled_fit_compatible": true,
+      "no_coverage_claim_for_unsampled_fits": true
+    },
+    {
+      "encoder": "big5_mpnet",
+      "architecture": "shared",
+      "available_completed_fits": 84,
+      "sampled_checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/big5_mpnet__shared/fits/04627567cb457095fcdf3db0819392d382081dfe93070dea1063c9c7e9d986c0/complete.pt",
+      "sha256": "009edf9cbb4aa49e76b3f7c7757ef1398b0ff924c193ba5628d657a6ec0aad43",
+      "actual_sampled_fits": 1,
+      "compatibility_checks": {
+        "native_code_exact": true,
+        "data_source_exact": true,
+        "native_protocol_exact": true,
+        "device_is_historical_CUDA": true,
+        "original_author_scope_in_training": true,
+        "training_target_hash_exact": true,
+        "stopping_target_hash_exact": true,
+        "training_mask_exact": true
+      },
+      "sampled_fit_compatible": true,
+      "no_coverage_claim_for_unsampled_fits": true
+    },
+    {
+      "encoder": "big5_mpnet",
+      "architecture": "htsa",
+      "available_completed_fits": 84,
+      "sampled_checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/big5_mpnet__htsa/fits/0008b1b369095b15370f709431b1e0e5c2f0b59d23883a7718186c2c40166cea/complete.pt",
+      "sha256": "9d8dec0c4e0e98796f4da38b9e4d031c2ba6f57d2d884257707158a40fdccb82",
+      "actual_sampled_fits": 1,
+      "compatibility_checks": {
+        "native_code_exact": true,
+        "data_source_exact": true,
+        "native_protocol_exact": true,
+        "device_is_historical_CUDA": true,
+        "original_author_scope_in_training": true,
+        "training_target_hash_exact": true,
+        "stopping_target_hash_exact": true,
+        "training_mask_exact": true
+      },
+      "sampled_fit_compatible": true,
+      "no_coverage_claim_for_unsampled_fits": true
+    },
+    {
+      "encoder": "mpnet",
+      "architecture": "mean_mlp",
+      "available_completed_fits": 84,
+      "sampled_checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/mpnet__mean_mlp/fits/0512190424c3a6fcaaab23899cf5842c1572cf736ff4bf5dece5b92221f831ee/complete.pt",
+      "sha256": "9c4f7b6eb4c6c5a9987f8ade7dd64cd0c4de42bf053afa22cc0c44c74e2dbd0d",
+      "actual_sampled_fits": 1,
+      "compatibility_checks": {
+        "native_code_exact": true,
+        "data_source_exact": true,
+        "native_protocol_exact": true,
+        "device_is_historical_CUDA": true,
+        "original_author_scope_in_training": true,
+        "training_target_hash_exact": true,
+        "stopping_target_hash_exact": true,
+        "training_mask_exact": true
+      },
+      "sampled_fit_compatible": true,
+      "no_coverage_claim_for_unsampled_fits": true
+    },
+    {
+      "encoder": "mpnet",
+      "architecture": "shared",
+      "available_completed_fits": 84,
+      "sampled_checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/mpnet__shared/fits/04cd27fe541e6492fb0e1380ad97827ab7853f96fdb9541494ad07049cbf969c/complete.pt",
+      "sha256": "60d4ca9a0160cad91d0e025caebb0c687af579ba7c99b2abd13f138bf69e7ad6",
+      "actual_sampled_fits": 1,
+      "compatibility_checks": {
+        "native_code_exact": true,
+        "data_source_exact": true,
+        "native_protocol_exact": true,
+        "device_is_historical_CUDA": true,
+        "original_author_scope_in_training": true,
+        "training_target_hash_exact": true,
+        "stopping_target_hash_exact": true,
+        "training_mask_exact": true
+      },
+      "sampled_fit_compatible": true,
+      "no_coverage_claim_for_unsampled_fits": true
+    },
+    {
+      "encoder": "mpnet",
+      "architecture": "htsa",
+      "available_completed_fits": 84,
+      "sampled_checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/mpnet__htsa/fits/046bdd2578793246f3d1791aad1bbb2589223b53fb7a9da8fb3c2ccee719d85a/complete.pt",
+      "sha256": "4ef707016baedb030318a3cb4796e4534435bd21f3ee698e3557cd8c493c3571",
+      "actual_sampled_fits": 1,
+      "compatibility_checks": {
+        "native_code_exact": true,
+        "data_source_exact": true,
+        "native_protocol_exact": true,
+        "device_is_historical_CUDA": true,
+        "original_author_scope_in_training": true,
+        "training_target_hash_exact": true,
+        "stopping_target_hash_exact": true,
+        "training_mask_exact": true
+      },
+      "sampled_fit_compatible": true,
+      "no_coverage_claim_for_unsampled_fits": true
+    },
+    {
+      "encoder": "luar",
+      "architecture": "mean_mlp",
+      "available_completed_fits": 84,
+      "sampled_checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/luar__mean_mlp/fits/02b72d0629f180a178ad0d256eaa793daaca16d4999c3c42f888a2c1f117f1f9/complete.pt",
+      "sha256": "b7bc7018879bce880a91864c7436d67bf5c2b4825c05cc8e64f74b650ee23074",
+      "actual_sampled_fits": 1,
+      "compatibility_checks": {
+        "native_code_exact": true,
+        "data_source_exact": true,
+        "native_protocol_exact": true,
+        "device_is_historical_CUDA": true,
+        "original_author_scope_in_training": true,
+        "training_target_hash_exact": true,
+        "stopping_target_hash_exact": true,
+        "training_mask_exact": true
+      },
+      "sampled_fit_compatible": true,
+      "no_coverage_claim_for_unsampled_fits": true
+    },
+    {
+      "encoder": "luar",
+      "architecture": "shared",
+      "available_completed_fits": 84,
+      "sampled_checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/luar__shared/fits/02bf9a01815ffbce5854d8c98b900a17dee00d4dc49017350c46c7b169b5fe25/complete.pt",
+      "sha256": "cc6294da5d69840765d46489f1329a5a66c771bd58892cf325c33082453712ff",
+      "actual_sampled_fits": 1,
+      "compatibility_checks": {
+        "native_code_exact": true,
+        "data_source_exact": true,
+        "native_protocol_exact": true,
+        "device_is_historical_CUDA": true,
+        "original_author_scope_in_training": true,
+        "training_target_hash_exact": true,
+        "stopping_target_hash_exact": true,
+        "training_mask_exact": true
+      },
+      "sampled_fit_compatible": true,
+      "no_coverage_claim_for_unsampled_fits": true
+    },
+    {
+      "encoder": "luar",
+      "architecture": "htsa",
+      "available_completed_fits": 84,
+      "sampled_checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/luar__htsa/fits/002badb2e5f1abb1bb1c162c4614da32c8433184d73bb420fc64e12413f01acb/complete.pt",
+      "sha256": "3c6d4ed0d880aee4fae347686ca02dda60db00018241b92eb88edc2e7482f4de",
+      "actual_sampled_fits": 1,
+      "compatibility_checks": {
+        "native_code_exact": true,
+        "data_source_exact": true,
+        "native_protocol_exact": true,
+        "device_is_historical_CUDA": true,
+        "original_author_scope_in_training": true,
+        "training_target_hash_exact": true,
+        "stopping_target_hash_exact": true,
+        "training_mask_exact": true
+      },
+      "sampled_fit_compatible": true,
+      "no_coverage_claim_for_unsampled_fits": true
+    },
+    {
+      "encoder": "qwen3",
+      "architecture": "mean_mlp",
+      "available_completed_fits": 84,
+      "sampled_checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/qwen3__mean_mlp/fits/022c5eb317ad2581c0013d2123ed3c12b1159c253bb45bdd8e15b0c5ce27575b/complete.pt",
+      "sha256": "1760ef4c147d7ee5a4b692bc16ec7b4fbd6b33e4b6ac1e0c258bca303878f1c1",
+      "actual_sampled_fits": 1,
+      "compatibility_checks": {
+        "native_code_exact": true,
+        "data_source_exact": true,
+        "native_protocol_exact": true,
+        "device_is_historical_CUDA": true,
+        "original_author_scope_in_training": true,
+        "training_target_hash_exact": true,
+        "stopping_target_hash_exact": true,
+        "training_mask_exact": true
+      },
+      "sampled_fit_compatible": true,
+      "no_coverage_claim_for_unsampled_fits": true
+    },
+    {
+      "encoder": "qwen3",
+      "architecture": "shared",
+      "available_completed_fits": 84,
+      "sampled_checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/qwen3__shared/fits/057e7a4814674f43ba57801fb215f3ff5f0cea3d05642087a182795aca2a0954/complete.pt",
+      "sha256": "8dec88a736b44249bf1cedad0b76bbd2acbf6c2ac6da992a7763bd5dbd0fa876",
+      "actual_sampled_fits": 1,
+      "compatibility_checks": {
+        "native_code_exact": true,
+        "data_source_exact": true,
+        "native_protocol_exact": true,
+        "device_is_historical_CUDA": true,
+        "original_author_scope_in_training": true,
+        "training_target_hash_exact": true,
+        "stopping_target_hash_exact": true,
+        "training_mask_exact": true
+      },
+      "sampled_fit_compatible": true,
+      "no_coverage_claim_for_unsampled_fits": true
+    },
+    {
+      "encoder": "qwen3",
+      "architecture": "htsa",
+      "available_completed_fits": 84,
+      "sampled_checkpoint": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/semantic_mil_v1/qwen3__htsa/fits/0b8420f70ca9df02eabdd17a5c89aea5af8978a5a0cdd4a5740069c6adbee984/complete.pt",
+      "sha256": "9ef0462a027b8f08d43e7bff787d7cbe16c634400cf1a7fc77ab946301daeab6",
+      "actual_sampled_fits": 1,
+      "compatibility_checks": {
+        "native_code_exact": true,
+        "data_source_exact": true,
+        "native_protocol_exact": true,
+        "device_is_historical_CUDA": true,
+        "original_author_scope_in_training": true,
+        "training_target_hash_exact": true,
+        "stopping_target_hash_exact": true,
+        "training_mask_exact": true
+      },
+      "sampled_fit_compatible": true,
+      "no_coverage_claim_for_unsampled_fits": true
+    }
+  ],
+  "regressor_fits": 0,
+  "model_inference": 0,
+  "encoder_inference": 0,
+  "CUDA_initialized": false,
+  "test_labels_read": false,
+  "nonmatching_checkpoints_not_aliased": true
+}

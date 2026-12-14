@@ -1,0 +1,19 @@
+{
+  "created": 1797087800.6040096,
+  "actual_native_accepted_reports": 4,
+  "aggregate_rows": 362,
+  "versions_not_independent_replications": true,
+  "before": {
+    "experiments/results/research_bigfive_v1/scientific_results_v5.csv": "9bc1ff9cc62dc5b86f090f2c4ea19a3716e34fa1e45f0c483e1cae18a01c481c",
+    "experiments/results/research_bigfive_v1/predictive_results_v4.json": "33453006b02e85ddb4641f48b08870fbe71937f17368e3e5a8c27b38b8eedd6b",
+    "experiments/results/research_bigfive_v1/live_scientific_v5.json": "22f26811eb97d31c0976769c70dbf03486724245539ddac541c7e390c4acccb8"
+  },
+  "after": {
+    "experiments/results/research_bigfive_v1/scientific_results_v5.csv": "800009aee9aa15d0080293dd48a8cdf0a2c03aa766953badd8e4311c25f10e8e",
+    "experiments/results/research_bigfive_v1/predictive_results_v4.json": "a3b5d60c45c8e052fabd471a618c56e0d626a3df61c39c2a38c330245d2123a9",
+    "experiments/results/research_bigfive_v1/live_scientific_v5.json": "093c80fc2826b883380272bf0c9e0824c3a565c1879e04606d51e91849339b4a"
+  },
+  "conditional_paired_uncertainty_sha256": "f8763585ece8034a87223f0a7c27fe27d029a778289483ab0ceb1f29ec06544a",
+  "model_selection_performed": false,
+  "new_regressor_fits": 0
+}

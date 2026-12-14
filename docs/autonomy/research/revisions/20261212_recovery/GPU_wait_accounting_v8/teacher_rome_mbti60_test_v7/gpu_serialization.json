@@ -1,0 +1,17 @@
+{
+  "time": 1797110014.9171329,
+  "predecessor": [
+    1999518,
+    [
+      "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+      "3558321"
+    ]
+  ],
+  "predecessor_verified_live": true,
+  "actual_GPU_processes": [
+    1493759
+  ],
+  "status": "waiting_for_gpu",
+  "waiting_is_not_GPU_compute": true,
+  "original_one_GPU_job_preserved": true
+}

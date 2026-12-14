@@ -1,0 +1,30 @@
+{
+  "created": 1797109923.8190954,
+  "observed_IPIP_train_responses": 476,
+  "observed_mean_GPU_seconds_per_author": 10.41511328477306,
+  "IPIP_remaining_GPU_hours_estimate": 2.3491866631210345,
+  "ROME_generation_cost_NOT_measured": true,
+  "ROME_scenario_assumes_cost_scaling_60_over_50_items": 4.471555303595901,
+  "P09_current_charged": {
+    "active_wall_hours": 15.821639602349928,
+    "gpu_hours": 9.718565648352742,
+    "input_tokens": 6173869,
+    "output_tokens": 1839001,
+    "cpu_job_hours": 1.7204313833352445,
+    "fits": 6495
+  },
+  "P09_original_limits": {
+    "cpu_job_hours": 20,
+    "gpu_hours": 24,
+    "wall_hours": 36,
+    "new_disk_gib": 8,
+    "llm_input_tokens": 16000000,
+    "llm_output_tokens": 4000000,
+    "total_prompt_tokens_max": 4096,
+    "post_context_tokens_max": 2048
+  },
+  "future_P09_queue_wait_hours_scenario": 16.925137705160935,
+  "future_P09_generation_GPU_hours_scenario": 8.876569605650195,
+  "problem": "Existing wait_for_gpu charges active_wall_hours to supplied phase. Parallel idle queued test jobs can exhaust phase wall budget despite CPU/GPU compute remaining. Existing charges/limits must be retained; investigate queue waiting classification, not evaluation changes.",
+  "no_automatic_stop_or_budget_change_performed": true
+}

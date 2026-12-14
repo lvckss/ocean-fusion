@@ -1,0 +1,10 @@
+{
+  "updated": 1797078968.320891,
+  "action": "Reconcile actual existing global and phase snapshots; P01 concurrent44fits vs certificateP05zero new fits",
+  "before_plan_sha256": "bb4b34bbe65625bbe9b7ed1209e2055749190b5bdb7f00cf247f1632f01c5148",
+  "new_plan_sha256": "ea02f0c06517c7474cda075abfd1764f60459d3a2d5a307afec7c661ca00bd07",
+  "new_regressor_fits": 0,
+  "scientific_method_or_budget_changes": false,
+  "original_native_failures_preserved": true,
+  "source_40fusion_check_evidence_sha256": "5792c36e113bae2039d4464068e7eec312b6b08978789ff54ff7d32db5cf605b"
+}

@@ -1,0 +1,60 @@
+{
+  "created": 1796858587.6563814,
+  "limits": {
+    "cpu_job_hours_max": 160,
+    "cpu_threads_max": 4,
+    "cpu_core_hours_upper_bound": 640,
+    "gpu_hours_max": 60,
+    "active_wall_hours_max": 200,
+    "new_disk_gib_max": 60,
+    "elapsed_seconds_max": 2419200,
+    "rss_gib_max": 16,
+    "vram_gib_absolute_max": 10,
+    "vram_capacity_fraction_max": 0.85,
+    "gpu_processes_max": 1,
+    "codex_calls_max": 64,
+    "review_attempts": 2,
+    "codex_timeout_seconds": 180,
+    "fit_count_max": 25000,
+    "api_spend_eur_max": 0,
+    "llm_input_tokens_max": 24000000,
+    "llm_output_tokens_max": 6000000,
+    "author_context_tokens_max": 16384,
+    "output_tokens_per_call_max": 1024
+  },
+  "spent": {
+    "active_wall_hours": 2.2991188815309047,
+    "cpu_job_hours": 0.7924136036300844,
+    "input_tokens": 625744,
+    "output_tokens": 107250,
+    "gpu_hours": 1.5067052779008212,
+    "fits": 2217
+  },
+  "phase_spent": {
+    "P08": {
+      "input_tokens": 280148,
+      "output_tokens": 25173,
+      "active_wall_hours": 0.2823739705880548,
+      "gpu_hours": 0.2823739705880548
+    },
+    "P01": {
+      "active_wall_hours": 0.696619107193417,
+      "cpu_job_hours": 0.696619107193417,
+      "fits": 2217
+    },
+    "P00": {
+      "active_wall_hours": 0.007864752243888991,
+      "cpu_job_hours": 0.007864752243888991
+    },
+    "P07": {
+      "active_wall_hours": 0.001115446537223761,
+      "gpu_hours": 0.001115446537223761
+    },
+    "P09": {
+      "active_wall_hours": 1.1629272019238852,
+      "gpu_hours": 1.1629272019238852,
+      "input_tokens": 337833,
+      "output_tokens": 78068
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "created": 1797102104.0565128,
+  "scope": "label_free_retrieval_artifact_preparation_not_predictive_experiment",
+  "plan": "docs/autonomy/research/RETRIEVAL_FEATURE_REUSE_V8.md",
+  "plan_sha256": "c0566138cc6b3dd4eeb5e11a4472bb42d19a2f180e1cad299698c6d129c0f843",
+  "source_sha256": "db820e8671fd9962ab5b2caaf426fb57f8d50aa2a910e7973170520576538e7a",
+  "actual_synthetic_tests_passed": 2,
+  "actual_tests_log_sha256": "46e526d7270f5d2a907894c3240ddb8ec4181b7c81f5eccb8ac4aac707096dc8",
+  "existing_supervisor_unchanged": true,
+  "original_source_selection_and_embeddings_reused": true,
+  "labels_used": false,
+  "phase_or_global_budgets_changed": false
+}

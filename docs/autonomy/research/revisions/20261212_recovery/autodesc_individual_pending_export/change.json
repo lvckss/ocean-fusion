@@ -1,0 +1,18 @@
+{
+  "updated": 1797082375.97386,
+  "action": "Descriptive export of complete five-fold individual experiments, explicitly not native accepted fullphase; allcomplements remainrequired",
+  "exported_reports": 2,
+  "CSV_rows": 350,
+  "task_native_accepted": false,
+  "no_external_scores_used_for_selection": true,
+  "before": {
+    "experiments/results/research_bigfive_v1/scientific_results_v5.csv": "fae0e9de294c2a01f221a567d6d81f54f0bbfb254ec2865803cd04adbe982cb4",
+    "experiments/results/research_bigfive_v1/predictive_results_v4.json": "968bb536047d65244415463e468c2f291e8af70547ca8c030da69d494be758f6",
+    "experiments/results/research_bigfive_v1/live_scientific_v5.json": "5cd0bcb829d9d50bd6d8c2d237d05c71f9f878622e867eb316e0a9102a82db44"
+  },
+  "after": {
+    "experiments/results/research_bigfive_v1/scientific_results_v5.csv": "29c7971df8ae23a638c2b3b1006f84fd844eccbf3f3ade3994d0e7f66995af1c",
+    "experiments/results/research_bigfive_v1/predictive_results_v4.json": "9ebb0877c73b18c70460cdfaa690a7e66006488a78e6e5ca83d26bc78d439be8",
+    "experiments/results/research_bigfive_v1/live_scientific_v5.json": "9bf770320b98c5c35f10bd1181f5cf849f5c0f52c5943cbc16dfc5c9cf4f1ba3"
+  }
+}

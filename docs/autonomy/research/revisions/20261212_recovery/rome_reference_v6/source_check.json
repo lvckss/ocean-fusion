@@ -1,0 +1,30 @@
+{
+  "updated": 1797085292.0884683,
+  "revision": "0827cf13c722a940a58b44fd0054b32bb5ced979",
+  "re_fetched_with": "GitHub plugin fetch",
+  "official_sources": [
+    {
+      "path": "scripts/common.py",
+      "sha256": "ad65a8cb729017f01e32850eed0ff686afb48ec85cfd24546bf4b2566e1d6229",
+      "official_url": "https://github.com/JasmineLyf/ROME/blob/0827cf13c722a940a58b44fd0054b32bb5ced979/scripts/common.py"
+    },
+    {
+      "path": "scripts/model_moe.py",
+      "sha256": "0c9185783a9494946d8fba468b0df15454980b3e23556d61ca4fab93f3d45069",
+      "official_url": "https://github.com/JasmineLyf/ROME/blob/0827cf13c722a940a58b44fd0054b32bb5ced979/scripts/model_moe.py"
+    },
+    {
+      "path": "scripts/train_answer_pretrain.py",
+      "sha256": "5a88af4b5c371aee85426208f0093d77776bea368f4006b7d576e4ab68fd2532",
+      "official_url": "https://github.com/JasmineLyf/ROME/blob/0827cf13c722a940a58b44fd0054b32bb5ced979/scripts/train_answer_pretrain.py"
+    },
+    {
+      "path": "scripts/train_detect.py",
+      "sha256": "9ee7a47b394a56cf1d13fbcdc87165c08573b7cde4f26b6e1f1b7e833c8a3b0d",
+      "official_url": "https://github.com/JasmineLyf/ROME/blob/0827cf13c722a940a58b44fd0054b32bb5ced979/scripts/train_detect.py"
+    }
+  ],
+  "sources_only_not_imported_or_executed": true,
+  "neural_implementation_started": false,
+  "paper_review_url": "https://arxiv.org/html/2512.08814v2"
+}

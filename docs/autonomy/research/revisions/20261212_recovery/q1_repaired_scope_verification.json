@@ -1,0 +1,9 @@
+{
+  "time": 1797075196.6034644,
+  "Q1_loader_outcome": "Full BFI2 coverage not ready: 668/1288 accepted training authors",
+  "accepted_original_training_authors": 668,
+  "required_original_training_authors": 1288,
+  "missing_training_rows_fabricated": false,
+  "accepted_repair_certificate": "1791cf6aede804996a5884c4347210af38e21e185294a43830f5702fc214919e",
+  "Q1_source_sha256": "be3aa18a7ced8cd7d0a365fda522273328d2949c171a15b984f31fed415ead13"
+}

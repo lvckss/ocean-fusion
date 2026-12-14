@@ -1,0 +1,9 @@
+{
+  "time": 1796931835.420169,
+  "previous_plan": "docs/autonomy/research/TEACHER_BFI2_V5_CHUNK02.md",
+  "previous_sha256": "9cb1ad10b30a36e142f486d9453c88f675e6c6f951e9a6667c4d196b4f19970d",
+  "plan": "docs/autonomy/research/TEACHER_BFI2_V5_CHUNK03.md",
+  "sha256": "d7399cfb886c1204488bfc19784dc51cb9fe96d244c410f0690113bb56d31535",
+  "reason": "160 accepted authors; GPU free; continue same fixed local inference method, no additional economic cost; increased measured chunk allocation not a scientific change",
+  "previous_sources_and_states_unchanged": true
+}

@@ -1,0 +1,18 @@
+{
+  "updated": 1797078230.8316278,
+  "action": "Record actual37-procedure native acceptance and all36 paired bootstrap comparisons; no external selection",
+  "native_accepted_evidence_sha256": "da1946966a5a2d5cb6e15a6020cf17738596562dba3c3d0e1f5f2a475a356942",
+  "paired_uncertainty_sha256": "e4babb1cc1cef4b20943054f6a0f32c635496735f83bc51108c913d67f304ee1",
+  "before": {
+    "docs/autonomy/research/EXECUTION_STATUS.md": "afecd244aac88a6273ce5799ea2e38b7c616ff5fb99663a9cec5dc702106ac15",
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "6b4e7cf53180d01e51b7d83c514cc3a11897b3c1c1514e1c244be6ceefb4a295",
+    "experiments/results/research_bigfive_v1/execution_status.json": "7595e24577c3d67fc8999e177a3a1862697ea779fb56a7c3861b1df41330b2e3"
+  },
+  "after": {
+    "docs/autonomy/research/EXECUTION_STATUS.md": "451c6b55f9a5bebf97763d44c9b54fe817c70556a844f079be41a58b0d7a9bad",
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "5111327facfdcb45364beae9fe80c8f40b6a31bc38966a867c7e5967c4c44eb2",
+    "experiments/results/research_bigfive_v1/execution_status.json": "dec660c017c0360a5dd814018856d64c8698710d149ded6f21675e71e91dceea"
+  },
+  "protocol_changed": false,
+  "research_complete": false
+}

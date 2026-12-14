@@ -1,0 +1,18 @@
+{
+  "updated": 1797082418.1866002,
+  "action": "Record actual individualnested result and exactstateless-count optimization tests/preparation; originallivejobunchanged",
+  "before": {
+    "docs/autonomy/research/EXECUTION_STATUS.md": "fee4e646521163c4db35d711aafb883f0e936ee705e2ab35d91ba47813462533",
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "3bc5796caf4ba156c06d57483fc31cab63595df1e3f3f18cedc1feb103f645c9",
+    "experiments/results/research_bigfive_v1/execution_status.json": "7a396c75a3baf0a5d885c7068715534f4e01dd5b2e2a0e64163e3a9fbfb64afe"
+  },
+  "after": {
+    "docs/autonomy/research/EXECUTION_STATUS.md": "0bf6a9c092bd8a2f881ae4f125188c6de10aa92f49f8240c87f3f31f5736e721",
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "80f9c20bdc29087a99a74b03ac23b59a1bd0df894f921189feae02ea3ddac2dc",
+    "experiments/results/research_bigfive_v1/execution_status.json": "d6ee89cff80bba6f74dc179071d151b983c5b83f93f1f364cfa44df9d53a66d4"
+  },
+  "source_count_helper_sha256": "b34ce17b08bf70d2567b7d18a050cd6c67618c4508c85907cea4b76e6ff29818",
+  "tests_source_sha256": "348d77e5fb74576134e9013f55aa0bf28417d4c27699d7e37c23caed253fdcc2",
+  "scientific_method_or_budget_limits_changed": false,
+  "research_complete": false
+}

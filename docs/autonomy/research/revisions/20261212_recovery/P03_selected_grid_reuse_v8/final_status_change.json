@@ -1,0 +1,93 @@
+{
+  "created": 1797111799.138788,
+  "before_sha256": {
+    "experiments/results/research_bigfive_v1/execution_status.json": "a870cc30c48c538c805bc95f71c7bcbf693becf7ea54ab8beeb732edc2a5299d",
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "6c092db26147e1b0b312e00f762e489079d46703308a9e4ed2bdbc4990d377d9",
+    "docs/autonomy/research/EXECUTION_STATUS.md": "af45815b04332668e589daa4666e6f348492595b180e0f18e9ec1ba4163f5616"
+  },
+  "after_sha256": {
+    "experiments/results/research_bigfive_v1/execution_status.json": "56b3c3dbda3373c37809a025fa385829cdeee8eed9ce5f77a23b2991d2808ec3",
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "259cfdfa44a2999fd44e83e83b66b2bb1cf682be33afc6bde5887d32d06536ab",
+    "docs/autonomy/research/EXECUTION_STATUS.md": "926eea97eb1189ca798ec489a4b4e25bf291afdae166689c816f65795e533662"
+  },
+  "actual_live_handles": {
+    "autonomous_core_v6": [],
+    "autonomous_core_grid_v8": [
+      {
+        "pid": 2290747,
+        "identity": [
+          "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+          "3960960"
+        ],
+        "started": 1797111211.4308953,
+        "step": 0
+      }
+    ],
+    "teacher_ipip50_train_v7": [
+      {
+        "pid": 1493759,
+        "identity": [
+          "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+          "2803541"
+        ],
+        "started": 1797099637.2370577,
+        "step": 0
+      }
+    ],
+    "teacher_rome_mbti60_train_v7": [
+      {
+        "pid": 1866351,
+        "identity": [
+          "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+          "3391514"
+        ],
+        "started": 1797105516.9751165,
+        "step": 0
+      }
+    ],
+    "teacher_ipip50_test_v7": [],
+    "teacher_rome_mbti60_test_v7": [],
+    "evidence_generation_v6": [],
+    "teacher_ipip50_test_v8": [
+      {
+        "pid": 2194617,
+        "identity": [
+          "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+          "3853327"
+        ],
+        "started": 1797110135.1033676,
+        "step": 0
+      }
+    ],
+    "teacher_rome_mbti60_test_v8": [
+      {
+        "pid": 2197641,
+        "identity": [
+          "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+          "3856209"
+        ],
+        "started": 1797110163.9205348,
+        "step": 0
+      }
+    ],
+    "evidence_generation_v8": [
+      {
+        "pid": 2199219,
+        "identity": [
+          "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+          "3858599"
+        ],
+        "started": 1797110187.8215287,
+        "step": 0
+      }
+    ]
+  },
+  "original_usage_created": 1796858587.6563814,
+  "original_usage_limits_unchanged": true,
+  "wait_accounting_verification_sha256": "d1df6d2515ae9edc606d176e14d0a2cd6b565fbaa7bbb06d9df7b4616feab3cc",
+  "future_reader_extension_sha256": "ec852a703e6cc3f83941c64b788be8fe51fd9020cc20f32caeffb04325c03bf0",
+  "actual_reader_integration_tests": 9,
+  "actual_reader_integration_log_sha256": "8aac0d4ceb1abdde77d66d38bb5197a4b140cffb32ea43cac471f47271825fb0",
+  "original_supervisor_unchanged": true,
+  "full_research_complete": false
+}

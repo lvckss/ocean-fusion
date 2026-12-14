@@ -1,0 +1,17 @@
+{
+  "created": 1797089092.3825834,
+  "tests_run": 1,
+  "failures": [],
+  "errors": [
+    [
+      "test_mean_mlp_cpu (unittest.loader._FailedTest.test_mean_mlp_cpu)",
+      "ImportError: Failed to import test module: test_mean_mlp_cpu\nTraceback (most recent call last):\n  File \"/home/lvcks/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/unittest/loader.py\", line 137, in loadTestsFromName\n    module = __import__(module_name)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/research/diagnostics/test_mean_mlp_cpu.py\", line 13, in <module>\n    from experiments.research.jobs.verify_mean_mlp import audit_cpu_components\n  File \"/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/research/jobs/verify_mean_mlp.py\", line 14, in <module>\n    from bigfive.mil import digest as native_digest, fit_normalizer, rmse_by_trait\nImportError: cannot import name 'rmse_by_trait' from 'bigfive.mil' (/home/lvcks/Documents/CUARTO/TECLIN/P5/bigfive/mil.py)\n\n"
+    ]
+  ],
+  "skipped": [],
+  "passed": false,
+  "actual_log_sha256": "4012685334dd6fb87d14b35502e6e19d957c93747999eb1e64f2e6a67e5ccb29",
+  "source_sha256": "ef92865a1a44086f7f982242092062884a2497e88b9b12e997dcb9b8a6dc0757",
+  "verifier_source_sha256": "4438c13caf2ddadd8f3538c0de245c29f8b03b72bf962978d26ab20b7777be9e",
+  "tests_source_sha256": "70dd33c7cdc1c037953ca117a2f8e8e10059df2e90c91fd628123ed627b0621c"
+}

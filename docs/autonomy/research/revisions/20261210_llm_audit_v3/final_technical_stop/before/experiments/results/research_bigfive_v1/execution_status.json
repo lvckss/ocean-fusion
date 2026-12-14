@@ -1,0 +1,86 @@
+{
+  "timestamp": "2026-12-10T03:26:41.446076+01:00",
+  "status": "technical_fit_budget_halt",
+  "current_stage": null,
+  "active_run": "experiments/results/research_bigfive_v1/autonomous_A_v3_flat",
+  "supervisor": "experiments.autonomy.run",
+  "supervisor_modified": false,
+  "human_dependency": false,
+  "human_validation": false,
+  "human_review_optional_posthoc": true,
+  "research_complete": false,
+  "accepted_phases": [
+    "p00"
+  ],
+  "corpus_audit": {
+    "samples": 376,
+    "actual_independent_model_reviews": 752,
+    "agreement_rate": 0.8643617021276596,
+    "disagreements": 51,
+    "doubtful": 217,
+    "per_decision_agreement": {
+      "supported": {
+        "agreement": 0.8856382978723404,
+        "cohen_kappa": 0.09351872617178611
+      },
+      "explicit_bigfive": {
+        "agreement": 0.976063829787234,
+        "cohen_kappa": -0.004750593824228161
+      },
+      "uncertain": {
+        "agreement": 0.8377659574468085,
+        "cohen_kappa": 0.1560200176626437
+      }
+    },
+    "c1_conservative_consensus": 0.53,
+    "c1_threshold": 0.95,
+    "c1_allowed": false,
+    "fallback": "C0",
+    "human_validation": false
+  },
+  "old_veto_preserved": true,
+  "audit_certificate_accepted": true,
+  "new_synthetic_tests_passed_in_P00": 40,
+  "protocol_revision": "3.1-autonomous-flat-fusion",
+  "protocol_sha256": "fe2f15f477382d98a6e0d49877d512053e9029234c20941a0cfc5564ddcf4629",
+  "revision_chain": "docs/autonomy/research/revisions/20261210_llm_audit_v3/change.json",
+  "native_manifest_sha256": "01f035910261fc895ec209cb6ec9f93c67d985241c5c6ac8426a4edb2a31382f",
+  "state_sha256_at_report_time": "c9a44ae13429e47fbf98aefc46ca8b18d9473e61acf0c2567141adccf755ca62",
+  "new_external_scores_released": false,
+  "test_labels_used": false,
+  "post_embeddings_regenerated": false,
+  "Q1_actual_comparison_complete": false,
+  "neural_ROME_implemented": false,
+  "neural_ROME_next_step": "Only after valid Q1 accepted; already authorized; no human input required",
+  "remaining": {
+    "seconds": 2408186,
+    "codex_calls": 51,
+    "gpu_hours": 59.657337370560285,
+    "cpu_job_hours": 159.2127338536224,
+    "fits": 22783,
+    "disk_bytes": 7539929100,
+    "input_tokens": 23712089,
+    "output_tokens": 5970818
+  },
+  "spent": {
+    "active_wall_hours": 1.1299287758172953,
+    "cpu_job_hours": 0.7872661463775836,
+    "input_tokens": 287911,
+    "output_tokens": 29182,
+    "gpu_hours": 0.34266262943971215,
+    "fits": 2217
+  },
+  "technical_correction": "docs/autonomy/research/revisions/20261210_llm_audit_v3/flat_composition_correction.json",
+  "scientific_process_running": false,
+  "preflight_minimum_P03_subset_fits": 42120,
+  "original_global_fit_limit": 25000,
+  "supervisor_budget_gate": "fit_budget_gate_v3",
+  "budget_limits_changed": false,
+  "next_action": "Assess preapproved fixed-candidate calibration without relaxing promotion crossfit or any bound; no new model fits before feasibility proof",
+  "technical_pilot_running": true,
+  "technical_pilot_run": "questionnaire_resource_pilot_v3_corrected",
+  "technical_pilot_accepts_scientific_Q1": false,
+  "prompt_token_packing_regression_tests_passed": 2,
+  "item_embeddings_generated": 50,
+  "numerical_training_resumed": false
+}

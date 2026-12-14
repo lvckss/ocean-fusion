@@ -1,0 +1,17 @@
+{
+  "time": 1797078373.5978017,
+  "synthetic_original_native_equivalence": true,
+  "exact_fields": [
+    "predictions",
+    "inner_scores",
+    "fixed_candidate_calibration",
+    "meta_folds",
+    "selected",
+    "fit_audit"
+  ],
+  "zero_and_missing_targets_included": true,
+  "empty_author_prediction_included": true,
+  "GPU_initialized": false,
+  "source_sha256": "9fa57f16d3038578a73452e7976979f7ae8193d0fb24f5dd0be33b83bca1969d",
+  "native_source_sha256": "b2d6e396460b511eb9abef137896d04b2e719e58b7bf8e272295d253b928540e"
+}

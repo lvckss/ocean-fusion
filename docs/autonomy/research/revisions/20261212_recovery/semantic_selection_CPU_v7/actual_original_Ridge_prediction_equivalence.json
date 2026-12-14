@@ -1,0 +1,85 @@
+{
+  "created": 1797101161.8148596,
+  "checks": [
+    {
+      "new_procedure": "base",
+      "original_ridge_procedure": "base",
+      "exact_prediction_equality": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "new_procedure": "big5_mpnet",
+      "original_ridge_procedure": "big5_mpnet-mean_ridge",
+      "exact_prediction_equality": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "new_procedure": "mpnet",
+      "original_ridge_procedure": "mpnet-mean_ridge",
+      "exact_prediction_equality": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "new_procedure": "luar",
+      "original_ridge_procedure": "luar-mean_ridge",
+      "exact_prediction_equality": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "new_procedure": "qwen3",
+      "original_ridge_procedure": "qwen3-mean_ridge",
+      "exact_prediction_equality": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "new_procedure": "base+big5_mpnet-global",
+      "original_ridge_procedure": "base+big5_mpnet-mean_ridge-global",
+      "exact_prediction_equality": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "new_procedure": "base+big5_mpnet-trait",
+      "original_ridge_procedure": "base+big5_mpnet-mean_ridge-trait",
+      "exact_prediction_equality": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "new_procedure": "base+mpnet-global",
+      "original_ridge_procedure": "base+mpnet-mean_ridge-global",
+      "exact_prediction_equality": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "new_procedure": "base+mpnet-trait",
+      "original_ridge_procedure": "base+mpnet-mean_ridge-trait",
+      "exact_prediction_equality": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "new_procedure": "base+luar-global",
+      "original_ridge_procedure": "base+luar-mean_ridge-global",
+      "exact_prediction_equality": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "new_procedure": "base+luar-trait",
+      "original_ridge_procedure": "base+luar-mean_ridge-trait",
+      "exact_prediction_equality": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "new_procedure": "base+qwen3-global",
+      "original_ridge_procedure": "base+qwen3-mean_ridge-global",
+      "exact_prediction_equality": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "new_procedure": "base+qwen3-trait",
+      "original_ridge_procedure": "base+qwen3-mean_ridge-trait",
+      "exact_prediction_equality": true,
+      "max_absolute_difference": 0.0
+    }
+  ],
+  "all13_exact": true,
+  "interpretation": "New nested procedure evaluated; predictions reproduce existing Ridge controls in these scopes, not thirteen independent new predictive improvements."
+}

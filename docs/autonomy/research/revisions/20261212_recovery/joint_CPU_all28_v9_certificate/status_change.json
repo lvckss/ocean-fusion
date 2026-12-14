@@ -1,0 +1,15 @@
+{
+  "created": 1797108658.9596074,
+  "before_sha256": {
+    "experiments/results/research_bigfive_v1/execution_status.json": "8abb26738e87c6257cf798f9af8d976ccf9c3eb242511b5f7a38f04cb304c954",
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "df83b22464b24ce6512850937ec9b645a356c3013971eb404b69719753915f7b",
+    "docs/autonomy/research/EXECUTION_STATUS.md": "cfb11d0d139595f19ceb3c74fb3a9097253f20086139f8931cf2fdedc98f5d5f"
+  },
+  "after_sha256": {
+    "experiments/results/research_bigfive_v1/execution_status.json": "03ddb03e85ae6b155208d1bc1cc68cac87a3b78942c221c438d0ec39875bfce8",
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "8414d3f8eea19ef841affecfd0fe8c9f0c98ad9d351e8d73ef7cf103de9f99f4",
+    "docs/autonomy/research/EXECUTION_STATUS.md": "b63ec177a521da5d08e26979fbb852d27fd04810660daa0e171b20ae0d01af3c"
+  },
+  "original_rejection_retained": true,
+  "native_acceptance_not_forged": true
+}

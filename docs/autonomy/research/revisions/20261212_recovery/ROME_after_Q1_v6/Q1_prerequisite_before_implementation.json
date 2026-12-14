@@ -1,0 +1,18 @@
+{
+  "created": 1797091819.595759,
+  "Q1_run": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/q1_bfi2_first_v10",
+  "Q1_native_evidence_sha256": "d874cef9571cda689da01f6bc4ad4c43a4ed412caf1b6ae9c1f2d482a4ecb3cd",
+  "native_acceptance": {
+    "decision": "continue",
+    "analysis": "No se registró ningún fallo de entrenamiento ni de verificación. El JSON informa de 44 configuraciones y 19 procedimientos con 5 pliegues externos y 3 internos. El verificador confirmó los 1.288 autores originales de entrenamiento, los 6.404 valores objetivo observados, las particiones y máscaras originales y las huellas de predicciones y recibos. Las 360 comprobaciones de ramas reprodujeron exactamente las predicciones de las 60 fusiones con pesos recalculados solo con etiquetas de entrenamiento. Los cero reajustes corresponden al verificador. El RMSE externo es exclusivamente descriptivo y los registros de recursos son acumulados compartidos. El alcance es exploratorio con respuestas BFI-2 sintéticas. La generación para los 323 autores de prueba sigue siendo necesaria para la predicción final y P09 sigue abierto.",
+    "evidence_sha256": "d874cef9571cda689da01f6bc4ad4c43a4ed412caf1b6ae9c1f2d482a4ecb3cd"
+  },
+  "actual_procedures": 19,
+  "actual_outer_fusions_checked": 60,
+  "actual_complete_branch_crossfits_checked": 360,
+  "train_authors": 1288,
+  "actual_Q1_complete_verified_before_neural_source_creation": true,
+  "user_authorization_already_given": true,
+  "no_new_human_gate": true,
+  "neural_source_directory_previously_absent": true
+}

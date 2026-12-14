@@ -1,0 +1,11 @@
+{
+  "updated": 1797076009.8974543,
+  "plan": "docs/autonomy/research/TEACHER_BFI2_V5_CHUNK07.md",
+  "sha256": "6978ea4934f65721f85398e125b8140e632edc1d1d570dd7fa6959d43092c6de",
+  "started": false,
+  "wait_for_actual_P02_audit_GPU_process_terminal": true,
+  "accepted_authors": 796,
+  "Q1_training_requirement": 1288,
+  "total_study_requirement": 1611,
+  "inference_method_unchanged": true
+}

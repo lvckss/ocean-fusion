@@ -1,0 +1,20 @@
+{
+  "created": 1797109091.7983797,
+  "before": {
+    "scientific_results_v5.csv": "503e2b2139fdc299b53d19085e0ef26c6c615aa23a465de5f4b9a013ffc7f7cd",
+    "predictive_results_v4.json": "56bb3edd388b707bc86a3a5750931756b9b7353eed56daeabb5f327d98cec42a",
+    "live_scientific_v5.json": "64e1e8eec64c116b454ed88aa8d533bdac2e45644bef55a843193e765acbe800"
+  },
+  "after": {
+    "scientific_results_v5.csv": "87808311cd6e5ab8d2afb19cff2c4f2d1fd8f51f30270ca49dc023bcef4b03a1",
+    "predictive_results_v4.json": "366a0a2f393aadd12233aa718c91af43e45cdf9fb695e2fe237e8be05b51b4e6",
+    "live_scientific_v5.json": "c34193ccb348f4f0367b87155b85d9e909f00e5b9b97ed1707411ba2df8ce079"
+  },
+  "actual_native_accepted_reports": 92,
+  "aggregate_rows": 551,
+  "versions_not_independent_replications": true,
+  "conditional_paired_uncertainty_sha256": "0e05159b5bf61b43ed11287d7c676ea96be3ce73ef1428cd0b2d7d81385dcf47",
+  "model_selection_performed": false,
+  "new_regressor_fits": 0,
+  "script_sha256": "e9923f4f579a9d38b838e68d06f7db5dd7c6638f131792e8a35e8f9c17f1cdb6"
+}

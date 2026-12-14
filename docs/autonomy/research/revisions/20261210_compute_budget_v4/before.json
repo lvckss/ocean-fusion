@@ -1,0 +1,18 @@
+{
+  "time": 1796924141.5728347,
+  "authorization": "User explicitly removes 25000-fit limit; real computational budgets; independent phases continue; predictive metrics prioritized; supervisor unchanged.",
+  "files": {
+    "docs/autonomy/research/PHASES.json": "fe2f15f477382d98a6e0d49877d512053e9029234c20941a0cfc5564ddcf4629",
+    "docs/autonomy/RESEARCH_PLAN.md": "bf4b3a2a4ee01f43c8034ac9e57a71469079c0c450885d5c62c161a857017f13",
+    "docs/autonomy/research/EXECUTION.md": "d674ff94898dbcaaca485690227639c1c60526d3d55057067521c5c001b92abc",
+    "experiments/research/protocol.py": "2a99d60e46adbf4eb7bdd30f07f26e05a925b67775bd52add0ca9f877eb99ffd",
+    "experiments/research/tabular.py": "4f9985323ecb6eb87aa7c995cd52f28bdefce1d0710298f3c4a38e7fe7aba5c4",
+    "experiments/research/pipeline.py": "c7a84ba9c8ccf53734ceec94c862b234b054495b556d8599399fbb86c86f349e",
+    "experiments/research/verify.py": "ec91447b3d841f70c56adf2254a14ed1364b5bf2b5cb2b377c7d722ccdd53ec0",
+    "experiments/research/native.py": "6cdf5d30d26705641ba32c907d589af6a92ea576274809a9ccc2a1a4e3481457",
+    "tests/test_research.py": "c3a02c8452329f7e67f3150268114180c09c74f4e2e5c2e1d706898279db9880",
+    "tests/test_research_adapters.py": "a3d0a7be55a2d517e78b8112e466d60bd1b9f0526bd1f4ac062b0610b432d97c",
+    "tests/test_budget_stop.py": "2c569dce35578c36c296c3979841dec14325b2d9818fb9426b97f9f80a713a67",
+    "experiments/results/research_bigfive_v1/usage.json": "386895a1d665126520e86ed01b682d3a04820752ceefb19a23f58c93c7ce6a2c"
+  }
+}

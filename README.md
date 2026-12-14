@@ -25,6 +25,20 @@ originales + CatBoost y fusión por rasgo calibrada con OOF interno.
 
 [Experimentos y comandos](experiments/README.md) · [Informe](docs/Informe_BigFive.pdf)
 
+[Análisis del código de Alejandro](docs/analisis_alejandro.md): rutas de la fuente,
+métricas verificadas, diferencias de corpus y validación, y contexto para continuar.
+
+[Ejecución autónoma con Codex CLI](docs/autonomy/README.md): estudio de Ralph y
+Autoresearch, plan finito, reanudación y validación ligera con datos sintéticos.
+
+[Plan de investigación Big Five](docs/autonomy/RESEARCH_PLAN.md): diez prioridades,
+validación anidada, criterios, dependencias, presupuestos y controles del supervisor.
+El contrato científico completo permanece deshabilitado. La preparación técnica
+ya se ejecutó: [estado, bloqueos y recibos](docs/autonomy/research/EXECUTION_STATUS.md).
+
+[Adaptación de ROME a regresión Big Five](docs/rome_bigfive.md): revisión del
+código oficial, comparación inicial Ridge/CatBoost y alternativa BFI-2 de 60 ítems.
+
 
 Los corpus, etiquetas, modelos, matrices, resultados y cachés se mantienen
 localmente y están excluidos de Git. Consulta [Datos y artefactos](data/README.md)

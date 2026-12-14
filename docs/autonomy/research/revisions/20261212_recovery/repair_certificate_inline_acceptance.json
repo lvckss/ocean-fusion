@@ -1,0 +1,10 @@
+{
+  "time": 1797074666.4560187,
+  "plan": "docs/autonomy/research/TEACHER_BFI2_V5_CHUNK04_REPAIR_CERTIFICATE_V2.md",
+  "sha256": "12cf8a3f4f3d93b6d6fcd4dff309eeb4c7896e0d34d30055bbd8776d071de55a",
+  "old_veto_preserved": true,
+  "actual_producer_native_acceptance_now_inline": true,
+  "replacement_generation_records_inline": true,
+  "new_inference_calls": 0,
+  "scientific_criteria_or_data_changed": false
+}

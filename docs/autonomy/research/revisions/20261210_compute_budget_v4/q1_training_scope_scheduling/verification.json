@@ -1,0 +1,18 @@
+{
+  "time": 1796935942.0577745,
+  "plan": "docs/autonomy/research/Q1_BFI2_FIRST_V6.md",
+  "sha256": "b7f3d3e92e4ffae280c16503f30c761bf6757790e9c664293806275a4d7f147a",
+  "sources": {
+    "experiments/research/jobs/q1_bfi2.py": "37cf70ffdf6533336bcbb332c76f26a94a29ef76e9f491a9927b89d44a9f7cd4",
+    "experiments/research/jobs/tests/test_q1_bfi2.py": "558b001c7e1025393c5d74f15deeb0723a3d9bc505d3afc26ba40e15d145c729"
+  },
+  "validation_function_used_by_completed_certificates_AST_unchanged": true,
+  "supervised_training_roster_unchanged": 1288,
+  "test_feature_generation_still_required": 323,
+  "Q1_scores_seen": false,
+  "old_plan_never_started": true,
+  "tests_expected": 4,
+  "tests_passed": 4,
+  "actual_accepted_training_responses_checked": 416,
+  "no_missing_author_substitution": true
+}

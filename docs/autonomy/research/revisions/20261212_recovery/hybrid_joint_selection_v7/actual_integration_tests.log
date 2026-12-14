@@ -1,0 +1,41 @@
+test_exact_joint_selection_cache_and_excluded_label_scope (experiments.research.diagnostics.test_encoder_joint.EncoderJointTests.test_exact_joint_selection_cache_and_excluded_label_scope) ... ok
+test_mismatched_inner_folds_are_rejected (experiments.research.diagnostics.test_encoder_joint.EncoderJointTests.test_mismatched_inner_folds_are_rejected) ... ok
+test_exact_native_ridge_archive_read_only_with_gpu_initialization_flag (experiments.research.diagnostics.test_hybrid_semantics.HybridSemanticTests.test_exact_native_ridge_archive_read_only_with_gpu_initialization_flag) ... ok
+test_native_inner_selection_is_repeated_inside_complete_fusion_crossfit (experiments.research.diagnostics.test_hybrid_semantics.HybridSemanticTests.test_native_inner_selection_is_repeated_inside_complete_fusion_crossfit) ... fit mean_mlp 48702c24 epoch 1/1 stop=30.7192800332213
+fit mean_mlp d6a9e3e6 epoch 1/1 stop=None
+fit mean_mlp b6833bc5 epoch 1/1 stop=21.408425047863624
+fit mean_mlp 412c13d0 epoch 1/1 stop=None
+fit mean_mlp bf8a6270 epoch 1/1 stop=21.916139338304134
+fit mean_mlp 3b24482b epoch 1/1 stop=None
+fit mean_mlp c62c1299 epoch 1/1 stop=None
+fit mean_mlp 03b34dc4 epoch 1/1 stop=None
+fit mean_mlp 259c4620 epoch 1/1 stop=27.325147617669796
+fit mean_mlp 713f998c epoch 1/1 stop=None
+fit mean_mlp aab0203f epoch 1/1 stop=25.76019558504593
+fit mean_mlp 3c2df8f7 epoch 1/1 stop=None
+fit mean_mlp 4486592f epoch 1/1 stop=24.018246342601696
+fit mean_mlp f219ec45 epoch 1/1 stop=None
+fit mean_mlp 7916cb97 epoch 1/1 stop=None
+fit mean_mlp 92cb70b5 epoch 1/1 stop=None
+fit mean_mlp 710e0524 epoch 1/1 stop=29.558092157003237
+fit mean_mlp 4fc5aab2 epoch 1/1 stop=None
+fit mean_mlp b8518091 epoch 1/1 stop=28.575853894607395
+fit mean_mlp e8ab6fd4 epoch 1/1 stop=None
+fit mean_mlp d9b8ac4a epoch 1/1 stop=25.667263048650007
+fit mean_mlp da8bc14d epoch 1/1 stop=None
+fit mean_mlp d2af1010 epoch 1/1 stop=None
+fit mean_mlp e39d97f6 epoch 1/1 stop=None
+fit mean_mlp baffc769 epoch 1/1 stop=25.1118812612658
+fit mean_mlp b5a76564 epoch 1/1 stop=None
+fit mean_mlp 4d246518 epoch 1/1 stop=21.80499330853315
+fit mean_mlp 905b99b0 epoch 1/1 stop=None
+fit mean_mlp 0a0d6719 epoch 1/1 stop=24.42658221424356
+fit mean_mlp 09904a9d epoch 1/1 stop=None
+fit mean_mlp e1fc7953 epoch 1/1 stop=None
+fit mean_mlp 37d09ec6 epoch 1/1 stop=None
+ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 6.846s
+
+OK

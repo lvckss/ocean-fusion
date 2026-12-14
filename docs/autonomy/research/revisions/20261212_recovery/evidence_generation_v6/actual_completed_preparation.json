@@ -1,0 +1,17 @@
+{
+  "created": 1797100013.512699,
+  "manifest_sha256": "471cad5ee6e49dfd71c65093eed9ea30a15c984280b0e270c5be2c65d6aaf67e",
+  "actual_context_files_rehashed": 3222,
+  "actual_authors": 1611,
+  "actual_original_reference_contexts_matched": 3222,
+  "actual_preparation_elapsed_seconds": 934.1657489979989,
+  "memoized_body_reads": 1611,
+  "original_body_read_requests": 35789,
+  "memoized_encode_calls": 329733,
+  "original_encode_requests": 4188819,
+  "LLM_inference_calls": 0,
+  "new_post_embeddings": 0,
+  "target_labels_read": false,
+  "adapter_source_sha256": "b0e9b90b1b97e3f8d9962b0147a34c967b6427592b01216d66ff5e0bb99cbf2f",
+  "total_inference_speedup_measured": false
+}

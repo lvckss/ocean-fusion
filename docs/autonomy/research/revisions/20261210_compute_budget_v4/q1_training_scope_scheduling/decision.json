@@ -1,0 +1,17 @@
+{
+  "time": 1796935891.8473055,
+  "decision": "Start real nested Q1 after every1288 original TRAINING author has accepted teacher responses; generate all323 TEST author responses concurrently for later Q1 final prediction. Entire1611-author generation and remaining inventories remain required.",
+  "reason": "Test features are absent from all CV fits/evaluations and waiting for their generation adds an unnecessary scheduling dependency. Never substitute ungenerated training authors, impute missing-author rows or change five folds/masks. No Q1 scores have been observed.",
+  "evaluation_procedure_changed": false,
+  "original_training_authors": 1288,
+  "original_folds": 5,
+  "inner_folds": 3,
+  "test_target_labels_accessible": false,
+  "scope_not_reduced": true,
+  "full_P09_complete_claimed": false,
+  "old_sources": {
+    "experiments/research/jobs/q1_bfi2.py": "9bc5bd7e6496ca65b54f183a5fff3dc6bad42d3bd5285dfc0f49cf7229a31f19",
+    "experiments/research/jobs/tests/test_q1_bfi2.py": "6dc8b255932030b2287f0b919e8b84c12907751e4e4ec46674de5c54b94ab1cd",
+    "docs/autonomy/research/Q1_BFI2_FIRST_V5.md": "07cd3b387a64825cc75d64aff78172a11d5eb40fb575e30aaf67079a23b2b0df"
+  }
+}

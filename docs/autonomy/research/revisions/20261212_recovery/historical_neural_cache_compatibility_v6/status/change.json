@@ -1,0 +1,71 @@
+{
+  "created": 1797091674.5868993,
+  "before": {
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "4f279d9575d595404a64a0413ddcb9872f63e0560ef656543244588ea0c25426",
+    "experiments/results/research_bigfive_v1/execution_status.json": "61bac387ac8d3408a07a8e0a2c497b51f44fea614b605e94cb37398823fc4332",
+    "experiments/results/research_bigfive_v1/live_scientific_v5.json": "f2cd13f8bb297ee9c31fbb22a5ff90e1f9a242ff4fc29381b550e1860c08041b"
+  },
+  "after": {
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "c6cc242b65c5be55df525d4838db61ff84a67c715e5895df71e6e621ddd0dd0a",
+    "experiments/results/research_bigfive_v1/execution_status.json": "43e39dfa42d004c21f5c7be8970ed9e326d382a3f8da229c13db7895bddc262c",
+    "experiments/results/research_bigfive_v1/live_scientific_v5.json": "10dcca1e8f94cd61e753c9890b64d64a63902281a7183ebe0bf482f3785cf70c"
+  },
+  "actual_live_runs": [
+    {
+      "run": "autonomous_core_v6",
+      "status": "running",
+      "current": "attempts/p03-01",
+      "accepted": [
+        "p00",
+        "p01",
+        "p02"
+      ],
+      "actual_live_command_handles": [
+        {
+          "pid": 398921,
+          "identity": [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "1483099"
+          ],
+          "record": "experiments/results/research_bigfive_v1/autonomous_core_v6/attempts/p03-01/command.json",
+          "state": "R",
+          "started": 1797086432.816436
+        }
+      ],
+      "reports": 17
+    },
+    {
+      "run": "q1_bfi2_first_v10",
+      "status": "complete",
+      "current": null,
+      "accepted": [
+        "q1-bfi2-first"
+      ],
+      "actual_live_command_handles": [],
+      "reports": 19
+    },
+    {
+      "run": "autodescription_audit_v6",
+      "status": "running",
+      "current": "attempts/p04-autodescription-audit-01",
+      "accepted": [],
+      "actual_live_command_handles": [
+        {
+          "pid": 769680,
+          "identity": [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "1923143"
+          ],
+          "record": "experiments/results/research_bigfive_v1/autodescription_audit_v6/attempts/p04-autodescription-audit-01/command.json",
+          "state": "R",
+          "started": 1797090833.2649562
+        }
+      ],
+      "reports": 0,
+      "actual_LLM_votes_completed": 84,
+      "required_LLM_votes": 300
+    }
+  ],
+  "full_research_complete": false,
+  "original_supervisor_unchanged": true
+}

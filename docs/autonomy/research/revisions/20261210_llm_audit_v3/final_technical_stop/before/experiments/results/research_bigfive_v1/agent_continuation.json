@@ -1,0 +1,83 @@
+{
+  "updated": "2026-12-10T04:30:14.273110+01:00",
+  "agent_goal_active": true,
+  "user_permission_pending": false,
+  "native_run": "experiments/results/research_bigfive_v1/autonomous_A_v3_flat",
+  "native_plan": "docs/autonomy/research/AUTONOMOUS_PLAN_A_FLAT.md",
+  "current_state": "technical_fit_budget_halt",
+  "current_task": null,
+  "accepted": [
+    "p00"
+  ],
+  "next_actions": [
+    "Verified wait for questionnaire_resource_pilot_v3_corrected: check actual controller/worker/command identities and frozen inputs; do not restart on an observation timeout",
+    "At 96 generations, inspect native verifier and Codex decision; preserve terminal receipt and snapshots. This technical input pilot cannot accept Q1 or authorize regressors/ROME",
+    "Use the full 32-author pilot to report actual tokens/GPU and estimated all-author cost without calling an estimate a guaranteed lower bound; inspect original phase and cumulative caps",
+    "Keep numerical work halted: native 42120-vs-25000 fit-budget stop is now enforced in both phase dispatch and verification before data load. No valid whole-study alternative clearance exists",
+    "Do not implement ROME until an actual valid accepted Q1 comparison. If technical impasse persists after all useful authorized technical work ends and blocked-turn threshold is satisfied, mark goal blocked, never complete"
+  ],
+  "technical_notes": [
+    "Top-level source_identity hashes research/*.py; use the deferred rome/ subpackage to preserve compatible A cache identities",
+    "Original core supervisor and numerical originals are unchanged. Existing old blocked/stopped runs have source snapshots; never change their states or resume with changed inputs",
+    "Core pipeline is bound through Q1, plus final evaluation. ROME package deliberately absent until accepted Q1. If response generation or quality blocks Q1, no fabricated comparison or neural implementation is allowed",
+    "Mandatory phase failures or budgets may stop the study; do not claim research complete or loosen criteria",
+    "P09 total budgets and P09b subphase caps (CPU8/GPU8/wall12) must both apply to the later neural implementation",
+    "Item retrieval encodes 50 IPIP questions once. The later neural implementation must reuse them and encode only the remaining 120; no post embeddings may be regenerated",
+    "Historical individual/external metrics are exploratory, never an optimizer for current procedures",
+    "Technical prototype A_v3 was explicitly stopped for increasing CV depth; current v3_flat passed 40 synthetic tests in P00, including seven-phase depth regression. Cost and native compatible caches retained",
+    "P04 source quality propagation fixed with six tests; pipeline.py/methods.py changed only after scientific run stopped. Pilot does not import/protect them and its frozen sources are unchanged. Any future numerical run still needs a new signed contract and whole-study feasibility proof."
+  ],
+  "corpus_audit": {
+    "samples": 376,
+    "decisions": 752,
+    "certificate_accepted": true,
+    "human_validation": false,
+    "agreement": 0.8643617021276596,
+    "disagreements": 51,
+    "doubtful": 217,
+    "restoration_consensus": 0.53,
+    "threshold": 0.95,
+    "C1_allowed": false,
+    "fallback": "C0"
+  },
+  "budgets": {
+    "seconds": 2408186,
+    "codex_calls": 51,
+    "gpu_hours": 59.657337370560285,
+    "cpu_job_hours": 159.2127338536224,
+    "fits": 22783,
+    "disk_bytes": 7539929471,
+    "input_tokens": 23712089,
+    "output_tokens": 5970818
+  },
+  "remaining_human_dependencies": [],
+  "scientific_process_running": false,
+  "new_blocker_first_goal_turn": true,
+  "technical_pilot_run": "experiments/results/research_bigfive_v1/questionnaire_resource_pilot_v3_corrected",
+  "technical_pilot_plan": "docs/autonomy/research/QUESTIONNAIRE_RESOURCE_PILOT_CORRECTED_PLAN.md",
+  "numerical_training_still_halted": true,
+  "P04_quality_dependency_fixed_in_source": true,
+  "P04_quality_dependency_fix_record": "docs/autonomy/research/revisions/20261210_llm_audit_v3/p04_quality_dependency/change.json",
+  "P04_quality_dependency_tests_passed": 6,
+  "auxiliary_fit_metering_fixed": true,
+  "auxiliary_fit_metering_revision": "docs/autonomy/research/revisions/20261210_llm_audit_v3/auxiliary_budget_metering/change.json",
+  "native_budget_stop_enforced_before_data_load": true,
+  "native_budget_stop_revision": "docs/autonomy/research/revisions/20261210_llm_audit_v3/native_budget_stop_propagation/change.json",
+  "integration_certificate": {
+    "run": "experiments/results/research_bigfive_v1/integration_certificate_evidence_v3",
+    "accepted": true,
+    "tests_passed": 18,
+    "evidence_sha256": "6478c7908f744cc0788bffb6dfe25866749dbf63193c7222d7b0b63b2f13d51b",
+    "scientific_training_cleared": false
+  },
+  "last_pilot_progress": {
+    "authors_completed": 19,
+    "responses_completed": 55,
+    "authors_expected": 32,
+    "responses_expected": 96,
+    "last_author": 968,
+    "last_inventory": "rome-mbti60",
+    "target_labels_read": false,
+    "regressors_trained": 0
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "updated": 1797083312.3544316,
+  "checks": [
+    {
+      "view": "selected",
+      "kind": "words",
+      "maximum_whole_corpus_term_frequency": 1386912,
+      "all_subset_integer_frequencies_exactly_representable_in_float32": true,
+      "count_manifest_sha256": "13072d7cafc6929a0bb3da63bbf8768e7431db4464ace7a0daeb39b3b6e8ce0d"
+    },
+    {
+      "view": "selected",
+      "kind": "chars",
+      "maximum_whole_corpus_term_frequency": 3333455,
+      "all_subset_integer_frequencies_exactly_representable_in_float32": true,
+      "count_manifest_sha256": "c4823c0873e1b953481dce39aa43eb71fbc003facc51dd8be4b60e5fe1e926aa"
+    },
+    {
+      "view": "matched",
+      "kind": "words",
+      "maximum_whole_corpus_term_frequency": 1206606,
+      "all_subset_integer_frequencies_exactly_representable_in_float32": true,
+      "count_manifest_sha256": "e399cb5afc8adcec6a4a945d9bc6f06302ac0187ca638c3d3b9ba190d02fcdf0"
+    },
+    {
+      "view": "matched",
+      "kind": "chars",
+      "maximum_whole_corpus_term_frequency": 2680698,
+      "all_subset_integer_frequencies_exactly_representable_in_float32": true,
+      "count_manifest_sha256": "17df75b1683d9e344be265597e5e4d23c2c7607776f5cd90e7512a931f85ce5e"
+    }
+  ],
+  "dtype_cutoff_tie_stress_cases_passed": 15,
+  "number_of_tied_frequency_features_tested_per_case": [
+    200009,
+    300001,
+    500003
+  ],
+  "no_target_labels_read": true,
+  "no_regressor_training": true
+}

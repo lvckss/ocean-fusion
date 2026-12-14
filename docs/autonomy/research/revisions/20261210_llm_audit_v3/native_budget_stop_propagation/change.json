@@ -1,0 +1,17 @@
+{
+  "time": 1796873108.8358445,
+  "reason": "Propagate the existing reviewed native fit-budget stop to phase execution and verification before any dataset load or fit; a fresh run directory cannot bypass it. This is not a generic feasibility certificate or clearance mechanism.",
+  "before": {
+    "experiments/research/pipeline.py": "f505491645114b489603f490fde924d2d37f95599738d9301ca4bc86dd79c44a"
+  },
+  "after": {
+    "experiments/research/pipeline.py": "c7a84ba9c8ccf53734ceec94c862b234b054495b556d8599399fbb86c86f349e",
+    "tests/test_budget_stop.py": "46c28cd8caf5531cbe6e4819a9aca8e0a8d743c215cf7c58d8352afa34f3e5aa"
+  },
+  "tests_passed": 12,
+  "real_native_stop_verified": true,
+  "pilot_frozen_sources_verified": true,
+  "budgets_and_evaluation_changed": false,
+  "scientific_training_resumed": false,
+  "human_intervention_required": false
+}

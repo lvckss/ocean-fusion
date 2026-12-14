@@ -1,0 +1,64 @@
+{
+  "created": 1797096402.7462783,
+  "scope": "one_original_outer0_meta0_context_only",
+  "actual_points_reproduced": 11,
+  "new_fits": 0,
+  "all_values_equal_accepted_E0_calibration": true,
+  "checks": [
+    {
+      "candidate": "E0-ridge-0.001",
+      "exact_replay": true,
+      "predictions_sha256": "393a17c4fac5eef8fe473c8516befdd3e6aa84d31de139ae88e7071e75c3fa14"
+    },
+    {
+      "candidate": "E0-ridge-0.01",
+      "exact_replay": true,
+      "predictions_sha256": "39f5527fcd7d320e3a59ae35e7f21fca04a17843cdb33055d38fa3597b550ec0"
+    },
+    {
+      "candidate": "E0-ridge-0.1",
+      "exact_replay": true,
+      "predictions_sha256": "7a7b02cb8260e33ff337a62363d17a152a3929a5c5452e2c985e763dc9b6aa5a"
+    },
+    {
+      "candidate": "E0-ridge-1",
+      "exact_replay": true,
+      "predictions_sha256": "3748ce9b4ab09fffd593d3e6ceaa2cfc0e9f1b09fb2f4706fccaeae6ff1653ae"
+    },
+    {
+      "candidate": "E0-ridge-10",
+      "exact_replay": true,
+      "predictions_sha256": "75d96e7896bbaf10e568db3313bc478e09245bc6d17de0d2e46435ee018f45ff"
+    },
+    {
+      "candidate": "E0-ridge-100",
+      "exact_replay": true,
+      "predictions_sha256": "f2d72d14a9b7b4eaef6ec8c235465e2c4e71231c54c524e895c99cacafdd420c"
+    },
+    {
+      "candidate": "E0-ridge-1000",
+      "exact_replay": true,
+      "predictions_sha256": "335f9c774ac06d56585e3ad2153ab5e2443684c0de809f01422ea47ca91bc639"
+    },
+    {
+      "candidate": "E0-catboost-0",
+      "exact_replay": true,
+      "predictions_sha256": "c96786139cc87e6334f02a12ea38bb24382b7f015c32b5a773038a0570cb14e9"
+    },
+    {
+      "candidate": "E0-catboost-1",
+      "exact_replay": true,
+      "predictions_sha256": "954720b566aa85497da139a703cbf5b4a7efb91384233a915e007980343e8634"
+    },
+    {
+      "candidate": "E0-catboost-2",
+      "exact_replay": true,
+      "predictions_sha256": "c5b1bf283070bc774ec198d5132402a00e8063a26c9ccbcd18c3f7c3e0acb11d"
+    },
+    {
+      "candidate": "E0-catboost-3",
+      "exact_replay": true,
+      "predictions_sha256": "6ac725b33bf9269c1b436f00e0592829225931a686a50aec16d841fb3692a1ed"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "updated": 1797084639.2562287,
+  "action": "Expose actualexisting4 numerical comparisons and actual4test executions plus35 original predictive scopechecks to nativeJSONreview; no scientificchanges",
+  "old_plan_sha256": "fa36c1ac26ba663dbb9293ad089e30f55e117543851c9c2256817174e860a138",
+  "new_plan_sha256": "c8c3d930e1f9024ed9bf5a24b059ff588d58e638a23a7732a466e2f33e2556c5",
+  "original_verified_evidence_sha256": "450c647518275292125a1e8ec1d651256638cdc0715cbf402958a096f7e32f2b",
+  "original_veto_preserved": true,
+  "new_regressor_fits": 0,
+  "original_supervisor_and_evaluation_unchanged": true
+}

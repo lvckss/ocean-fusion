@@ -1,0 +1,18 @@
+{
+  "created": 1797107465.3693097,
+  "diagnostic_sha256": "4e8e7fdce749d6219b7f2831bb8befa9ca52691c01ab0897046ec8251e57252d",
+  "script_sha256": "226318f36864393153ede3ab777c2905be77b794f8a3208b52f8e85d5c6c6edc",
+  "report_sha256": "6568edb8c49f6a73b57afc1337a51dfd9e1757c3e55844abc82a9cffd75abaa7",
+  "before_status_sha256": {
+    "experiments/results/research_bigfive_v1/execution_status.json": "2e2ee6ea885279f091c4cafa2061690d78c1aa16342541b67271ee19fedb3afe",
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "6229c77c10d4538087823829aa49d7817607c4995e961516cc54a166e58805ee",
+    "docs/autonomy/research/EXECUTION_STATUS.md": "9363890c71203ced2849538ea702003b8af53d0f562909d2fe26ae7e27307647"
+  },
+  "after_status_sha256": {
+    "experiments/results/research_bigfive_v1/execution_status.json": "3b9c800147a77a36d9f4f578d90a8d36cbf00a851edf6396610d1811d8695463",
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "9b496200af23270377138a531723bb3bad6ba19ed8fa9339735e248af1fc7e44",
+    "docs/autonomy/research/EXECUTION_STATUS.md": "0582766dbd12aa79409a0d3ca6396a4a5a0ce85a30ce508c56a57b0a9e23b27b"
+  },
+  "scientific_sources_or_old_results_changed": false,
+  "native_acceptance_claimed": false
+}

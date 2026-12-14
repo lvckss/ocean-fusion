@@ -1,0 +1,203 @@
+{
+  "timestamp": "2026-12-10T01:09:21.420655+01:00",
+  "authorization": "User authorized implementation and execution on 2026-12-10",
+  "overall_status": "blocked_before_scientific_experiments",
+  "research_complete": false,
+  "full_contract_A_materialized": false,
+  "supervisor": "experiments.autonomy.run",
+  "supervisor_modified": false,
+  "executions": {
+    "preparation": {
+      "status": "complete",
+      "codex_calls": 3,
+      "accepted_tasks": [
+        "inventory",
+        "guards",
+        "review"
+      ],
+      "state_sha256": "93fc253d6838a1bb98dc9c2ae566925c0179909e64c07717362f4fb7c4d752f0",
+      "manifest_sha256": "a6e2607c301be8693704d44faec160a13be5ecbf0341a031ab05c1eb4e773003"
+    },
+    "assets": {
+      "status": "blocked",
+      "codex_calls": 2,
+      "accepted_tasks": [
+        "download"
+      ],
+      "state_sha256": "2612ef9d6ec75cc13fda579e735f0569dca37a4323f3330b063fd18f3a4ec01d",
+      "manifest_sha256": "51c47e59a2939a45f4268296a3f0f606c32a530052f0342c02c966f8ab3abab0"
+    },
+    "assets_corrected": {
+      "status": "blocked",
+      "codex_calls": 1,
+      "accepted_tasks": [],
+      "state_sha256": "37581deb4303dc37b6c24f21b0b6e03375606aa9a0c59982eae4f3e95170b0ce",
+      "manifest_sha256": "17ecdf8d04faee1af36ad4afcbdbf2acf351bcc2b9ce0833d16299ea4f380f47"
+    },
+    "structured": {
+      "status": "blocked",
+      "codex_calls": 1,
+      "accepted_tasks": [],
+      "state_sha256": "19ff0cc0e4ebffc2f10fc05e2cf17c86c3e35316605326f34fc9e36dd3734b62",
+      "manifest_sha256": "d0ae95dcacd2fee03ea6f97a87b37f0b50383fac2151d65a1ea2378944ca719d"
+    },
+    "structured_proof": {
+      "status": "complete",
+      "codex_calls": 1,
+      "accepted_tasks": [
+        "structured-proof"
+      ],
+      "state_sha256": "9601ea21332df05c1e0d2812b379ded3ae29dc17f9428d4299a377c6dccf55f5",
+      "manifest_sha256": "d2415b98052a2b24313df29bb23573671b1838b6d1edca733799385f6b0a7f44"
+    }
+  },
+  "codex_calls_total": 8,
+  "remaining": {
+    "seconds": 2416426,
+    "codex_calls": 56,
+    "gpu_hours": 59.939711341148346,
+    "cpu_job_hours": 159.9120702558072,
+    "fits": 25000,
+    "disk_bytes": 4085092610,
+    "input_tokens": 23992237,
+    "output_tokens": 5995991
+  },
+  "new_synthetic_tests_passed": 32,
+  "existing_guard_suites_passed_in_preparation": [
+    "test_semantic_mil.py",
+    "test_joint_fusion.py",
+    "test_autonomy.py"
+  ],
+  "corpus_review": {
+    "passed": false,
+    "reason": "Corpus annotations are incomplete"
+  },
+  "corpus_samples": 376,
+  "human_reviewers_required": 2,
+  "generator_failures": [
+    {
+      "run": "assets",
+      "path": "experiments/results/research_bigfive_v1/assets/synthetic_generation/5d460f7aae8fc3b06dc0385e8e29a7194a944fc4197904d4bdb0bfcf9f2c1b3d.failed.json",
+      "sha256": "65c157dad315ff1e1943f8b0606bd31e190bc40eb50808bf9b1319a2ad9e0bb8",
+      "error": "Invalid answer JSON",
+      "generation_attempts": 2,
+      "cost": [
+        {
+          "input_tokens": 1277,
+          "output_tokens": 1024,
+          "peak_vram_reserved_bytes": 4053794816
+        },
+        {
+          "input_tokens": 1322,
+          "output_tokens": 1024,
+          "peak_vram_reserved_bytes": 4280287232
+        }
+      ]
+    },
+    {
+      "run": "assets_corrected",
+      "path": "experiments/results/research_bigfive_v1/assets_corrected/synthetic_generation/93679d1412473c88ab1b8170673b27d664d52aec74f0ade78e9490d69bc76483.failed.json",
+      "sha256": "0c4e13991c6dab69f62c989e357d925e6684c80faf1733ec94a33805941d6556",
+      "error": "Answer item order/count mismatch",
+      "generation_attempts": 2,
+      "cost": [
+        {
+          "input_tokens": 1278,
+          "output_tokens": 523,
+          "peak_vram_reserved_bytes": 4053794816
+        },
+        {
+          "input_tokens": 1330,
+          "output_tokens": 354,
+          "peak_vram_reserved_bytes": 4280287232
+        }
+      ]
+    }
+  ],
+  "first_failure_classification": "Implementation omitted the preregistered JSON example; code corrected without editing PROMPTS.md or changing model/token limits",
+  "corrected_failure_classification": "Free-form generation with literal prompt failed after its one allowed retry; original run remains terminal. A separately declared structured decoder version was evaluated under new finite contracts.",
+  "target_regressors_trained_on_real_data": 0,
+  "new_real_oof_scores": false,
+  "external_scores_released": false,
+  "test_labels_used": false,
+  "post_embeddings_regenerated": false,
+  "item_embeddings_generated": false,
+  "questionnaire_inventories_materialized": [
+    "ROME-MBTI60",
+    "IPIP50",
+    "BFI2-60"
+  ],
+  "neural_ROME_implemented": false,
+  "neural_ROME_reason": "Q1 Ridge/CatBoost comparison must complete first",
+  "implemented_method_modules": [
+    "experiments/research/__init__.py",
+    "experiments/research/assets.py",
+    "experiments/research/auxiliary.py",
+    "experiments/research/corpus_variant.py",
+    "experiments/research/features.py",
+    "experiments/research/generation.py",
+    "experiments/research/methods.py",
+    "experiments/research/native.py",
+    "experiments/research/protocol.py",
+    "experiments/research/questionnaires.py",
+    "experiments/research/readiness.py",
+    "experiments/research/selection.py",
+    "experiments/research/structured.py",
+    "experiments/research/tabular.py",
+    "experiments/research/verify.py"
+  ],
+  "integration_remaining": [
+    "Complete scientific command/verify bindings for corpus and feature sweeps, joint hybrid, inference and final export",
+    "Complete mandatory human corpus/MBTI/LLM quality gates",
+    "Execute full Q1 nested Ridge/CatBoost comparison with individual and ensemble procedures",
+    "Only after accepted Q1 implement Q2/Q3; final evaluation remains unreleased"
+  ],
+  "source_fingerprints": {
+    "experiments/research/__init__.py": "73cb4df6c74495ea7e4d3f7a2d7cd8f3485a4bc16647d59a22b0d4776d7b676e",
+    "experiments/research/assets.py": "5c6ef6c655ac499456181a18f8a8b9597cc3a25018dd8ed2eb754810b0d3828d",
+    "experiments/research/auxiliary.py": "b18388f005951825a576bbb24f056bc5b1687baeca61ad17bc6d1c42390c0a80",
+    "experiments/research/corpus_variant.py": "c74651e39a2b32924393aa59a9d64049618b719e45042b4a054ee4cb14ab0c20",
+    "experiments/research/features.py": "091cd3457ab7067efd1bf30b89ad6c9a14f6c74cc1188a0bdbc39dc284072fa8",
+    "experiments/research/generation.py": "a279d73316e785e33d27cb5f3b658da6e2b194845df5d10518dd2737aa1c0623",
+    "experiments/research/methods.py": "5963a93aa888e6bcf441591a47862d0afb66e90f205573153a2afbc5249a6d82",
+    "experiments/research/native.py": "530c707a73aaa54ee125461db86777b374bb5e555d55bda7d377f32ea708662a",
+    "experiments/research/protocol.py": "538425f853bcc9f6cd7c192f3c22d39b4accd772d8684b918d8605e82897895f",
+    "experiments/research/questionnaires.py": "12575766c3e3ecbe2de121d858b21f7744eaca5c7efa72aceeca3555bddbf79b",
+    "experiments/research/readiness.py": "ed1036448d662f72989bfcc5ccdd3f90401c46eb79046dd07926f411f2f48f5b",
+    "experiments/research/selection.py": "fd8b18ed487b5f90fae57e53df9ecbfdac5b38d6d3a9fac14d6a678e85375fc0",
+    "experiments/research/structured.py": "cf4a8cdec68417214c0be7a10a40d4f3ec9107a9bd56de02641e0892b999c1f9",
+    "experiments/research/tabular.py": "93c0ce346f3061212a9e68a2aec005769edd509af31a63206edbe97944613e49",
+    "experiments/research/verify.py": "686319477030b73d304f4798257d8361bdb5000e1af15bc12e6ebdd08020b881",
+    "tests/test_research.py": "0973a854e8eb62923858405eadb56f1a40f6874ab176e784ac516f8f4836858f",
+    "tests/test_research_adapters.py": "6339b8dd8fcd68b1182d37d68c6b8f55250d64b3a829de3f9bc8f358c629f6d8",
+    "tests/test_research_corpus.py": "6ca856986779bb9987e5dd7786206626d144ce7c56c1b47d83cc8587e1c11458",
+    "tests/test_research_methods.py": "b0f0c8bbf80b3fcf0e7d2bf58306b7e99e7b57003f0b98f04cdaac816dd7c31f",
+    "tests/test_research_questionnaires.py": "7cd678a00df2fc9493f390bf053aa07408c222106c3551482e4daf1c1da86a50",
+    "tests/test_prompt_binding.py": "8ec90401d800b5cfd66e9ed25634a9fb1978ebfafbe68357a6bafefb31c8efa3",
+    "tests/test_structured_questionnaires.py": "888810c1a00feab864555cac52b35d275f17bda8bc6ea217c113e15c488213a8"
+  },
+  "new_synthetic_tests_commands": [
+    ".venv/bin/python -m unittest discover -s tests -p 'test_research*.py' -v",
+    ".venv/bin/python -m unittest discover -s tests -p 'test_*questionnaires.py' -v",
+    ".venv/bin/python -m unittest discover -s tests -p 'test_prompt_binding.py' -v"
+  ],
+  "new_synthetic_tests_note": "All commands exit 0. 26+10+2 executions, six repeated questionnaire tests; 32 distinct tests. pytest is not installed; unittest is the repository test runner.",
+  "structured_decoder": {
+    "version": "questionnaire-json-v1",
+    "introduced_before_corpus_inference": true,
+    "declaration": "docs/autonomy/research/DECODING.md",
+    "synthetic_gate_accepted": true,
+    "receipt": "experiments/results/research_bigfive_v1/structured_proof/smoke.json",
+    "receipt_sha256": "c5361a5a7a66667a497022830ffd3e1c47e74ba14eb6b8e5fbf7b39b4a6faad8",
+    "corpus_quality_accepted": false,
+    "earlier_evidence_veto_preserved": "experiments/results/research_bigfive_v1/structured/state.json"
+  },
+  "synthetic_generation_attempts": 6,
+  "spent": {
+    "active_wall_hours": 0.14821840304443562,
+    "cpu_job_hours": 0.08792974419277824,
+    "input_tokens": 7763,
+    "output_tokens": 4009,
+    "gpu_hours": 0.0602886588516574
+  }
+}

@@ -1,0 +1,3 @@
+{"time": 1797107242.000863, "event": "spawned", "job": "attempts/evidence-generation-01", "pid": 2004204}
+{"time": 1797110022.1104746, "event": "experiment_finished", "task": "evidence-generation", "attempt": 1, "result": {"started": 1797107242.0355859, "steps": [], "returncode": 1, "error": "InterruptedError('Worker interrupted by signal 15')", "ended": 1797110021.9756181}}
+{"time": 1797110022.1385467, "event": "spawned", "job": "attempts/evidence-generation-01/review-01", "pid": 2184882}

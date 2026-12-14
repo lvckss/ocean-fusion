@@ -1,0 +1,891 @@
+{
+  "schema_version": 2,
+  "study_id": "research_bigfive_v1",
+  "execution_enabled": false,
+  "status": "planned_not_started",
+  "supervisor": "experiments.autonomy.run",
+  "native_plan": "docs/autonomy/RESEARCH_PLAN.md",
+  "new_infrastructure": false,
+  "binding_policy": "Los null son dependencias de implementación; prohibido habilitar o saltar una fase con binding null.",
+  "outer": {
+    "folds": 5,
+    "seed": 20261125,
+    "immutable_file": "data/features_v3/tfidf_full/folds.csv",
+    "unit": "author",
+    "shared_across_traits": true
+  },
+  "inner": {
+    "folds": 3,
+    "outer_seed_formula": "20261125 + outer_fold + 1",
+    "final_seed": 20271125,
+    "meta_tuning_seed_formula": "context_seed + 1000 + meta_fold + 1",
+    "neural_early_stop_seed_formula": "context_seed + 1000 + meta_fold",
+    "neural_model_seed_formula": "context_seed + 10000 + meta_fold*100 + candidate_index",
+    "refit_neural_seed_formula": "context_seed + 90000 + candidate_index",
+    "replicate_seed_offset": 100000,
+    "early_stop_fraction": 0.2,
+    "max_epochs": 25,
+    "patience": 5,
+    "min_delta_rmse": 0.01,
+    "complete_pipeline_crossfit_required": true,
+    "exact_assignments_must_be_materialized": true
+  },
+  "traits": [
+    "agreeableness",
+    "openness",
+    "conscientiousness",
+    "extraversion",
+    "neuroticism"
+  ],
+  "mask": "Original isfinite(y); zeros valid; missing not imputed; author rows never removed.",
+  "selection": {
+    "scope": "training_context_only",
+    "primary": "mean_trait_RMSE",
+    "conditional_gain_min": 0.02,
+    "no_component_option": true,
+    "individual_rmse_pruning": false,
+    "tie_break": [
+      "lower_inference_cost",
+      "fewer_parameters",
+      "lexicographic_id"
+    ],
+    "fusion_modes": [
+      "global",
+      "trait"
+    ],
+    "weights": "nonnegative_sum_one",
+    "external_oof_for_optimization": false,
+    "external_scores_release_phase": "P10",
+    "research_after_external_observation": "exploratory_new_version_required"
+  },
+  "grids": {
+    "ridge_alphas": [
+      0.001,
+      0.01,
+      0.1,
+      1,
+      10,
+      100,
+      1000
+    ],
+    "neural_adamw": [
+      {
+        "learning_rate": 0.001,
+        "weight_decay": 0.01
+      },
+      {
+        "learning_rate": 0.003,
+        "weight_decay": 0.001
+      }
+    ],
+    "catboost": [
+      {
+        "depth": 2,
+        "l2_leaf_reg": 3,
+        "iterations": 300,
+        "learning_rate": 0.05
+      },
+      {
+        "depth": 2,
+        "l2_leaf_reg": 30,
+        "iterations": 300,
+        "learning_rate": 0.05
+      },
+      {
+        "depth": 4,
+        "l2_leaf_reg": 3,
+        "iterations": 300,
+        "learning_rate": 0.05
+      },
+      {
+        "depth": 4,
+        "l2_leaf_reg": 30,
+        "iterations": 300,
+        "learning_rate": 0.05
+      }
+    ],
+    "hist_gradient_boosting": {
+      "max_iter": 300,
+      "learning_rate": 0.04,
+      "max_leaf_nodes": 15,
+      "min_samples_leaf": 20,
+      "l2_regularization": 1
+    },
+    "kernel_style_weights": [
+      0,
+      0.1,
+      0.3
+    ],
+    "kernel_mbti_weights": [
+      0,
+      0.1,
+      0.3
+    ],
+    "kernel_lexical_weights": "words=chars=(1-style-mbti)/2",
+    "kernel_alphas": [
+      0.01,
+      0.1,
+      1,
+      10
+    ],
+    "kernel_rbf_gamma": [
+      0.5,
+      2
+    ],
+    "kernel_normalization": "training_mean_trace",
+    "auxiliary_mbti_alpha": [
+      0.01,
+      0.1,
+      1
+    ],
+    "autodescription_forms": [
+      "log1p_counts",
+      "presence",
+      "rates_per_post"
+    ],
+    "selection_k": [
+      32,
+      128
+    ],
+    "pooling_ddof": 0,
+    "hidden": 16,
+    "dropout": 0.2,
+    "questionnaire": "Preregistered Q1: ROME-MBTI60, IPIP50, BFI2-60; P09b architecture: BFI2-60 fixed a priori",
+    "rome_experts": [
+      2,
+      4
+    ],
+    "rome_auxiliary_lambda": [
+      0.1,
+      1
+    ],
+    "llm_prompt_ids": [
+      "E1_behavioral",
+      "E2_construct_facets"
+    ],
+    "llm_temperature": 0,
+    "llm_checkpoint": "Qwen/Qwen3-1.7B",
+    "llm_revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "prompt_source_hashes": {
+      "docs/autonomy/research/PROMPTS.md": "d8fddab7ab5e11d296b8cc946638091ddf0fde04817ac25f82427db5c888a4fa"
+    },
+    "rome_source": "https://arxiv.org/abs/2512.08814v2",
+    "psychological_reference": "https://www.colby.edu/wp-content/uploads/2013/08/Soto_John_2017.pdf",
+    "new_post_encoder_inference_allowed": false,
+    "fixed_item_encoder_inference_count_max": 170,
+    "bge_new_extraction_in_scope": false,
+    "llm_do_sample": false,
+    "llm_enable_thinking": false,
+    "llm_input_policy": "R3-k32, C0, frozen MPNet retrieval, round-robin traits; <=2048 post tokens; <=2400 input tokens total; no supervised P07 winner",
+    "rome_source_commit": "0827cf13c722a940a58b44fd0054b32bb5ced979",
+    "rome_routing": "dense_softmax_all_experts",
+    "rome_teacher_label_policy": "No Big Five/MBTI labels or target predictions accepted in any Q1 generation, including training authors",
+    "rome_label_conditioned_teacher_in_scope": false,
+    "rome_prior_modes": [
+      "uniform",
+      "absolute_train_only_Pearson_min20_domain_normalization"
+    ],
+    "questionnaire_feature_forms": {
+      "rome-mbti60": [
+        "raw_mask_coverage"
+      ],
+      "ipip50": [
+        "raw_mask_coverage",
+        "raw_plus_domains_mask_coverage"
+      ],
+      "bfi2-60": [
+        "raw_mask_coverage",
+        "raw_plus_domains_facets_mask_coverage"
+      ]
+    },
+    "Q1_predictor_configurations": 77,
+    "BFI2_partial_domain_min": 8,
+    "BFI2_partial_facet_min": 3,
+    "BFI2_reverse_rule": "6-r per official key; negative_emotionality aligns with neuroticism without another reversal",
+    "Q1_context": "Direct C0 frozen R3-k32 posts, <=2048 post tokens; same posts for each questionnaire; <=4096 total prompt tokens",
+    "P07_item_encoder_count_max": 50,
+    "P09_additional_item_encoder_count_max": 120,
+    "Q1_questionnaire_only_configurations": 55,
+    "Q1_matched_LUAR_information_configurations": 22,
+    "P09b_neural_configurations": {
+      "Q2": 4,
+      "Q3": 8,
+      "Q3-P": 8,
+      "Q3-no-aux": 4,
+      "trunk-only": 2,
+      "total": 26
+    },
+    "llm_structured_decoder": "questionnaire-json-v1",
+    "q1_primary_supports_per_observed_item": 1
+  },
+  "budget": {
+    "cpu_job_hours_max": 160,
+    "cpu_threads_max": 4,
+    "cpu_core_hours_upper_bound": 640,
+    "gpu_hours_max": 60,
+    "active_wall_hours_max": 200,
+    "new_disk_gib_max": 60,
+    "elapsed_seconds_max": 2419200,
+    "rss_gib_max": 16,
+    "vram_gib_absolute_max": 10,
+    "vram_capacity_fraction_max": 0.85,
+    "gpu_processes_max": 1,
+    "codex_calls_max": 64,
+    "review_attempts": 2,
+    "codex_timeout_seconds": 180,
+    "fit_count_max": 25000,
+    "api_spend_eur_max": 0,
+    "llm_input_tokens_max": 24000000,
+    "llm_output_tokens_max": 6000000,
+    "author_context_tokens_max": 16384,
+    "output_tokens_per_call_max": 1024
+  },
+  "all_phase_requirements": [
+    "fixed_hashes",
+    "dependency_receipts",
+    "fit_scope_audit",
+    "outer_label_mutation_test",
+    "heldout_text_fit_isolation_test",
+    "original_masks_and_folds",
+    "test_labels_absent",
+    "verified_artifact_compatibility",
+    "individual_evaluation",
+    "ensemble_addition",
+    "refitted_ablation",
+    "negative_results_retained",
+    "budget_receipt",
+    "no_outer_oof_selection",
+    "no_target_labels_in_questionnaire_generation",
+    "official_inventory_scoring",
+    "staged_implementation_before_MoE",
+    "cumulative_cross_contract_budget"
+  ],
+  "evidence_required_keys": [
+    "phase",
+    "protocol_hash",
+    "dependency_receipts",
+    "folds_sha256",
+    "mask_sha256",
+    "selection_scope",
+    "fit_audit",
+    "leakage_tests",
+    "artifact_reuse",
+    "individual_complete",
+    "complementarity_complete",
+    "negative_results_retained",
+    "budget",
+    "external_scores_released",
+    "violations",
+    "complete"
+  ],
+  "phases": [
+    {
+      "id": "P00",
+      "title": "Inventario y cierre técnico",
+      "depends_on": [],
+      "status": "requires_materialization",
+      "experiment_ids": [
+        "inventory",
+        "protocol_guards",
+        "reuse_certificate"
+      ],
+      "reusable": [
+        "dataset",
+        "validate_embeddings",
+        "ExistingEnsemble.calibration"
+      ],
+      "required_implementations": [
+        "inventory_verifier",
+        "resource_probe",
+        "method_bindings"
+      ],
+      "acceptance": [
+        "Fuentes y bindings reales cerrados",
+        "Protocolo y referencia reproducidos",
+        "Recursos y presupuesto viables"
+      ],
+      "completion_rule": "Todos los experimentos válidos y gates terminados; mejora de RMSE no requerida; dependencia obligatoria bloqueada impide complete científico.",
+      "budget": {
+        "cpu_job_hours": 2,
+        "gpu_hours": 0,
+        "wall_hours": 3,
+        "new_disk_gib": 0
+      },
+      "native_task": {
+        "id": "p00",
+        "criterion": "Fuentes y bindings reales cerrados; Protocolo y referencia reproducidos; Recursos y presupuesto viables; todos los gates científicos comunes.",
+        "command": null,
+        "verify": null,
+        "evidence": "phases/P00/receipt.json",
+        "timeout": 9720,
+        "attempts": 2
+      },
+      "command_binding": null,
+      "verify_binding": null
+    },
+    {
+      "id": "P01",
+      "title": "Corpus",
+      "depends_on": [
+        "P00"
+      ],
+      "status": "requires_materialization",
+      "experiment_ids": [
+        "C0",
+        "C1",
+        "corpus_selector"
+      ],
+      "reusable": [
+        "preprocess",
+        "bigfive_results",
+        "fold_tfidf"
+      ],
+      "required_implementations": [
+        "versioned_C1_builder",
+        "corpus_crossfit",
+        "corpus_verifier"
+      ],
+      "acceptance": [
+        "IDs/autores/folds/máscaras intactos",
+        "Cero resultados confirmados restaurados",
+        "Precisión de restauración >= 0.95"
+      ],
+      "completion_rule": "Todos los experimentos válidos y gates terminados; mejora de RMSE no requerida; dependencia obligatoria bloqueada impide complete científico.",
+      "budget": {
+        "cpu_job_hours": 12,
+        "gpu_hours": 0,
+        "wall_hours": 12,
+        "new_disk_gib": 8
+      },
+      "native_task": {
+        "id": "p01",
+        "criterion": "IDs/autores/folds/máscaras intactos; Cero resultados confirmados restaurados; Precisión de restauración >= 0.95; todos los gates científicos comunes.",
+        "command": null,
+        "verify": null,
+        "evidence": "phases/P01/receipt.json",
+        "timeout": 38880,
+        "attempts": 2
+      },
+      "command_binding": null,
+      "verify_binding": null,
+      "fallback": "C1 inválido por calidad: conservar C0; rama C1 bloqueada documentada."
+    },
+    {
+      "id": "P02",
+      "title": "MBTI explícito",
+      "depends_on": [
+        "P01"
+      ],
+      "status": "requires_materialization",
+      "experiment_ids": [
+        "M0",
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6"
+      ],
+      "reusable": [
+        "manual_features",
+        "ridge_grid"
+      ],
+      "required_implementations": [
+        "audited_mbti_extractors",
+        "mbti_crossfit",
+        "mbti_verifier"
+      ],
+      "acceptance": [
+        "Precisión autodeclarada >= 0.90",
+        "Observación no inferida por valor cero",
+        "Corpus por representación contrastados internamente"
+      ],
+      "completion_rule": "Todos los experimentos válidos y gates terminados; mejora de RMSE no requerida; dependencia obligatoria bloqueada impide complete científico.",
+      "budget": {
+        "cpu_job_hours": 12,
+        "gpu_hours": 0,
+        "wall_hours": 12,
+        "new_disk_gib": 3
+      },
+      "native_task": {
+        "id": "p02",
+        "criterion": "Precisión autodeclarada >= 0.90; Observación no inferida por valor cero; Corpus por representación contrastados internamente; todos los gates científicos comunes.",
+        "command": null,
+        "verify": null,
+        "evidence": "phases/P02/receipt.json",
+        "timeout": 38880,
+        "attempts": 2
+      },
+      "command_binding": null,
+      "verify_binding": null,
+      "fallback": "Fuente exacta ausente: solo variante propia auditada; reproducción exacta bloqueada explícita."
+    },
+    {
+      "id": "P03",
+      "title": "Kernel Fusion y Late Fusion",
+      "depends_on": [
+        "P02"
+      ],
+      "status": "requires_materialization",
+      "experiment_ids": [
+        "F0",
+        "F1",
+        "F2",
+        "fusion_procedure_selector"
+      ],
+      "reusable": [
+        "ridge_grid",
+        "fit_convex_fusion",
+        "simplex_least_squares"
+      ],
+      "required_implementations": [
+        "local_kernel_fit",
+        "kernel_selector",
+        "kernel_verifier"
+      ],
+      "acceptance": [
+        "Equivalencia kernel lineal/concatenación <= 1e-8",
+        "Transformaciones y centrado exclusivamente train",
+        "Mismos bloques y datos por familia"
+      ],
+      "completion_rule": "Todos los experimentos válidos y gates terminados; mejora de RMSE no requerida; dependencia obligatoria bloqueada impide complete científico.",
+      "budget": {
+        "cpu_job_hours": 12,
+        "gpu_hours": 0,
+        "wall_hours": 12,
+        "new_disk_gib": 3
+      },
+      "native_task": {
+        "id": "p03",
+        "criterion": "Equivalencia kernel lineal/concatenación <= 1e-8; Transformaciones y centrado exclusivamente train; Mismos bloques y datos por familia; todos los gates científicos comunes.",
+        "command": null,
+        "verify": null,
+        "evidence": "phases/P03/receipt.json",
+        "timeout": 38880,
+        "attempts": 2
+      },
+      "command_binding": null,
+      "verify_binding": null
+    },
+    {
+      "id": "P04",
+      "title": "Otras características Alejandro",
+      "depends_on": [
+        "P03"
+      ],
+      "status": "requires_materialization",
+      "experiment_ids": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "reusable": [
+        "style_configurations",
+        "fold_tfidf",
+        "ridge_grid"
+      ],
+      "required_implementations": [
+        "self_description_blocks",
+        "nested_mbti_auxiliary",
+        "feature_verifier"
+      ],
+      "acceptance": [
+        "Tasas con denominador seguro",
+        "Crossfit auxiliar subordinado a cada fit",
+        "Controles de volumen/terceros/negación"
+      ],
+      "completion_rule": "Todos los experimentos válidos y gates terminados; mejora de RMSE no requerida; dependencia obligatoria bloqueada impide complete científico.",
+      "budget": {
+        "cpu_job_hours": 20,
+        "gpu_hours": 2,
+        "wall_hours": 18,
+        "new_disk_gib": 6
+      },
+      "native_task": {
+        "id": "p04",
+        "criterion": "Tasas con denominador seguro; Crossfit auxiliar subordinado a cada fit; Controles de volumen/terceros/negación; todos los gates científicos comunes.",
+        "command": null,
+        "verify": null,
+        "evidence": "phases/P04/receipt.json",
+        "timeout": 58320,
+        "attempts": 2
+      },
+      "command_binding": null,
+      "verify_binding": null
+    },
+    {
+      "id": "P05",
+      "title": "Híbrido inicial",
+      "depends_on": [
+        "P04"
+      ],
+      "status": "requires_materialization",
+      "experiment_ids": [
+        "H0",
+        "H1",
+        "H2",
+        "hybrid_selector"
+      ],
+      "reusable": [
+        "semantic_fold",
+        "fixed_candidate_calibration",
+        "fit_convex_fusion"
+      ],
+      "required_implementations": [
+        "complete_stack_crossfit",
+        "encoder_architecture_selector",
+        "hybrid_verifier"
+      ],
+      "acceptance": [
+        "16 ramas consideradas sin filtro por RMSE aislado",
+        "Calibración válida por contexto de exclusión",
+        "Pesos efectivos sin doble conteo"
+      ],
+      "completion_rule": "Todos los experimentos válidos y gates terminados; mejora de RMSE no requerida; dependencia obligatoria bloqueada impide complete científico.",
+      "budget": {
+        "cpu_job_hours": 12,
+        "gpu_hours": 2,
+        "wall_hours": 12,
+        "new_disk_gib": 4
+      },
+      "native_task": {
+        "id": "p05",
+        "criterion": "16 ramas consideradas sin filtro por RMSE aislado; Calibración válida por contexto de exclusión; Pesos efectivos sin doble conteo; todos los gates científicos comunes.",
+        "command": null,
+        "verify": null,
+        "evidence": "phases/P05/receipt.json",
+        "timeout": 38880,
+        "attempts": 2
+      },
+      "command_binding": null,
+      "verify_binding": null
+    },
+    {
+      "id": "P06",
+      "title": "LUAR Statistical Pooling",
+      "depends_on": [
+        "P05"
+      ],
+      "status": "requires_materialization",
+      "experiment_ids": [
+        "S0",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "reusable": [
+        "BagStore",
+        "means.npy",
+        "seconds.npy",
+        "Trainer"
+      ],
+      "required_implementations": [
+        "statistics_pooling_features",
+        "pooling_crossfit",
+        "moments_verifier"
+      ],
+      "acceptance": [
+        "Sigma directa coincide <= 1e-6",
+        "Cero inferencias de encoder",
+        "Controles de media y capacidad MLP"
+      ],
+      "completion_rule": "Todos los experimentos válidos y gates terminados; mejora de RMSE no requerida; dependencia obligatoria bloqueada impide complete científico.",
+      "budget": {
+        "cpu_job_hours": 8,
+        "gpu_hours": 1,
+        "wall_hours": 8,
+        "new_disk_gib": 2
+      },
+      "native_task": {
+        "id": "p06",
+        "criterion": "Sigma directa coincide <= 1e-6; Cero inferencias de encoder; Controles de media y capacidad MLP; todos los gates científicos comunes.",
+        "command": null,
+        "verify": null,
+        "evidence": "phases/P06/receipt.json",
+        "timeout": 25920,
+        "attempts": 2
+      },
+      "command_binding": null,
+      "verify_binding": null
+    },
+    {
+      "id": "P07",
+      "title": "Selección de posts",
+      "depends_on": [
+        "P06"
+      ],
+      "status": "requires_materialization",
+      "experiment_ids": [
+        "R0",
+        "R1-k32",
+        "R1-k128",
+        "R2-k32",
+        "R2-k128",
+        "R3-k32",
+        "R3-k128"
+      ],
+      "reusable": [
+        "post_index",
+        "MPNet_memmap",
+        "LUAR_memmap"
+      ],
+      "required_implementations": [
+        "item_retrieval",
+        "budget_matched_selection",
+        "selection_verifier"
+      ],
+      "acceptance": [
+        "Mismos presupuestos de posts/tokens",
+        "IDs y cuerpos trazables",
+        "Ningún ranking entrenado con autor heldout"
+      ],
+      "completion_rule": "Todos los experimentos válidos y gates terminados; mejora de RMSE no requerida; dependencia obligatoria bloqueada impide complete científico.",
+      "budget": {
+        "cpu_job_hours": 12,
+        "gpu_hours": 2,
+        "wall_hours": 12,
+        "new_disk_gib": 4
+      },
+      "native_task": {
+        "id": "p07",
+        "criterion": "Mismos presupuestos de posts/tokens; IDs y cuerpos trazables; Ningún ranking entrenado con autor heldout; todos los gates científicos comunes.",
+        "command": null,
+        "verify": null,
+        "evidence": "phases/P07/receipt.json",
+        "timeout": 38880,
+        "attempts": 2
+      },
+      "command_binding": null,
+      "verify_binding": null
+    },
+    {
+      "id": "P08",
+      "title": "Evidencias LLM",
+      "depends_on": [
+        "P07"
+      ],
+      "status": "requires_materialization",
+      "experiment_ids": [
+        "E0",
+        "E1",
+        "E2"
+      ],
+      "reusable": [
+        "existing_supervisor",
+        "post_bodies",
+        "ridge_grid",
+        "style_configurations"
+      ],
+      "required_implementations": [
+        "local_instruct_backend",
+        "frozen_prompts",
+        "evidence_parser",
+        "evidence_verifier"
+      ],
+      "acceptance": [
+        "Esquema e IDs/citas válidos en 100% de aceptados",
+        "JSON >= 0.99 tras un reintento",
+        "Apoyo textual/atribución >= 0.90 en auditoría doble"
+      ],
+      "completion_rule": "Todos los experimentos válidos y gates terminados; mejora de RMSE no requerida; dependencia obligatoria bloqueada impide complete científico.",
+      "budget": {
+        "cpu_job_hours": 12,
+        "gpu_hours": 16,
+        "wall_hours": 24,
+        "new_disk_gib": 5,
+        "llm_input_tokens": 8000000,
+        "llm_output_tokens": 2000000,
+        "post_context_tokens_max": 2048,
+        "total_prompt_tokens_max": 2400
+      },
+      "native_task": {
+        "id": "p08",
+        "criterion": "Esquema e IDs/citas válidos en 100% de aceptados; JSON >= 0.99 tras un reintento; Apoyo textual/atribución >= 0.90 en auditoría doble; todos los gates científicos comunes.",
+        "command": null,
+        "verify": null,
+        "evidence": "phases/P08/receipt.json",
+        "timeout": 77760,
+        "attempts": 2
+      },
+      "command_binding": null,
+      "verify_binding": null
+    },
+    {
+      "id": "P09",
+      "title": "ROME: primero respuestas directas Ridge/CatBoost, después destilación y MoE BFI-2",
+      "depends_on": [
+        "P08"
+      ],
+      "status": "requires_materialization",
+      "experiment_ids": [
+        "Q0",
+        "Q1-M",
+        "Q1-I",
+        "Q1-B",
+        "Q1-B+U",
+        "Q2",
+        "Q3",
+        "Q3-no-aux",
+        "Q3-P"
+      ],
+      "reusable": [
+        "Trainer_primitives",
+        "masked_loss",
+        "frozen_post_embeddings"
+      ],
+      "required_implementations": [
+        "label_free_questionnaire_generation",
+        "official_inventory_keys",
+        "Q1_Ridge_CatBoost_nested",
+        "Q1_verifier",
+        "after_P09a_question_conditioned_network",
+        "after_P09a_dense_MoE",
+        "regression_multitask_masked_loss",
+        "train_local_priors",
+        "rome_verifier"
+      ],
+      "acceptance": [
+        "Q1 direct-response Ridge/CatBoost comparisons complete before implementing Q2/Q3",
+        "BFI2-60 versus ROME-MBTI60 and IPIP50; all individual and complementary",
+        "Generator accepts no target labels; official keys and missing masks verified",
+        "Dense MoE, five continuous heads, item auxiliary masked loss",
+        "Only internal CV chooses features, hyperparameters, components and fusion weights",
+        "No external scores between contracts; cumulative budgets enforced"
+      ],
+      "completion_rule": "Todos los experimentos válidos y gates terminados; mejora de RMSE no requerida; dependencia obligatoria bloqueada impide complete científico.",
+      "budget": {
+        "cpu_job_hours": 20,
+        "gpu_hours": 24,
+        "wall_hours": 36,
+        "new_disk_gib": 8,
+        "llm_input_tokens": 16000000,
+        "llm_output_tokens": 4000000,
+        "total_prompt_tokens_max": 4096,
+        "post_context_tokens_max": 2048
+      },
+      "native_task": null,
+      "command_binding": null,
+      "verify_binding": null,
+      "excluded_experiments": [
+        "Q4-label-conditioned",
+        "stochastic_reliability",
+        "top-k-routing"
+      ],
+      "native_tasks": [
+        {
+          "id": "p09a",
+          "criterion": "Direct responses as features; nested Ridge/CatBoost; labels absent in generation; Q1 sealed before MoE implementation",
+          "command": null,
+          "verify": null,
+          "evidence": "phases/P09a/receipt.json",
+          "timeout": 77760,
+          "attempts": 2,
+          "depends_on_receipt": "P08"
+        },
+        {
+          "id": "p09b",
+          "criterion": "BFI2 dense MoE regression with masked multitask loss; sealed Q1 receipt and all gates verified",
+          "command": null,
+          "verify": null,
+          "evidence": "phases/P09b/receipt.json",
+          "timeout": 38880,
+          "attempts": 2,
+          "depends_on_receipt": "P09a"
+        }
+      ],
+      "subphase_budgets": {
+        "P09a": {
+          "cpu_job_hours": 12,
+          "gpu_hours": 16,
+          "wall_hours": 24,
+          "new_disk_gib": 5
+        },
+        "P09b": {
+          "cpu_job_hours": 8,
+          "gpu_hours": 8,
+          "wall_hours": 12,
+          "new_disk_gib": 3
+        }
+      }
+    },
+    {
+      "id": "P10",
+      "title": "Evaluación y consolidación",
+      "depends_on": [
+        "P09"
+      ],
+      "status": "requires_materialization",
+      "experiment_ids": [
+        "phase_procedures",
+        "final_selector",
+        "preregistered_ablations"
+      ],
+      "reusable": [
+        "metrics",
+        "paired_bootstrap",
+        "reporting"
+      ],
+      "required_implementations": [
+        "sealed_evaluation_aggregator",
+        "final_export",
+        "final_verifier"
+      ],
+      "acceptance": [
+        "Sellado anterior a scores externos",
+        "Cinco folds/máscaras originales",
+        "Informe completo y CSV test sin evaluar/enviar"
+      ],
+      "completion_rule": "Todos los experimentos válidos y gates terminados; mejora de RMSE no requerida; dependencia obligatoria bloqueada impide complete científico.",
+      "budget": {
+        "cpu_job_hours": 12,
+        "gpu_hours": 2,
+        "wall_hours": 16,
+        "new_disk_gib": 4
+      },
+      "native_task": {
+        "id": "p10",
+        "criterion": "Sellado anterior a scores externos; Cinco folds/máscaras originales; Informe completo y CSV test sin evaluar/enviar; todos los gates científicos comunes.",
+        "command": null,
+        "verify": null,
+        "evidence": "phases/P10/receipt.json",
+        "timeout": 51840,
+        "attempts": 2
+      },
+      "command_binding": null,
+      "verify_binding": null
+    }
+  ],
+  "study_revision": "2-rome-bfi2",
+  "execution_contracts": [
+    {
+      "id": "A",
+      "phase_tasks": [
+        "P00",
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P08",
+        "P09a"
+      ],
+      "external_scores_released": false,
+      "full_MoE_implementation_allowed_before_completion": false
+    },
+    {
+      "id": "B",
+      "depends_on_receipt": "A/P09a",
+      "requires_new_scientific_code_implementation_after_P09a": true,
+      "phase_tasks": [
+        "P09b",
+        "P10"
+      ],
+      "budget": "remaining_from_A_not_reset",
+      "prior_source_hashes_must_match": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+# Ejecución científica vigente
+
+Actualizado el12/12/2026. El objetivo completo sigue activo, sin dependencia humana.
+
+- Q1 BFI-2 Ridge/CatBoost ya ejecuta44 configuraciones y19 procedimientos con nested CV5×3 en `q1_bfi2_first_v10`. Los1288 archivos de respuestas train están aceptados y fueron cargados/verificados realmente. La comparación aún no termina; ROME todavía no se implementa.
+- `teacher_bfi2_v5_chunk09_test_remainder` genera los323 autores de test sin etiquetas, como único trabajo GPU. Sus features no intervienen en el ajuste CV de Q1.
+- `autonomous_core_v6` continúa P00/P01/P02/P03 con el supervisor existente. P00 aceptado. La auditoría P02 conserva400 votos originales comprobados; falló.9 y se mantiene el fallbackM4 cero.
+- El contrato C0 anterior terminó P00/P01. Los siete procedimientos de texto autodescriptivo terminaron y están aceptados; ninguno mejora al base. Se conservan todos los negativos y contrastes, en [su informe](results/AUTODESCRIPTIVE_TEXT_V5.md).
+- Los retardos nativos mostraron el error real «Selected model is at capacity». El certificado BFI-2 se aceptó en el siguiente intento, sin generar de nuevo. La revisión de asignación de recursos registra62 llamadas ya consumidas y35 unidades pendientes con dos revisiones cada una:132 total,600s por revisión. Fuentes previas, consumo y fecha original conservados; CPU/GPU/RAM/disco/tiempo/presupuesto económico y todas las garantías científicas intactos.
+- Otros inventarios: generador por batches implementado y cuatro pruebas superadas;64 casos técnicos reales sobre32 contextos train,4038 tokens de prompt y962 de gramática como máximos. No son respuestas inferidas ni validación psicológica. Cuatro planes preparados, aún sin lanzar.
+
+Los358 registros descriptivos contienen controles y versiones repetidos; no son358 experimentos independientes. El mínimo observado28,3153 incluye MBTI cuyo auditado de fuente falló: no promueve por sí solo un modelo final. Se mantienen los folds, máscaras, cross-fitting completo, selección exclusivamente interna y protección de etiquetas de test. Las decisiones tras scores externos son exploratorias.
+
+Siguen pendientes la integración P04–P10, arquitecturas semánticas restantes, híbrido, evidencias LLM, generación/comparación de todos los inventarios, ROME y consolidación final. Un contrato finito completo no equivale al estudio terminado.
+
+Estado operativo verificable y próximos pasos: `experiments/results/research_bigfive_v1/agent_continuation.json`.

@@ -1,0 +1,6 @@
+test_exact_accepted_training_reuse_and_no_generation_or_test_access (experiments.research.diagnostics.test_rome_hybrid_hook.FormalRomeHookTests.test_exact_accepted_training_reuse_and_no_generation_or_test_access) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.151s
+
+OK

@@ -1,0 +1,37 @@
+{
+  "created": 1797096229.8925025,
+  "source_accepted_runs": [
+    {
+      "run": "matched_kernel_late_v5",
+      "source": "numerical_kernels_independent_v5/kernels",
+      "accepted_evidence": [
+        {
+          "task": "matched-kernel-late",
+          "file": "experiments/results/research_bigfive_v1/matched_kernel_late_v5/kernels.json",
+          "sha256": "ec72877a029f26824edac40ff35e2b5b07e9192b94581ae04b72dae588bd61b7"
+        }
+      ]
+    },
+    {
+      "run": "matched_kernel_ablations_v5",
+      "source": "numerical_kernel_ablations_v5/kernels",
+      "accepted_evidence": [
+        {
+          "task": "matched-kernel-ablations",
+          "file": "experiments/results/research_bigfive_v1/matched_kernel_ablations_v5/ablations.json",
+          "sha256": "da1946966a5a2d5cb6e15a6020cf17738596562dba3c3d0e1f5f2a475a356942"
+        }
+      ]
+    }
+  ],
+  "actual_links": 6028,
+  "actual_raw_block_links": 125,
+  "actual_fixed_alpha_grid_links": 5903,
+  "exhaustive_link_manifest_sha256": "ff8554f4c6932a570afc718e70730e5f5a298ca8128786c38db1f5067981ebea",
+  "key_guard": "original full source/feature/fit/valid/seed and for grids target/mask/geometry/alpha signatures, unchanged numerical code",
+  "existing_target_files_overwritten": 0,
+  "new_fits_or_embeddings": 0,
+  "source_code_modified": false,
+  "actual_speedup_not_measured": true,
+  "original_nested_protocol_unchanged": true
+}

@@ -1,0 +1,18 @@
+{
+  "updated": 1797079709.2643278,
+  "action": "Preserve original BF I2 generation; reduce model reloads and native metadata input with two original roster checkpoints",
+  "new_plans_sha256": {
+    "docs/autonomy/research/TEACHER_BFI2_TRAIN_REMAINDER_V6.md": "277ba74640857e51139bb16c7a00cf0169fb2f8882ec41a9a790d39d53a6e63c",
+    "docs/autonomy/research/TEACHER_BFI2_TEST_REMAINDER_V6.md": "b55948019fbdbffc7a68e2867c376456acdc9b1dd2512866a57246c7a56c6c8e"
+  },
+  "new_adapter_sha256": "1dee54418a5adf6082e2dabca4c89ec11fcd0f15ce1376ece5e701bac4e7ea82",
+  "original_teacher_sha256_unchanged": "c2d9c91528aea77752f1b00063c9a5a15b7d658e2f7451ab9706d0a399f25126",
+  "source_preflight_sha256": "5a8dcb76cf7fbfb5985f82c750a833e244675b6773edf0a8a419a145808e1d37",
+  "preflight_body_verification_method_unchanged_after_coverage_metadata_updates": true,
+  "plans_started": false,
+  "original_generation_signatures_or_nested_protocol_changed": false,
+  "budget_allocation_changed": false,
+  "supervisor_changed": false,
+  "scope_negative_test_sha256": "1bf4a6a3de9163ac262873e64ac0cbae70464ed9734842333e4062d7bab8f09e",
+  "final_adapter_sha256": "1dee54418a5adf6082e2dabca4c89ec11fcd0f15ce1376ece5e701bac4e7ea82"
+}

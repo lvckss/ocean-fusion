@@ -1,0 +1,11 @@
+{
+  "time": 1796875424.6308858,
+  "reason": "Explicit exhaustive evidence requested by native review; no scientific sources, prompts, models, caps or outputs changed. New CPU-only verifier, zero new LLM generations. Prior terminal veto and frozen source snapshot retained.",
+  "new_files": {
+    "docs/autonomy/research/QUESTIONNAIRE_PILOT_CERTIFICATE_PLAN.md": "15224b9a202ec22f1162b0dc593521f4281c9c9c19479b72db9d088a7d4d2206",
+    "experiments/research/diagnostics/questionnaire_certificate.py": "710ee4a7184e081ae32e7ee1f1668076021a80e29a401edb328fcb62cb207bcc"
+  },
+  "source_pilot_verdict": "blocked_insufficient_explicit_receipt_evidence",
+  "numerical_training_still_halted": true,
+  "human_intervention_required": false
+}

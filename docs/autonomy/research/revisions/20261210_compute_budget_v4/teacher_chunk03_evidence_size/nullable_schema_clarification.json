@@ -1,0 +1,22 @@
+{
+  "time": 1796935614.7083788,
+  "real_veto": "Certificate reviewers incorrectly required60 finite items; existing parse_response always accepts null abstentions. They also interpreted empty prior_reviews in a new controller as absent archived history.",
+  "original_parser_unchanged": true,
+  "new_finite_minimum": null,
+  "original_finite_minimum": 0,
+  "raw_responses_or_masks_modified": false,
+  "original_failures_preserved": true,
+  "new_certificate_source_sha256": "147c5b55fa107dc5b260d0f23241160585b504353e8eb7c0b589018291e5b7e6",
+  "plans": [
+    {
+      "plan": "docs/autonomy/research/TEACHER_BFI2_V5_CHUNK03_CERTIFICATE03.md",
+      "sha256": "9cc63a65cc6f68e3e1e67138a3d6d3303a145f0169609c4a20140c73a34e9ab1",
+      "offset": 0
+    },
+    {
+      "plan": "docs/autonomy/research/TEACHER_BFI2_V5_CHUNK03_CERTIFICATE04.md",
+      "sha256": "d3c941ef37c24273ff6bb829acf57f8c2b4ab3466e1e45175671e0ef0fd7595a",
+      "offset": 128
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "created": 1797110599.6695836,
+  "wall_seconds_between_snapshots": 190.90018844604492,
+  "actual_new_global_only_wait_seconds": 573.6537577876845,
+  "P08_active_wall_increment_seconds": 0.0,
+  "P09_active_wall_increment_seconds": 190.83294777801285,
+  "note": "P09 still includes original MBTI TRAIN waiting and actual producer compute; new three waiting jobs increment global only. No past charge erased.",
+  "created_and_limits_unchanged": true,
+  "actual_live_new_waiting_commands": {
+    "teacher_ipip50_test_v8": {
+      "command": {
+        "pid": 2194617,
+        "identity": [
+          "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+          "3853327"
+        ],
+        "started": 1797110135.1033676,
+        "step": 0
+      },
+      "actual_gpu_state": {
+        "time": 1797110589.9761736,
+        "predecessor": [
+          1866350,
+          [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "3391511"
+          ]
+        ],
+        "predecessor_verified_live": true,
+        "actual_GPU_processes": [
+          1493759
+        ],
+        "status": "waiting_for_gpu",
+        "waiting_is_not_GPU_compute": true,
+        "original_one_GPU_job_preserved": true
+      },
+      "actual_phase_producer_not_started": true
+    },
+    "teacher_rome_mbti60_test_v8": {
+      "command": {
+        "pid": 2197641,
+        "identity": [
+          "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+          "3856209"
+        ],
+        "started": 1797110163.9205348,
+        "step": 0
+      },
+      "actual_gpu_state": {
+        "time": 1797110598.7693408,
+        "predecessor": [
+          2194616,
+          [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "3853324"
+          ]
+        ],
+        "predecessor_verified_live": true,
+        "actual_GPU_processes": [
+          1493759
+        ],
+        "status": "waiting_for_gpu",
+        "waiting_is_not_GPU_compute": true,
+        "original_one_GPU_job_preserved": true
+      },
+      "actual_phase_producer_not_started": true
+    },
+    "evidence_generation_v8": {
+      "command": {
+        "pid": 2199219,
+        "identity": [
+          "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+          "3858599"
+        ],
+        "started": 1797110187.8215287,
+        "step": 0
+      },
+      "actual_gpu_state": {
+        "time": 1797110594.558461,
+        "predecessor": [
+          2197640,
+          [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "3856206"
+          ]
+        ],
+        "predecessor_verified_live": true,
+        "actual_GPU_processes": [
+          1493759
+        ],
+        "status": "waiting_for_gpu",
+        "waiting_is_not_GPU_compute": true,
+        "original_one_GPU_job_preserved": true
+      },
+      "actual_phase_producer_not_started": true
+    }
+  },
+  "usage_end": {
+    "time": 1797110599.6163979,
+    "usage": {
+      "created": 1796858587.6563814,
+      "limits": {
+        "cpu_job_hours_max": 160,
+        "cpu_threads_max": 4,
+        "cpu_core_hours_upper_bound": 640,
+        "gpu_hours_max": 60,
+        "active_wall_hours_max": 200,
+        "new_disk_gib_max": 60,
+        "elapsed_seconds_max": 2419200,
+        "rss_gib_max": 16,
+        "vram_gib_absolute_max": 10,
+        "vram_capacity_fraction_max": 0.85,
+        "gpu_processes_max": 1,
+        "codex_calls_max": 132,
+        "review_attempts": 2,
+        "codex_timeout_seconds": 600,
+        "api_spend_eur_max": 0,
+        "llm_input_tokens_max": 24000000,
+        "llm_output_tokens_max": 6000000,
+        "author_context_tokens_max": 16384,
+        "output_tokens_per_call_max": 1024,
+        "local_llm_tokens_advisory": true
+      },
+      "spent": {
+        "active_wall_hours": 38.21519892279366,
+        "cpu_job_hours": 20.88587841151518,
+        "input_tokens": 6901619,
+        "output_tokens": 1940068,
+        "gpu_hours": 11.579654707689942,
+        "fits": 663466
+      },
+      "phase_spent": {
+        "P08": {
+          "input_tokens": 554154,
+          "output_tokens": 48616,
+          "active_wall_hours": 2.851467671748603,
+          "gpu_hours": 1.799684658455556,
+          "cpu_job_hours": 0.28258114164472115,
+          "fits": 695
+        },
+        "P01": {
+          "active_wall_hours": 5.47944325100342,
+          "cpu_job_hours": 5.47944325100342,
+          "fits": 177030
+        },
+        "P00": {
+          "active_wall_hours": 0.00797872434639026,
+          "cpu_job_hours": 0.00797872434639026
+        },
+        "P07": {
+          "active_wall_hours": 3.2318628120282336,
+          "gpu_hours": 0.0011157420300070143,
+          "cpu_job_hours": 3.230747069998227,
+          "fits": 8652
+        },
+        "P09": {
+          "active_wall_hours": 16.061628634567153,
+          "gpu_hours": 9.718565648352742,
+          "input_tokens": 6339702,
+          "output_tokens": 1887443,
+          "cpu_job_hours": 1.7204313833352445,
+          "fits": 6495
+        },
+        "P06": {
+          "fits": 32578,
+          "active_wall_hours": 1.4216837453238025,
+          "cpu_job_hours": 1.4216837453238025
+        },
+        "P10": {
+          "active_wall_hours": 3.789158944629081e-05,
+          "cpu_job_hours": 3.789158944629081e-05
+        },
+        "P02": {
+          "fits": 2730,
+          "active_wall_hours": 0.02886714496517269,
+          "cpu_job_hours": 0.02886714496517269
+        },
+        "P03": {
+          "fits": 427825,
+          "active_wall_hours": 5.837050550745612,
+          "cpu_job_hours": 5.837050550745612
+        },
+        "P04": {
+          "fits": 4601,
+          "active_wall_hours": 2.4789419470818594,
+          "cpu_job_hours": 2.4789419470818594
+        },
+        "P05": {
+          "fits": 2860,
+          "active_wall_hours": 0.3101858172885939,
+          "cpu_job_hours": 0.3101858172885939
+        }
+      },
+      "budget_amendment": "docs/autonomy/research/revisions/20261210_compute_budget_v4/before.json"
+    }
+  }
+}

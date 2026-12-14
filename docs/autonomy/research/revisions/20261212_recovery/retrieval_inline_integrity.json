@@ -1,0 +1,10 @@
+{
+  "time": 1797075775.6650162,
+  "plan": "docs/autonomy/research/INDEPENDENT_RETRIEVAL_V8_CERTIFICATE.md",
+  "sha256": "8627a8ff859d5b9deb0f6b2ecf043f4fad196f49cf2b8ecfbf5a5a570ede3994",
+  "old_veto_preserved": true,
+  "complete_procedures_reused": 64,
+  "new_model_fits": 0,
+  "new_supervisor": false,
+  "actual_integrity_checks_exported_not_relaxed": true
+}

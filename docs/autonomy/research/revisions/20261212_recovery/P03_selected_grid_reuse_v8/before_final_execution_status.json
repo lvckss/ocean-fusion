@@ -1,0 +1,544 @@
+{
+  "schema_version": 6,
+  "timestamp": 1797109923.8306882,
+  "status": "accepted_jointCPU92_and_zeroM4ablations37_exported588_coreP03live_IPIPGPUactive",
+  "supervisor": "experiments.autonomy.run",
+  "supervisor_modified": false,
+  "research_complete": false,
+  "human_dependency": false,
+  "human_validation": false,
+  "human_review_optional_posthoc": true,
+  "user_permission_pending": false,
+  "economic_spending_authorized": false,
+  "runs": {
+    "autonomous_core_v6": {
+      "run": "autonomous_core_v6",
+      "status": "running",
+      "current": "attempts/p03-01",
+      "accepted": [
+        "p00",
+        "p01",
+        "p02"
+      ],
+      "actual_live_command_handles": [
+        {
+          "pid": 398921,
+          "identity": [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "1483099"
+          ],
+          "started": 1797086432.816436,
+          "step": 0
+        }
+      ]
+    },
+    "rome_bfi2_v6": {
+      "run": "rome_bfi2_v6",
+      "status": "complete",
+      "current": null,
+      "accepted": [
+        "rome-bfi2-continuous"
+      ],
+      "actual_live_command_handles": [],
+      "reports": 19
+    },
+    "evidence_volume_v6": {
+      "run": "evidence_volume_v6",
+      "status": "complete",
+      "current": null,
+      "accepted": [
+        "evidence-volume"
+      ],
+      "actual_live_command_handles": [],
+      "reports": 4
+    },
+    "autodescription_audit_summary_v8": {
+      "run": "autodescription_audit_summary_v8",
+      "status": "complete",
+      "current": null,
+      "accepted": [
+        "p04-autodescription-summary"
+      ],
+      "actual_live_command_handles": [],
+      "reports": 0
+    },
+    "teacher_ipip50_train_v7": {
+      "run": "teacher_ipip50_train_v7",
+      "status": "running",
+      "current": "attempts/teacher-inventory-01",
+      "accepted": [],
+      "actual_live_command_handles": [
+        {
+          "pid": 1493759,
+          "identity": [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "2803541"
+          ],
+          "started": 1797099637.2370577,
+          "step": 0
+        }
+      ],
+      "resource_state": "device_free"
+    },
+    "semantic_selection_cpu_v7": {
+      "run": "semantic_selection_cpu_v7",
+      "status": "complete",
+      "current": null,
+      "accepted": [
+        "cpu-architecture-selection"
+      ],
+      "actual_live_command_handles": [],
+      "reports": 13
+    },
+    "retrieval_features_v8": {
+      "run": "retrieval_features_v8",
+      "status": "complete",
+      "current": null,
+      "accepted": [
+        "retrieval-feature-reuse"
+      ],
+      "actual_live_command_handles": [],
+      "completed_entries": 6
+    },
+    "teacher_rome_mbti60_train_v7": {
+      "run": "teacher_rome_mbti60_train_v7",
+      "status": "running",
+      "current": "attempts/teacher-inventory-01",
+      "accepted": [],
+      "actual_live_command_handles": [
+        {
+          "pid": 1866351,
+          "identity": [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "3391514"
+          ],
+          "started": 1797105516.9751165,
+          "step": 0
+        }
+      ],
+      "resource_state": "waiting_for_gpu"
+    },
+    "matched_kernel_zero_mbti_v8": {
+      "run": "matched_kernel_zero_mbti_v8",
+      "status": "complete",
+      "current": null,
+      "accepted": [
+        "matched-kernel-late-zero-mbti"
+      ],
+      "actual_live_command_handles": [],
+      "reports": 16
+    },
+    "matched_kernel_ablations_zero_mbti_v8": {
+      "status": "complete",
+      "current": null,
+      "accepted": [
+        "matched-zero-mbti-ablations"
+      ],
+      "actual_live_command_handles": []
+    },
+    "teacher_ipip50_test_v7": {
+      "run": "teacher_ipip50_test_v7",
+      "status": "running",
+      "current": "attempts/teacher-inventory-01",
+      "accepted": [],
+      "actual_live_command_handles": [
+        {
+          "pid": 1999519,
+          "identity": [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "3558325"
+          ],
+          "started": 1797107185.0781686,
+          "step": 0
+        }
+      ],
+      "resource_state": "waiting_for_gpu"
+    },
+    "teacher_rome_mbti60_test_v7": {
+      "run": "teacher_rome_mbti60_test_v7",
+      "status": "running",
+      "current": "attempts/teacher-inventory-01",
+      "accepted": [],
+      "actual_live_command_handles": [
+        {
+          "pid": 2001701,
+          "identity": [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "3561449"
+          ],
+          "started": 1797107216.323504,
+          "step": 0
+        }
+      ],
+      "resource_state": "waiting_for_gpu"
+    },
+    "evidence_generation_v6": {
+      "run": "evidence_generation_v6",
+      "status": "running",
+      "current": "attempts/evidence-generation-01",
+      "accepted": [],
+      "actual_live_command_handles": [
+        {
+          "pid": 2004205,
+          "identity": [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "3564021"
+          ],
+          "started": 1797107242.036327,
+          "step": 0
+        }
+      ],
+      "resource_state": "waiting_for_gpu"
+    },
+    "joint_cpu_v8": {
+      "status": "blocked",
+      "current": "attempts/joint-cpu-all28-01/review-01",
+      "accepted": [],
+      "actual_live_command_handles": []
+    },
+    "joint_cpu_v9_certificate": {
+      "status": "blocked",
+      "current": "attempts/joint-cpu-all28-certificate-01/review-01",
+      "accepted": [],
+      "actual_live_command_handles": []
+    },
+    "joint_cpu_v10_certificate": {
+      "status": "complete",
+      "current": null,
+      "accepted": [
+        "joint-cpu-all28-certificate"
+      ],
+      "actual_live_command_handles": []
+    }
+  },
+  "accepted_since_previous_status": [
+    "rome_bfi2_v6",
+    "matched_kernel_zero_mbti_v8"
+  ],
+  "Q1_actual_comparison_complete": true,
+  "Q1_current_plan": "docs/autonomy/research/Q1_BFI2_FIRST_V10.md",
+  "Q1_run": "q1_bfi2_first_v10",
+  "Q1_configurations": 44,
+  "Q1_required_procedures": 19,
+  "neural_ROME_implemented": true,
+  "BFI2_native_accepted_train_authors": 1288,
+  "BFI2_test_authors_still_required": 0,
+  "all_three_inventories_still_required": true,
+  "folds": {
+    "outer": 5,
+    "inner": 3,
+    "original_author_assignments_and_masks_preserved": true,
+    "observed_targets": 6404
+  },
+  "test_labels_used": false,
+  "external_scores_used_for_selection": false,
+  "external_reports_exploratory": true,
+  "corpus": "C0",
+  "C1_allowed": false,
+  "P02_source_quality_passed": false,
+  "P02_quality_threshold_unchanged": 0.9,
+  "P02_consensus_not_human_accuracy": 0.24,
+  "P02_original200_samples400_votes_reuse_verified": true,
+  "formal_P03_MBti_policy": "registered_zero_M4_fallback",
+  "independent_raw_MBti_scores_not_formal_quality_approval": true,
+  "fit_count_limit_removed": true,
+  "local_token_counts_advisory": true,
+  "native_calls_spent": 85,
+  "native_calls_allocation": 132,
+  "usage_created": 1796858587.6563814,
+  "cumulative_spent": {
+    "active_wall_hours": 37.440930556839405,
+    "cpu_job_hours": 20.737496098827627,
+    "input_tokens": 6735786,
+    "output_tokens": 1891626,
+    "gpu_hours": 11.579654707689942,
+    "fits": 650513
+  },
+  "review_allocation_revision": "docs/autonomy/research/revisions/20261212_recovery/native_review_allocation_v6/change.json",
+  "review_delay_actual_error": "Selected model is at capacity. Please try a different model.",
+  "review_delay_not_training_failure": true,
+  "native_BFI2_certificate_reaccepted_without_new_generation": true,
+  "scientific_aggregate_rows": 588,
+  "aggregate_versions_not_independent_replications": true,
+  "autodesc_text_negative_report": "docs/autonomy/research/results/AUTODESCRIPTIVE_TEXT_V5.md",
+  "remaining_inventory_generator_implemented": true,
+  "remaining_inventory_generator_started": true,
+  "remaining_inventory_actual_unit_tests_passed": 4,
+  "remaining_inventory_actual32_train_context_schema_cases": 64,
+  "remaining_inventory_schema_max_prompt_tokens": 4038,
+  "remaining_inventory_schema_max_grammar_tokens": 962,
+  "remaining_inventory_schema_is_not_LLM_quality_validation": true,
+  "original_supervisor_and_all_scientific_protocol_conditions_preserved": true,
+  "P00_P01_P02_core_native_accepted": true,
+  "P03_running": true,
+  "Q1_all_four_individual_families_complete": true,
+  "Q1_actual_completed_reports_at_snapshot": 19,
+  "style_rbf_all4_native_accepted": true,
+  "P04_exact_count_integration_implemented": true,
+  "P04_exact_count_integration_tests": 5,
+  "P04_source_audit_samples_prepared": 150,
+  "P04_source_audit_actual_votes": 300,
+  "P04_full_phase_started": false,
+  "original_semantic_and_pooling_MLP_CPU_running": false,
+  "actual_MLP_input_preflight_components": 8,
+  "actual_MLP_integration_tests": 3,
+  "actual_partial_real_MLP_contexts_audited": 86,
+  "actual_partial_real_MLP_checkpoints_audited": 1204,
+  "actual_MLP_postencoder_calls": 0,
+  "MLP_CPU_CUDA_equivalence_claimed": false,
+  "MLP_GPU_checkpoint_aliasing": false,
+  "semantic_MLP_CPU_all13_native_accepted": true,
+  "pooling_MLP_CPU_all13_native_accepted": true,
+  "BFI2_native_accepted_all_authors": 1611,
+  "BFI2_training_features_unchanged_after_test_generation": true,
+  "P04_source_audit_running": false,
+  "actual_historical_CUDA_checkpoints_verified": 1008,
+  "actual_historical_CUDA_checkpoints_compatible": 1008,
+  "P05_shared_HTSA_forecast_additional_GPU_hours": 6.088562071821641,
+  "P05_historical_GPU_local_allocation_hours": 2,
+  "P05_local_allocation_revision_pending_terminal_contract_boundary": true,
+  "old_neural_full_contexts_have_different_anchor_requests": true,
+  "old_neural_fit_level_cache_still_compatible": true,
+  "ROME_implemented": true,
+  "ROME_run": "rome_bfi2_v6",
+  "ROME_actual_predictive_comparison_complete": true,
+  "ROME_supervisor_started": true,
+  "ROME_GPU_status": "finished_native_accepted",
+  "new_human_dependency": false,
+  "current_next_actions": [
+    "CURRENT: zero-M4all37blockablations COMPLETE/NATIVE ACCEPTED, receiptf696cae4ce1c2e9c655aff177f5a830a243f903070658166075c3aa384506d7a. Actual185outermaskchecks120fusions720completecrossfits+160latecontexts1440latebranchcrossfits,NoNewFitsverifier,noCUDA. All37reports+36basecontrasts+60full-reference/KernelLatecontrols exported, aggregate588versions/repeatedcontrols. Droppingwords worsensindividualkernel+.190716,lateGlobal+.174880,lateTrait+.134510; style removalKernel+.189560CI[+.093392,+.284763]. Charsremovalkernel-.003138CI[-.073652,+.061149]; bestblockpointbase+kernelwithoutcharsglobal28.8985257 notselectedwinner. DroppingM4zero isregularization/priorcontrol, NOTMBTIinformationeffect. ReportKERNEL_ABLATIONS_ZERO_MBTI_V8.md. FulloriginaladaptiveP03stillrunning unchanged; do notforgeitsreceipt ormarkfullstudycomplete.",
+    "CURRENT: joint_cpu_v10_certificate COMPLETE/NATIVE ACCEPTED92procedures, receipt29609432df5448f2cd81551f6ffaef96ed1359745b0960e90ab1bb79008b299a. V8/V9nativevetoes preserved, resolvedonlytest/resourceJSONomissions withunchangedfullverifier/no primitivefits. All28CPUbranches kept,460outermaskchecks320jointcontexts25260crossfitreferences/560distinctscopes+160CPUcontexts2240checkpointrefs. Purememo33260hits. FulljointGLOBAL28.8749743907 delta-.1007747473 CIconditional[-.19418337,-.00342918];trait28.9483557015. Lowestdescriptivenewadmitted28.8681454758 without-group-questionnaire-global (notfinalselection); vsfull -.0068289 CI[-.01900365,+.00486703]. RemoveKernelgroupglobal +.077794CI[+.01404297,+.14271207]; no causal/confirmatoryclaim. All92reports+91basecontrasts+94ablation/modecontrols exported, aggregate551rows inclversions/duplicatecontrols,77uniqueOOFhashesnotindependentreps. ReportJOINT_CPU_ALL28_V10.md. FullP03adaptive/P04/formalGPUhybrid/allinventoriesP09/evidence/P10stillrequired; do notcallwholegoalcomplete.",
+    "NEXT: originalcoreP03 command398921 STILLVERIFIEDLIVE; no restart forobservationtimeout. Rootbaselinecompletecache andnativeprimitivecoverage nowexhaustivelychecked: no existingprivate baseline.joblib missing, and zero missing style/fits .npy orlexical_cv/.npz orlexical_grams/.npz. Do not repeat wholecacheunion scans. Actualcoverage undercontinuation_after_129_v10/actual_native_primitive_cache_coverage.json. Bottleneck is expensive nestedadaptive base+F1, not F2individual. If optimizing, investigate originalnative selected fit_predict recomputation: cached_grid cachesfullgrids butselectedpointfit_predict alwaysrefits; calibration precedes finalselect_family fullgrids. Any prewarming/grid-slice optimization must retain EXACT fit/valid/labels/masks/config/source, proveactual numericalequivalence and realcostbenefit BEFORE orderly technicalswitch undernewfrozencontract; neverhotpatchactivecode, alterCV orfakeacceptedphase. Existing parent/link+CachedStudy pattern suffices, no supervisor/framework replacement.",
+    "NEXT: resolve prospective resource WAITING ACCOUNTING issue before phasebudgets become a technicalblock. Current wait_for_gpu is correctlyoneGPU but each queuedworker chargesidle wait toP09/P08 active_wall. ActualIPIPtimings+explicit NOTmeasuredROMEscenario undercontinuation_after_129_v10/actual_queue_wait_accounting_forecast.json indicate futurephasewallpressure despiteGPU/CPUbudget. PreserveALLpastcharges/created/limits; do notresetresources. Consider orderly stop ONLYunstartedqueuedtest/evidenceworkers viaexisting supervisor, newhash-auditedcontracts usingexistingwaithelper withBudget(study,phase=None) forglobalwait ONLY; producer continuesoriginalphasecompute accounting. Do notstopcurrentIPIPorMBTItrain forobservationtimeout. Chainnewwholeworker identities; resourcewaiting notscientificsuccessgate. Evidenceconsumercurrentlyhardcodes evidence_generation_v6: anynewoutname needsactualnativeacceptedproducer discovery inexistingevidence_reuse reader (futureinactiveintegration only), preservingrawnegative/support/sourcechecks. No source/decoder/scientificprotocol/budgetcap change ornewinfrastructure. This is measuredresourceaccounting optimization, notnewapprovalgate; nohumanintervention.",
+    "NEXT: IPIP50TRAIN actualGPUgenerating; originalROME-MBTI60TRAIN waitswholeIPIPworker1493757 identityboot9e024d10-4eb5-440f-9cf9-808e43f06ef1/startticks2803536. RemainingGPUqueue currently IPIPtestV7->MBTItestV7->E1/E2v6(planV7), actualwaitingcommandsalive, noCUDA. All77Q1 plan/method alreadyimplemented: startCPU31procedures/77configs IMMEDIATELYwhenbothTRAINinventories genuinelynativeaccepted, do notwaittestrosters. BFIall1611accepted reused. All77 accepted_inventory dynamicallydiscoversacceptedteacher-inventory runs. No fabricatedresponseauthors orsource-maskaliases.",
+    "NEXT: P04 exactcountintegration+150sample300voteaudit accepted andcachedqualitycopied. AUTONOMOUS_P04_CACHED_V6.md prepared, requiresgenuinecoreP03acceptance; do notforge/copydone. AfterP03nativeacceptance launchusingexistingcached_core, thenfullP05/P06/P07/P08/P09/P10lineage. FullP05AllArchitectureStudyV8 retainsall16architectures inforwardpool and67procedures; standaloneGPU37 andfullP05plans preparedNOTlaunched. NeedlocalGPUallocationbasedreal6.336hforecastvsoldP05GPU2h atactualterminalsource-contractboundary; originalspent/date/globalcaps retained. PHASESprotectedbycurrentlivecontracts: do noteditfrozeninputs midrun.",
+    "NEXT: P06/P07/final integration retrieval_cached_study.py alreadyimplemented+4actualtests, cachedfeatureproducer nativeaccepted sixselections/9666author-selectionpairs/12Gramsfold0bitexact. Actual18componentfactoryreplay360contexts90outerarraysbitexact done; no claimfullphasecomplete. Preserveabsoluteancestorartifactresolution andstrictoldsource/hashproofs; P09descendants borrowacceptedcanonicalquestionnaires withNOauditregeneration. OriginalcanonicalE1/E2producercontexts3222complete CPUreferencechecked, actualgenNOTstarted. Itmaystoponoriginalschema/one-retry/support/budgetconditions; preserveE0fallback andcontinueindependentwork. Afterfuturebudgetrevision verifycriticalmethod/data compatibility ratherthanblindlyrerunembeddings/responses becauseoldresourcefileSHAchanged.",
+    "CURRENT: ROME19already complete/nativeaccepted afterQ1BFI19accepted, unchanged26configs/fullNoNewFitsverifier. ReportROME_BFI2_V6.md. Q0controlnoquestionnaire28.8967345,Q2global28.9007677 vsQ0+.004033CIincludes0; no teacherbenefitshown. Historicaljoint28.85786255 procedure actuallyaudited25semanticcontexts/68procedures340fit-scopes andNOTcompatiblecurrentfull tunedbranchcrossfit; retainitsownouterevaluation, doNOTclaimeexternallabelleakage. Raw28.3152955MBTIsourcefailedexcluded. Currentnewadmittedminimum28.8681455 is exploratory, notindependentwinner. Conditionalbootstrapdoesnotrefit/correctadaptivity or multiplicity.",
+    "INVARIANTS: original5outerseed20261125/3inner,1288train323test6404finite36missingvalidzero; fit-localtransforms andcompletebranchcrossfit. NOtestlabels/outerOOFoptimization. Corpus376/752actualfavorable.4042553<.95 (old.53narrativewrong), C0retained. P02actual200/400favor.24<.9,M4zero andauxexcluded. Humanreviewoptionalonly, nohumanvalidationclaim. No purchases/no userquestions/localtechnicaldecisionsautonomous. Existingexperiments.autonomy.run UNCHANGED. Userlatestautonomy/compute/reportinginstructions supersede obsolete goal fitcap/OOFsealing text. GoalACTIVE/fullresearchincomplete; no goalpause/block forwaiting."
+  ],
+  "ROME_individual_partial_results": [
+    {
+      "experiment": "base",
+      "metrics": {
+        "RMSE_global": 29.008213364837072,
+        "RMSE_medio": 28.975749137994775,
+        "por_rasgo": {
+          "agreeableness": 29.619559545324943,
+          "openness": 27.00018581385719,
+          "conscientiousness": 29.22177570503028,
+          "extraversion": 28.193576156513398,
+          "neuroticism": 30.84364846924805
+        },
+        "MAE_por_rasgo": {
+          "agreeableness": 25.86433041995582,
+          "openness": 22.84411334597859,
+          "conscientiousness": 25.20059043906551,
+          "extraversion": 24.272758494735346,
+          "neuroticism": 27.01079577439052
+        },
+        "Pearson_por_rasgo": {
+          "agreeableness": 0.32326433777620395,
+          "openness": 0.2356279146966447,
+          "conscientiousness": 0.2330337611055881,
+          "extraversion": 0.4098396171636701,
+          "neuroticism": 0.2967320676999477
+        }
+      },
+      "native_phase_accepted": false,
+      "predictions_sha256": "d5610225b81ce088aa7fc833608d99c65562d38fdbb438bab30a6a37ce0a5da2",
+      "fit_receipts_sha256": "28234f2076804400fad1ad212fc78b47e7c5fb3c28424f976c29a643b1597ee9",
+      "individual_only_complementarity_pending": true,
+      "external_scores_used_for_selection": false
+    },
+    {
+      "experiment": "Q0",
+      "metrics": {
+        "RMSE_global": 29.521345114425284,
+        "RMSE_medio": 29.483955054299525,
+        "por_rasgo": {
+          "agreeableness": 30.615321415296,
+          "openness": 27.303640351860857,
+          "conscientiousness": 29.77379234991501,
+          "extraversion": 28.534451010584664,
+          "neuroticism": 31.192570143841095
+        },
+        "MAE_por_rasgo": {
+          "agreeableness": 26.644942941703064,
+          "openness": 23.070987700255902,
+          "conscientiousness": 25.515916552361656,
+          "extraversion": 23.950171011159817,
+          "neuroticism": 27.174581538743595
+        },
+        "Pearson_por_rasgo": {
+          "agreeableness": 0.21344908715509753,
+          "openness": 0.20527818109970164,
+          "conscientiousness": 0.1548318144674387,
+          "extraversion": 0.36186278813959316,
+          "neuroticism": 0.2609770039736323
+        }
+      },
+      "native_phase_accepted": false,
+      "predictions_sha256": "f3c6e45e244ac181b62d4ca1d49ae5fd10111ff59b6be84ab0ac9e6bdf945e33",
+      "fit_receipts_sha256": "1f8e1642d5b83d8dcdaf614b1425230ff7cc76c4deb49da81ea6bd4af7b192c2",
+      "individual_only_complementarity_pending": true,
+      "external_scores_used_for_selection": false
+    },
+    {
+      "experiment": "Q2",
+      "metrics": {
+        "RMSE_global": 29.52029437420688,
+        "RMSE_medio": 29.479427197298584,
+        "por_rasgo": {
+          "agreeableness": 30.444347710036695,
+          "openness": 27.125328285282897,
+          "conscientiousness": 29.72892134471609,
+          "extraversion": 28.68938370858895,
+          "neuroticism": 31.40915493786827
+        },
+        "MAE_por_rasgo": {
+          "agreeableness": 26.518189404248727,
+          "openness": 22.86321751936596,
+          "conscientiousness": 25.416557560691196,
+          "extraversion": 24.044565400360586,
+          "neuroticism": 27.562918843799164
+        },
+        "Pearson_por_rasgo": {
+          "agreeableness": 0.23581413325248946,
+          "openness": 0.2246519707585028,
+          "conscientiousness": 0.15272672225959208,
+          "extraversion": 0.35114492793891017,
+          "neuroticism": 0.23484269202444572
+        }
+      },
+      "native_phase_accepted": false,
+      "predictions_sha256": "10e7f1aa2350737f9126087e121834fce2cc0b2e37cdb3c6d2513291b6f32cbb",
+      "fit_receipts_sha256": "1219f2b3c595beebdcd9d9912bec4958e18fab0dde8fd082bf32b2e905be8e3a",
+      "individual_only_complementarity_pending": true,
+      "external_scores_used_for_selection": false
+    },
+    {
+      "experiment": "Q3",
+      "metrics": {
+        "RMSE_global": 29.56586579789974,
+        "RMSE_medio": 29.52774021549135,
+        "por_rasgo": {
+          "agreeableness": 30.42290248304101,
+          "openness": 27.299276092235342,
+          "conscientiousness": 29.7307159295303,
+          "extraversion": 28.729133620850163,
+          "neuroticism": 31.45667295179992
+        },
+        "MAE_por_rasgo": {
+          "agreeableness": 26.455019133120963,
+          "openness": 23.02324142940783,
+          "conscientiousness": 25.58007815680027,
+          "extraversion": 24.05273539343461,
+          "neuroticism": 27.590482363243506
+        },
+        "Pearson_por_rasgo": {
+          "agreeableness": 0.23569360849615634,
+          "openness": 0.19248218356409358,
+          "conscientiousness": 0.14477143771397893,
+          "extraversion": 0.3468431145773621,
+          "neuroticism": 0.2304974656139194
+        }
+      },
+      "native_phase_accepted": false,
+      "predictions_sha256": "bdbf71bf144db9a8ecabf6cdf440fad0c6ee55ce0144befd78d3f99efa8f83c5",
+      "fit_receipts_sha256": "e4696dec72cf2747ca75b0b29617c88895ffa0f6d07f1220cfd3b3771f1ca518",
+      "individual_only_complementarity_pending": true,
+      "external_scores_used_for_selection": false
+    },
+    {
+      "experiment": "Q3-P",
+      "metrics": {
+        "RMSE_global": 29.62377075478958,
+        "RMSE_medio": 29.582695902622806,
+        "por_rasgo": {
+          "agreeableness": 30.368156529979405,
+          "openness": 27.097929627733283,
+          "conscientiousness": 29.807410170288087,
+          "extraversion": 29.102206775844575,
+          "neuroticism": 31.537776409268666
+        },
+        "MAE_por_rasgo": {
+          "agreeableness": 26.37033305584855,
+          "openness": 23.00686781759719,
+          "conscientiousness": 25.68871111796651,
+          "extraversion": 24.718320931170663,
+          "neuroticism": 27.662386516643007
+        },
+        "Pearson_por_rasgo": {
+          "agreeableness": 0.24397228794811351,
+          "openness": 0.22088552058262967,
+          "conscientiousness": 0.13126783268071168,
+          "extraversion": 0.3105812851135737,
+          "neuroticism": 0.21942576012288326
+        }
+      },
+      "native_phase_accepted": false,
+      "predictions_sha256": "14a701f0691bc8b1f17a270a5fa143e0746d63c5d637a25d38f91ffc35d09a55",
+      "fit_receipts_sha256": "c405205211b2eb61589a0db025b13f9263671016303afe99fcdab5275d15815f",
+      "individual_only_complementarity_pending": true,
+      "external_scores_used_for_selection": false
+    }
+  ],
+  "P04_source_audit_native_accepted": true,
+  "P04_full_phase_complete": false,
+  "all77_method_implemented": true,
+  "all77_predictive_results_available": false,
+  "formal_questionnaire_reuse_adapter_implemented": true,
+  "E0_volume_native_accepted": true,
+  "E0_full_P08_complete": false,
+  "semantic_attention_method_implemented": true,
+  "semantic_attention_GPU_run_started": false,
+  "actual_selected_historical_GPU_models_newly_checked": 60,
+  "actual_primitive_caches_linked": 6028,
+  "CPU_architecture_selection_native_accepted": true,
+  "CPU_architecture_selection_procedures": 13,
+  "CPU_architecture_selection_all80_chose_Ridge": true,
+  "CPU_architecture_selection_all13_predictions_exact_existing_Ridge": true,
+  "full_P05_all16_architectures_forward_variant_prepared": true,
+  "full_P05_all16_architectures_forward_variant_executed": false,
+  "P07_feature_producer_native_accepted": true,
+  "P07_prepared_selected_components": 18,
+  "P07_original_fold0_reference_Gram_pairs": 12,
+  "P07_actual_original_cached_selected_contexts_replayed": 360,
+  "P07_actual_outer_predictions_replayed_bitexact": 90,
+  "P06_P07_final_integration_actual_synthetic_tests_passed": 4,
+  "P06_P07_final_integration_production_executed": false,
+  "neural_ROME_BFI2_native_accepted": true,
+  "neural_ROME_BFI2_completed_procedures": 19,
+  "zero_M4_kernel_late_native_accepted": true,
+  "zero_M4_kernel_late_procedures": 16,
+  "best_source_admissible_descriptive_RMSE_medio": 28.868145475826175,
+  "best_source_admissible_procedure": "without-group-questionnaire-global",
+  "best_is_questionnaire_free_control": false,
+  "zero_M4_ablations_started": true,
+  "zero_M4_ablations_complete": true,
+  "best_source_admissible_descriptive_scope": "new study blocks only; exploratory minimum not final model selection",
+  "remaining_inventory_test_generation_queued": true,
+  "E1_E2_generation_supervisor_started": true,
+  "E1_E2_actual_generation_started": false,
+  "E1_E2_GPU_status": "waiting_for_gpu",
+  "historical_joint_fusion_protocol_compatibility_checked": true,
+  "historical_joint_fusion_complete_branch_crossfit_compatible": false,
+  "historical_joint_fusion_original_outer_scope_preserved": true,
+  "historical_joint_fusion_actual_contexts_checked": 25,
+  "historical_joint_fusion_actual_procedure_outer_scopes_checked": 340,
+  "historical_joint_fusion_scope_diagnostic_evidence_sha256": "4e8e7fdce749d6219b7f2831bb8befa9ca52691c01ab0897046ec8251e57252d",
+  "historical_joint_fusion_diagnostic_report": "docs/autonomy/research/results/HISTORICAL_JOINT_PROTOCOL_V8.md",
+  "joint_CPU_all28_started": true,
+  "joint_CPU_all28_complete": true,
+  "joint_CPU_all28_procedures": 92,
+  "joint_CPU_all28_calculation_and_verification_complete": true,
+  "joint_CPU_all28_original_native_rejection_preserved": true,
+  "joint_CPU_all28_certificate_run": "joint_cpu_v10_certificate",
+  "joint_CPU_all28_native_accepted": true,
+  "best_current_without_questionnaire": true,
+  "full28_CPU_joint_global_RMSE_medio": 28.874974390660498,
+  "zero_M4_ablations_native_accepted": true,
+  "zero_M4_ablations_procedures": 37,
+  "current_IPIP_train_raw_response_files": 476,
+  "queue_wait_accounting_scenario_artifact": "docs/autonomy/research/revisions/20261212_recovery/continuation_after_129_v10/actual_queue_wait_accounting_forecast.json"
+}

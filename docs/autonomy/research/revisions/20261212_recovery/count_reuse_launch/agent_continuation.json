@@ -1,0 +1,231 @@
+{
+  "updated": 1797082582.5003219,
+  "agent_goal_active": true,
+  "user_permission_pending": false,
+  "native_run": "experiments/results/research_bigfive_v1/autonomous_c0_recovery_v5",
+  "native_plan": "docs/autonomy/research/AUTONOMOUS_C0_RECOVERY_V5.md",
+  "current_state": "autonomous_recovery_scientific_jobs_running",
+  "current_task": "attempts/p01-01",
+  "accepted": [
+    "p00"
+  ],
+  "next_actions": [
+    "Actual live scientific jobs: C0 recovery P01 (7866), autodesc_text_independent_v6 (91724), teacher_bfi2_v5_chunk08_train_remainder (212004). Verify actual command identities, never restart on observation timeout. Teacher07 is COMPLETE AND ACCEPTED,924 authors; oldGPU139692 terminal was actually checked before nextlaunch. Trainremainder scope_request is1288required/924previousnativeaccepted, exactly364remaining fixedbatch4 responses. All37kernelablations+13semanticmeans alreadyaccepted. Keep sources frozen; parent supervisor unchanged.",
+    "NEW count optimization preparation runs in existing exec session80769, actualPID261422 identity[9e024d10-4eb5-440f-9cf9-808e43f06ef1,997485]. Poll SAME session with write_stdin; no restart on observationtimeout.2/4 realfullfold validations completed(selectedwords+chars); allfour CountDocumentView stores prepared sequentially, then matched views checked against original fullfold. Traininglabels notread. Do NOT stop oldautodesc91724 or launch V7before fullprocess exit0 and full_outer_fold_equivalence.json.completeTrue. Proof is currently at docs/autonomy/research/revisions/20261212_recovery/autodesc_count_reuse/full_outer_fold_progress.json. Preserve all oldpartialmodel/kernel caches and its completedindividual29.281796; newlyexported350CSVrows include explicit nativeacceptancefalse for oldtextphase(control+individual).",
+    "After session80769 actually succeeds(exit0 incl16GiBRSS check), copy its full_outer_fold_equivalence.json to study/count_document_equivalence_v5.json, verifying full4views exact/current helper/ref/kernel/docSHAs. New AUTODESC_TEXT_INDEPENDENT_V7_COUNTS.md and autodesc_text_counts.py are staged, notstarted. CountDocumentView caches unfiltered counts plus per-document first-occurrence positions; fit-localDF/IDF and reference trainingCSR order reproduce original kernels exactly. Naive sortedcounts were NOT compatible(5e-5 float32Gram errors), preserved asnegative.4tests and32author+2fullfold cases pass. Newdriver uses samelogicalDocsignature and exact scopedexisting caches; actualverifier20fusions/120completebranchchecks plus sharedP04/globalledger. Before newlaunch request oldnativeSTOP and terminateactualoldcommand only as measured exact optimization(not timeout), afterpreserving source/state/artifacts; currentunfinishedCPUfit mayneed conservative charge from last completed fixedpoint cachemtime to actualtermination, since completed pointfits alreadycharged. Then launch newrun autodesc_text_independent_v7_counts with existing supervisor; keep allsevenprocedures/grids5x3masks. Do NOT change protectedRoot/teacher/Q1 files.",
+    "GPU audit p02_extraction_audit_v5 is NOW COMPLETE AND NATIVE ACCEPTED, old GPU21757 terminal.400 votes/200train samples; conservative consensus.24<.9, agreement.375,125disagreements,152doubtful. These are LLMconsensus metrics, not human precision. Preserve negative quality; formalP02/P03/P04 must apply unchanged exclusion/fallback, never promote rawMBTI solely by predictive RMSE or lower threshold. Independent exploratoryMBTI/kernel metrics remain retained. Teacher07 was launched only after GPUprocess exited; keep it running.",
+    "New13 actual native mean-Ridge procedures accepted at semantic_mean_ridge_cpu_v7_certificate. Originalcpu_v5 fit/verifier exited0; first nativeveto requested crossfit/CPUproof; V6actually replayed240 complete branches/40 fusion designs and exactouterpredictions with NoTraining; secondveto misattributed shared globaldelta44fits. V7 reconciled immutable snapshots: all44=P01, P05fits1740 unchanged, P05certCPU1.216sec, globaldeltas=sumphases; accepted. Allfailures and sources preserved. New13 reports exported into348CSVrows (with duplicatecontrols/recoveryversions, notindependentstudies). LUARmean native+baseglobal28.931296, othernegativesretained; all12conditional pairedbootstrap contrasts saved semantic_mean_paired_uncertainty_v5.json.",
+    "Compact roster adapter teacher_roster.py is IMPLEMENTED, TESTED AND NOW RUNNING under TEACHER_BFI2_TRAIN_REMAINDER_V6.md -> teacher_bfi2_v5_chunk08_train_remainder. Preflight128actualresponses/3356sourcefragments, SHA/context/callback mutation rejection and128-as1288scope rejection. Source/prompts/model/fixedbatch4/decoder unchanged. Fullgeneration bodyprovenance retained as hashed sidecar; nativeJSON includes actual per-author verification. Do NOT launch fallback08-14 while this runs. After its actual GPUterminal AND nativeacceptance, run Q1_BFI2_FIRST_V9.md immediately onCPU -> q1_bfi2_first_v9, then TEST_REMAINDER_V6.md -> teacher_bfi2_v5_chunk09_test_remainder onGPU inparallel. These outputnameprefixes match existing Q1loader. Need1288acceptedtrain, no missingauthor fillers; total1611/allthreeinventories remainrequired.",
+    "New37 matched kernel/late block-removal contrasts all accepted; exported335 CSV rows including reused controls/recoveryduplicates, not335 independent experiments. All36 paired author-bootstrap contrasts in kernel_ablation_paired_uncertainty_v5.json match full kernel F1/F2selector or corresponding fixed late mode. Minimum observed28.31529549765 atbase+kernel-without-style-global, only.000725 below priorF1global; conditionalCI[-.006635,.005547] includeszero. Do NOT prune style or select a winner externally. RemovingM4 degrades kernel+.58412; this does not certify psychological extractor validity.",
+    "Q1_BFI2_FIRST_V9.md is NOW the current unstarted plan. Launch immediately when all1288 originaltraining responses nativeaccepted, while323test generation continues. All44configs/19procedures unchanged. Actualcached60fusion/360branch crossfit verification and sharedledger snapshots added before anyQ1fits; tests5+3pass, alteredcalibrations/OOFpredictions rejected. No newregressor fits duringverification. Before/sourceV8 SHA reconstructed and matches priorrecord; V8neverstarted. No ROMEcode before complete nativeacceptedQ1. Full1611responses, allthreeinventories,26neuralconfigs andfullphaseintegrationstillrequired.",
+    "Retrieval all64 accepted at retrieval_independent_v9_certificate; actual source/output hash checks and9666 author-selectionpairs, no newfits. Failuresv5/v6machineinterruption/v7review/v8syntax retained. Do not retrain already compatible cases. AllscientificCSV299 include recoveryduplicates, not independentreplications.",
+    "C0 recovery contract ends atP01, not study completion. P02 source-quality audit acceptancealone is not fullpredictiveP02. Full P02-P10 integratedsuite, auxiliaries, semanticarchitectures, structuredLLM/evidence, allQ1inventories, ROMEandfinaltestinference remain incomplete. Original pipeline prerequisite needs sameRun prioracceptedphase (exceptP09bparent); future longercontract may repeatcachedP00/P01. Neverforge receipts/state.",
+    "At natural source-contract boundary, review obsolete global64 Codexcalls allocation against fullremainingstudy and measured realcomputecost. Latest user authorizes localallocation and removes arbitrarylimits. Preserve originalspent/created and alltechnicalstops, no purchase/test/protocolchange; do not modify PHASES/protected verify while liveworkers use it.",
+    "Large solver is integrated with sameconvexobjective/KKT; <=8 path and original5baselinepredictions bitexact. Baselinecompatiblecacheonly with archivedAST+actualfit/mask/label/seed evidence. Do not edit tabular.py or invalidate valuable primitivecache keys. Keep private write namespaces.",
+    "CorpusLLMaudit376samples/752votes accepted, nothumanvalidation. C1threshold.95notmet; C0continues. P02auditthreshold.9unchanged; negativequalityisvalidscientificoutcome. No externalOOFoptimization or independentbest-OOFclaim; all subsequentresearch decisions exploratory. No humanpermission or purchases.",
+    "Actual remaining native call allocation is now 10 of64. Avoid unnecessary native metadata-only retries. This allocation was for the old coarse plan; at a natural boundary revise local allocations from actual remaining scientific work/review runtime, preserving created/spent and source snapshots. Never change protected PHASES while P01/text/teacher frozen workers use it. No arbitrary fit cap applies; fits_recorded is telemetry."
+  ],
+  "technical_notes": [
+    "Top-level source_identity hashes research/*.py; use the deferred rome/ subpackage to preserve compatible A cache identities",
+    "Original core supervisor and numerical originals are unchanged. Existing old blocked/stopped runs have source snapshots; never change their states or resume with changed inputs",
+    "Core pipeline is bound through Q1, plus final evaluation. ROME package deliberately absent until accepted Q1. If response generation or quality blocks Q1, no fabricated comparison or neural implementation is allowed",
+    "P09 total budgets and P09b subphase caps (CPU8/GPU8/wall12) must both apply to the later neural implementation",
+    "Item retrieval encodes 50 IPIP questions once. The later neural implementation must reuse them and encode only the remaining 120; no post embeddings may be regenerated",
+    "Historical individual/external metrics are exploratory, never an optimizer for current procedures",
+    "Technical prototype A_v3 was explicitly stopped for increasing CV depth; current v3_flat passed 40 synthetic tests in P00, including seven-phase depth regression. Cost and native compatible caches retained"
+  ],
+  "corpus_audit": {
+    "samples": 376,
+    "decisions": 752,
+    "certificate_accepted": true,
+    "human_validation": false,
+    "agreement": 0.8643617021276596,
+    "disagreements": 51,
+    "doubtful": 217,
+    "restoration_consensus": 0.53,
+    "threshold": 0.95,
+    "C1_allowed": false,
+    "fallback": "C0"
+  },
+  "budgets": {
+    "seconds": 2198558,
+    "codex_calls": 10,
+    "gpu_hours": 54.97356436975806,
+    "cpu_job_hours": 149.5255437755736,
+    "fits_recorded": 216105,
+    "disk_bytes": 27733582441,
+    "input_tokens": 20802259,
+    "output_tokens": 5140091
+  },
+  "remaining_human_dependencies": [],
+  "scientific_process_running": true,
+  "new_blocker_first_goal_turn": false,
+  "technical_pilot_run": "experiments/results/research_bigfive_v1/questionnaire_resource_pilot_v3_corrected",
+  "technical_pilot_plan": "docs/autonomy/research/QUESTIONNAIRE_RESOURCE_PILOT_CORRECTED_PLAN.md",
+  "numerical_training_still_halted": false,
+  "P04_quality_dependency_fixed_in_source": true,
+  "P04_quality_dependency_fix_record": "docs/autonomy/research/revisions/20261210_llm_audit_v3/p04_quality_dependency/change.json",
+  "P04_quality_dependency_tests_passed": 6,
+  "auxiliary_fit_metering_fixed": true,
+  "auxiliary_fit_metering_revision": "docs/autonomy/research/revisions/20261210_llm_audit_v3/auxiliary_budget_metering/change.json",
+  "native_budget_stop_enforced_before_data_load": "historical_fit_stop_superseded_v4; actual resources remain metered",
+  "native_budget_stop_revision": "docs/autonomy/research/revisions/20261210_llm_audit_v3/native_budget_stop_propagation/change.json",
+  "integration_certificate": {
+    "run": "experiments/results/research_bigfive_v1/integration_certificate_evidence_v3",
+    "accepted": true,
+    "tests_passed": 18,
+    "evidence_sha256": "6478c7908f744cc0788bffb6dfe25866749dbf63193c7222d7b0b63b2f13d51b",
+    "scientific_training_cleared": false
+  },
+  "last_pilot_progress": {
+    "authors_completed": 32,
+    "responses_completed": 96
+  },
+  "technical_pilot_complete": true,
+  "technical_pilot_certificate_accepted": true,
+  "blocked_audit_pending_goal_tool": false,
+  "agent_goal_status": "active",
+  "blocked_audit": "experiments/results/research_bigfive_v1/feasibility/goal_blocked_audit.json",
+  "goal_control_status": "User resumed successfully; get_goal confirmed active. No intervention needed.",
+  "real_compute_policy_v4": true,
+  "active_gpu_benchmark": null,
+  "autonomy_authorization": "docs/autonomy/research/SCIENTIFIC_AUTONOMY.md",
+  "parallel_fixed_mode_run": "experiments/results/research_bigfive_v1/fixed_late_pooling_v5",
+  "active_teacher_chunk": "experiments/results/research_bigfive_v1/teacher_bfi2_v5_chunk08_train_remainder",
+  "accepted_R3_individual_run": "experiments/results/research_bigfive_v1/r3_independent_v4",
+  "teacher_first_chunk_accepted": true,
+  "teacher_cached_authors": 924,
+  "fixed_mode_run_accepted": true,
+  "uncertainty_report": "fixed_fusion_paired_uncertainty_v5.json",
+  "teacher_new_generated": 160,
+  "mbti_contrasts_accepted": true,
+  "mbti_uncertainty_report": "mbti_paired_uncertainty_v5.json",
+  "kernel_run": "experiments/results/research_bigfive_v1/matched_kernel_late_v5",
+  "Q1_prepared_contract": "docs/autonomy/research/Q1_BFI2_FIRST_V9.md",
+  "Q1_tests": 8,
+  "main_controller_transition": "completed source transition; current C0 recovery P01 actively running; original solver integrated",
+  "autodesc_run_accepted": true,
+  "Q1_actual_loader_verified_accepted_authors": 924,
+  "teacher_bias_diagnostic": "teacher_response_diagnostics_v5.json",
+  "kernel_uncertainty_report": "kernel_paired_uncertainty_v5.json",
+  "autodesc_uncertainty_report": "autodesc_paired_uncertainty_v5.json",
+  "latest_descriptive_kernel_additions": {
+    "base+F1-global": 28.316020862721178,
+    "base+F2-global": 28.353575011267555,
+    "base+F2-trait": 28.368800472056108,
+    "base+F1-trait": 28.32116387165119
+  },
+  "kernel_block_native_accepted": true,
+  "scientific_results_csv": "scientific_results_v5.csv",
+  "cache_reuse_independent_to_core": "cache_reuse_independent_to_core_v5.json",
+  "cache_reuse_core_to_kernels": "cache_reuse_core_to_kernels_v5.json",
+  "P01_actual_command": {
+    "pid": 7866,
+    "identity": [
+      "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+      "130695"
+    ],
+    "started": 1797072908.7772062,
+    "step": 0,
+    "last_verified_live": true
+  },
+  "large_ensemble_solver_integrated": true,
+  "baseline_fivefold_cached_predictions_bit_exact": true,
+  "active_retrieval_run": null,
+  "human_dependency": false,
+  "research_complete": false,
+  "old_P01_worker_alive": false,
+  "active_gpu_audit": null,
+  "retrieval_all64_native_accepted": true,
+  "retrieval_accepted_run": "experiments/results/research_bigfive_v1/retrieval_independent_v9_certificate",
+  "retrieval_uncertainty_report": "retrieval_paired_uncertainty_v5.json",
+  "next_teacher_plan": "docs/autonomy/research/TEACHER_BFI2_TEST_REMAINDER_V6.md",
+  "active_kernel_ablation_run": null,
+  "active_autodesc_text_run": "experiments/results/research_bigfive_v1/autodesc_text_independent_v6",
+  "autodesc_text_plan": "docs/autonomy/research/AUTODESC_TEXT_INDEPENDENT_V6.md",
+  "last_goal_turn_classification": "progress: completed realnested textindividual29.281796 export(explicitnativepending), implemented/tested exactTFIDFcount+first-position reuse and launchedactual4viewfullfoldcompatibilitypreparation;2viewsalreadyverified exactly",
+  "autodesc_text_document_authors": 1611,
+  "autodesc_text_document_preparation_seconds": 42.196657249000054,
+  "autodesc_text_overlap_authors": 55,
+  "kernel_ablation_all37_native_accepted": true,
+  "kernel_ablation_uncertainty_report": "kernel_ablation_paired_uncertainty_v5.json",
+  "minimum_descriptive_RMSE_medio": 28.315295497651203,
+  "minimum_descriptive_experiment": "base+kernel-without-style-global",
+  "scientific_csv_rows": 350,
+  "semantic_mean_all13_native_accepted": true,
+  "semantic_mean_accepted_run": "experiments/results/research_bigfive_v1/semantic_mean_ridge_cpu_v7_certificate",
+  "semantic_mean_uncertainty_report": "semantic_mean_paired_uncertainty_v5.json",
+  "P02_source_quality_passed": false,
+  "P02_audit_native_accepted": true,
+  "P02_llm_consensus": 0.24,
+  "P02_llm_agreement": 0.375,
+  "current_process_observations": [
+    {
+      "run": "autonomous_c0_recovery_v5",
+      "status": "running",
+      "command": {
+        "pid": 7866,
+        "identity": [
+          "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+          "130695"
+        ],
+        "started": 1797072908.7772062,
+        "step": 0
+      },
+      "actual_identity_matches": true,
+      "reports": 12,
+      "accepted": [
+        "p00"
+      ]
+    },
+    {
+      "run": "autodesc_text_independent_v6",
+      "status": "running",
+      "command": {
+        "pid": 91724,
+        "identity": [
+          "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+          "601517"
+        ],
+        "started": 1797077617.0028884,
+        "step": 0
+      },
+      "actual_identity_matches": true,
+      "reports": 2,
+      "accepted": []
+    },
+    {
+      "run": "teacher_bfi2_v5_chunk08_train_remainder",
+      "status": "running",
+      "command": {
+        "pid": 212004,
+        "identity": [
+          "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+          "881804"
+        ],
+        "started": 1797080419.868184,
+        "step": 0
+      },
+      "actual_identity_matches": true,
+      "reports": 0,
+      "accepted": []
+    }
+  ],
+  "next_teacher_output": "experiments/results/research_bigfive_v1/teacher_bfi2_v5_chunk09_test_remainder",
+  "teacher_roster_adapter": "experiments/research/inference/teacher_roster.py",
+  "teacher_roster_preflight_accepted_records": 128,
+  "teacher_roster_preflight_source_fragments": 3356,
+  "teacher_training_authors_remaining_to_generate": 364,
+  "count_preparation_session": 80769,
+  "count_preparation_actual_pid": 261422,
+  "count_preparation_actual_identity": [
+    "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+    "997485"
+  ],
+  "count_preparation_complete": false,
+  "count_full_fold_views_verified": 3,
+  "count_tests_passed": 4,
+  "prepared_autodesc_count_plan": "docs/autonomy/research/AUTODESC_TEXT_INDEPENDENT_V7_COUNTS.md",
+  "autodesc_text_individual_RMSE_medio": 29.281795857964234,
+  "autodesc_text_full_block_native_accepted": false
+}

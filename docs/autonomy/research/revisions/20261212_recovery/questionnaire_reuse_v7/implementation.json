@@ -1,0 +1,13 @@
+{
+  "created": 1797096402.751054,
+  "source_sha256": "f5d1a8021ec2b088a321cdcd512833fdc9431e5bc8864d3035bf017d408ef00e",
+  "tests_sha256": "ef364fb94e09575439249059d4e64bf284bd505229b32d2dd6292ec53826f0f9",
+  "actual_test_log_sha256": "0b4aa4374ddd7ea0815fd95f0f933b6eaf8d94527c2e86b53bf4dc86684a586d",
+  "actual_tests_passed": 2,
+  "actual_E0_point_reuse_sha256": "38b36a34045a5742889aee0acb86f7125fc5cd0a1ef76c158453f808a7a075b3",
+  "canonical_generation_created": false,
+  "original_pinned_models_and_support_threshold_unchanged": true,
+  "original_nested_protocol_unchanged": true,
+  "hook_for_future_signed_contract_only": true,
+  "negative_source_results_preserved": true
+}

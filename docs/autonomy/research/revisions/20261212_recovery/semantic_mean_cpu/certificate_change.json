@@ -1,0 +1,10 @@
+{
+  "updated": 1797078810.3797393,
+  "action": "Verify actual cached fully tuned branch crossfit, reconstruct40 originalfusions and actual pre/post CPUledger; preserve nativeveto",
+  "old_plan_sha256": "b0f4698ef12151d312e2e94523ce6b5bce4045587f94265623b24e3c94cf29bd",
+  "new_plan_sha256": "bb4b34bbe65625bbe9b7ed1209e2055749190b5bdb7f00cf247f1632f01c5148",
+  "new_source_sha256": "bc7ba3e3aed983deea2acffe9b01751bde0723dcc7244b8994b8cbfbf6e20e0b",
+  "original_source_sha256_unchanged": "9fa57f16d3038578a73452e7976979f7ae8193d0fb24f5dd0be33b83bca1969d",
+  "new_regressor_fits_allowed": 0,
+  "protocol_or_supervisor_changed": false
+}

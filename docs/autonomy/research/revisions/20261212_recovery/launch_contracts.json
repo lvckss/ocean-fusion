@@ -1,0 +1,12 @@
+{
+  "time": 1797072832.0389352,
+  "plans": {
+    "docs/autonomy/research/AUTONOMOUS_C0_RECOVERY_V5.md": "78ef43e81803a679015882158dae031784ef90287a19ac6d096fe78250c17bfa",
+    "docs/autonomy/research/INDEPENDENT_RETRIEVAL_V7.md": "fc3873da684cd59d498287121baeba99ffff53598a3a248bcc8d7553650d6db2"
+  },
+  "old_processes_authoritatively_absent": true,
+  "unreceipted_work_not_accepted": true,
+  "nested_protocol_changed": false,
+  "budget_created_or_spent_reset": false,
+  "supervisor_changed": false
+}

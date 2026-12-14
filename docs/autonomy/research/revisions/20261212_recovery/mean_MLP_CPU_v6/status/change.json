@@ -1,0 +1,120 @@
+{
+  "created": 1797090130.73368,
+  "before": {
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "179222b4f5c6d23aa5373630c3b6c389b111ddcb7aa46de7261712d7deb327e4",
+    "experiments/results/research_bigfive_v1/execution_status.json": "02fb002f1e23285d8803ab542f88ee1fe182147b81ceffd39ea531a89b5edfd6",
+    "experiments/results/research_bigfive_v1/live_scientific_v5.json": "9da54c9e87d594775fbfe4ab950a4839c69954f1930a086a04fcae807b7d4b7b",
+    "docs/autonomy/research/EXECUTION_STATUS.md": "e560ba0e13986d746700d254db57b7dafaae184737e188ca79721d0bcc7b3f55"
+  },
+  "after": {
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "d81c160f23ee94fcfdc5b799048280f263188ff09a74acc92dd7a06f89589b2f",
+    "experiments/results/research_bigfive_v1/execution_status.json": "a3153bc0333be94590abfa38ed0eeafdeb3b8952bfca451c93762f55bc741b90",
+    "experiments/results/research_bigfive_v1/live_scientific_v5.json": "50c860a34fc7bbbe32aa2063d6de6513ea68603792b5c444e182d129cef66379",
+    "docs/autonomy/research/EXECUTION_STATUS.md": "5fc15a875fd80fc8611b24929ba5bf07a8d52ce71e3268562c9b6d0f72bb84a1"
+  },
+  "actual_live_runs": [
+    {
+      "run": "autonomous_core_v6",
+      "status": "running",
+      "current": "attempts/p03-01",
+      "accepted": [
+        "p00",
+        "p01",
+        "p02"
+      ],
+      "actual_live_command_handles": [
+        {
+          "pid": 398921,
+          "identity": [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "1483099"
+          ],
+          "record": "experiments/results/research_bigfive_v1/autonomous_core_v6/attempts/p03-01/command.json",
+          "state": "R",
+          "started": 1797086432.816436
+        }
+      ],
+      "reports": 17
+    },
+    {
+      "run": "q1_bfi2_first_v10",
+      "status": "running",
+      "current": "attempts/q1-bfi2-first-01",
+      "accepted": [],
+      "actual_live_command_handles": [
+        {
+          "pid": 378287,
+          "identity": [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "1451668"
+          ],
+          "record": "experiments/results/research_bigfive_v1/q1_bfi2_first_v10/attempts/q1-bfi2-first-01/command.json",
+          "state": "R",
+          "started": 1797086118.5116613
+        }
+      ],
+      "reports": 13
+    },
+    {
+      "run": "teacher_bfi2_v5_chunk09_test_remainder",
+      "status": "running",
+      "current": "attempts/teacher-bfi2-chunk-01",
+      "accepted": [],
+      "actual_live_command_handles": [
+        {
+          "pid": 378292,
+          "identity": [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "1451675"
+          ],
+          "record": "experiments/results/research_bigfive_v1/teacher_bfi2_v5_chunk09_test_remainder/attempts/teacher-bfi2-chunk-01/command.json",
+          "state": "R",
+          "started": 1797086118.5830646
+        }
+      ],
+      "reports": 0,
+      "actual_teacher_new_responses_saved": 292,
+      "teacher_new_scope_required": 323
+    },
+    {
+      "run": "semantic_mean_mlp_cpu_v6",
+      "status": "running",
+      "current": "attempts/semantic-mean-mlp-cpu-01",
+      "accepted": [],
+      "actual_live_command_handles": [
+        {
+          "pid": 669364,
+          "identity": [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "1803506"
+          ],
+          "record": "experiments/results/research_bigfive_v1/semantic_mean_mlp_cpu_v6/attempts/semantic-mean-mlp-cpu-01/command.json",
+          "state": "D",
+          "started": 1797089636.8862746
+        }
+      ],
+      "reports": 9
+    },
+    {
+      "run": "pooling_mean_mlp_cpu_v6",
+      "status": "running",
+      "current": "attempts/pooling-mean-mlp-cpu-01",
+      "accepted": [],
+      "actual_live_command_handles": [
+        {
+          "pid": 669369,
+          "identity": [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "1803518"
+          ],
+          "record": "experiments/results/research_bigfive_v1/pooling_mean_mlp_cpu_v6/attempts/pooling-mean-mlp-cpu-01/command.json",
+          "state": "R",
+          "started": 1797089637.0067325
+        }
+      ],
+      "reports": 11
+    }
+  ],
+  "full_research_complete": false,
+  "original_supervisor_unchanged": true
+}

@@ -1,0 +1,12 @@
+{
+  "time": 1796928727.4279544,
+  "reason": "Observed expensive adaptive promotion; fixed global and trait models are both reported without selecting their mode or inclusion from fitted calibration error.",
+  "outer_folds_unchanged": true,
+  "inner_folds_unchanged": true,
+  "training_only_weights": true,
+  "external_scores_used_to_choose_mode": false,
+  "all_pooling_components_retained": true,
+  "adaptive_experiment_retained": true,
+  "source_sha256": "f8ec0a883ebb0b3312cb515701d5198876b79df5a19be0df8a55df66580e6374",
+  "plan_sha256": "e4952007bdcefd8459234b88dbee3a985439a2014a8dcd83422add815357d5bd"
+}

@@ -1,0 +1,15 @@
+{
+  "time": 1797077180.493485,
+  "previous_prepared_plan": "docs/autonomy/research/Q1_BFI2_FIRST_V7.md",
+  "previous_plan_sha256": "8c5c84d8736e5800e95d9bbf6db559b3f92d27a98276f4769cab6779b8f6770a",
+  "new_prepared_plan": "docs/autonomy/research/Q1_BFI2_FIRST_V8.md",
+  "new_plan_sha256": "2443f24f19949e00d8d4d16d73f60ee2d801ea741038a3763fa2e28bc244b793",
+  "before_job_sha256": "be3aa18a7ced8cd7d0a365fda522273328d2949c171a15b984f31fed415ead13",
+  "after_job_sha256": "118036ecd6e005e37747a9ec07c581c692fae92e06541666bedca9c4e77ffc63",
+  "before_source_reconstructed_from_exact_insert_only_patch": true,
+  "previous_contract_never_started": true,
+  "production_Q1_fits_performed": false,
+  "reason": "Export actual existing verifier checks for JSON-only native review; prevent repeated metadata-only vetoes. No evaluator/teacher/model/protocol change.",
+  "existing_Q1_tests_passed": 5,
+  "protocol_sha256_unchanged": "6922cfb419574b9f8a81ee5d15817d970eccf7d77fe2ed14d850a86d61cfb385"
+}

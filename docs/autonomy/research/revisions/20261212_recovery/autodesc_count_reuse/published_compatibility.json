@@ -1,0 +1,21 @@
+{
+  "updated": 1797082856.3332186,
+  "actual_preparation_process_exit_code": 0,
+  "full_equivalence_published_sha256": "19595e1e5f558cb6cece869647519b874f15ee00f6df1ae6e4beee7073fdc1f3",
+  "procedure_identities": [
+    {
+      "view": "selected",
+      "logical_procedure_identity_exactly_equal": true,
+      "identity": "e8c0dd35e5f48c855350e6168952074088c6ac655e0574720077fde38257a0d4",
+      "all_count_artifacts_reverified": true
+    },
+    {
+      "view": "matched",
+      "logical_procedure_identity_exactly_equal": true,
+      "identity": "d83727cf672c683318055ad5fd359fa1c61e0892ce0b61eb38560b46c99a2d87",
+      "all_count_artifacts_reverified": true
+    }
+  ],
+  "old_numeric_cache_and_complete_predictions_reusable_only_with_original_exact_target_mask_ID_seed_envelopes": true,
+  "new_regressor_fits": 0
+}

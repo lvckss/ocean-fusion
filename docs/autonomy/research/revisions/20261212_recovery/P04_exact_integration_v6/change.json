@@ -1,0 +1,61 @@
+{
+  "created": 1797087075.0114136,
+  "purpose": "Required P04 method integration: reuse exact document counts and real accepted ancestor receipts with existing supervisor/pipeline, no new supervision service or human gate",
+  "files": {
+    "experiments/research/jobs/cached_core.py": "52274bd31abc63dbb5a3e0f1f36587639f7de2459dc42ba9ddd613beaabfcf4b",
+    "experiments/research/diagnostics/test_cached_core.py": "93a671c1525e6582820d0ce76da6212a384ca509f2c3d17885605dbdc70e297b",
+    "docs/autonomy/research/AUTONOMOUS_P04_CACHED_V6.md": "d4dad2bf9e90dcab76d5854d73259da4309903e669052568ea95c8156e49b155",
+    "docs/autonomy/research/P04_AUTODESCRIPTION_AUDIT_V6.md": "1cc4c044ad9b6ab252a3336e7a72c244b3be6bce1aaac890ef789edbeac47e19",
+    "docs/autonomy/research/revisions/20261212_recovery/P04_exact_integration_v6/actual_component_compatibility.json": "d0d1c40789e34e3f52e3ebe972b21edf27be8479689be06a03122d212592f8a6",
+    "docs/autonomy/research/revisions/20261212_recovery/P04_exact_integration_v6/audit_sample_preparation.json": "d5b8481f68b82d37427b61792fea576c2ab7a2b34a467580ce63431c651c01e7"
+  },
+  "actual_unit_tests": {
+    "count": 5,
+    "failures": 0,
+    "result": "OK",
+    "elapsed_seconds": 0.045,
+    "scope": "parent evidence integrity, no forged acceptance, exact CSR/audit/Gram, missing/corrupt cache rejection, descendant reconstruction reuse"
+  },
+  "actual_full_roster_component_identities": [
+    {
+      "component": "autodesc",
+      "reference_identity": "e8c0dd35e5f48c855350e6168952074088c6ac655e0574720077fde38257a0d4",
+      "count_identity": "e8c0dd35e5f48c855350e6168952074088c6ac655e0574720077fde38257a0d4",
+      "identical": true,
+      "actual_views": [
+        "CountDocumentView",
+        "CountDocumentView"
+      ],
+      "actual_author_documents": 1611
+    },
+    {
+      "component": "matched",
+      "reference_identity": "d83727cf672c683318055ad5fd359fa1c61e0892ce0b61eb38560b46c99a2d87",
+      "count_identity": "d83727cf672c683318055ad5fd359fa1c61e0892ce0b61eb38560b46c99a2d87",
+      "identical": true,
+      "actual_views": [
+        "CountDocumentView",
+        "CountDocumentView"
+      ],
+      "actual_author_documents": 1611
+    }
+  ],
+  "full_predictive_P04_not_started": true,
+  "actual150_audit_samples_prepared_not_reviewed": true,
+  "audit_votes_still_required": 300,
+  "threshold_preserved": 0.0,
+  "source_quality_P02_excluded": true,
+  "new_regressor_fits": 0,
+  "post_embeddings_regenerated": 0,
+  "architecture_ROME_implemented": false,
+  "original_supervisor_and_root_numerical_sources_modified": false,
+  "next_gpu_execution_only_when_current_test_teacher_terminal": true,
+  "input_integrity_protection": {
+    "created": 1797088158.5495014,
+    "plan_before_sha256": "ba2de680425f019489935b7b178e1c9d0f23d48f734eda7085794f81632a2dd4",
+    "plan_after_sha256": "d4dad2bf9e90dcab76d5854d73259da4309903e669052568ea95c8156e49b155",
+    "exact_original_counts_positions_names_documents_and_accepted_parent_receipts_frozen": true,
+    "scientific_method_or_acceptance_threshold_changed": false,
+    "prepared_not_started": true
+  }
+}

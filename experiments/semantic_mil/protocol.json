@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "encoders": ["big5_mpnet", "mpnet", "luar", "qwen3"],
+  "architectures": ["mean_ridge", "mean_mlp", "shared", "htsa"],
+  "seed": 20261125,
+  "replicate_seed_offset": 100000,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "early_stop_fraction": 0.2,
+  "max_epochs": 25,
+  "patience": 5,
+  "min_delta_rmse": 0.01,
+  "logical_batch_authors": 16,
+  "post_padding_budget": 65536,
+  "hidden": 16,
+  "dropout": 0.2,
+  "candidates": [
+    {"learning_rate": 0.001, "weight_decay": 0.01},
+    {"learning_rate": 0.003, "weight_decay": 0.001}
+  ],
+  "ridge_alphas": [0.001, 0.01, 0.1, 1.0, 10.0, 100.0, 1000.0],
+  "attention_query_weight_decay": 0.0,
+  "gradient_clip_norm": 5.0,
+  "unlabeled_stability_panel_authors": 24,
+  "bootstrap_repetitions": 2000,
+  "normalization": "training-only author-balanced post component moments",
+  "selection_metric": "mean trait RMSE of inner OOF; early stopping uses a separate subset of inner training",
+  "fusion": "outer-training-only fixed-candidate crossfit; locked existing ensemble ratio; per-trait semantic weight and model selection",
+  "publication_cap": null,
+  "encoder_finetuning": false
+}

@@ -1,0 +1,24 @@
+{
+  "time": 1796934484.8488743,
+  "issue": "bigfive.fusion.simplex_least_squares rejects more than8 branches, but the existing flat forward pool reaches12 already at P02 (anchor+5 P01+6 MBTI). Existing small synthetic tests did not cover final pool dimensions.",
+  "scientific_requirement": "Keep every complementary branch, optimize same nonnegative sum-to-one masked MSE on crossfitted training only. No external-score pruning or objective change.",
+  "implementation": "bigfive/_simplex_large.py: all-branch SLSQP plus exact positive-support polish, explicit feasibility and same1e-7 KKT check; intended only for >8. Existing <=8 historical enumerator must stay numerically unchanged.",
+  "tests": {
+    "passed": 3,
+    "path": "experiments/research/jobs/tests/test_simplex_scale.py",
+    "covers": [
+      "same predictions as exact reference for2/4/8 including duplicate columns",
+      "recovery of weak complementary branches in12/40/100 branch ensembles",
+      "14 branches with missing masks, genuine zero targets, duplicate columns, global and trait modes"
+    ]
+  },
+  "sources": {
+    "bigfive/_simplex_large.py": "69903c81e31245e1ec2482815802f640dd417a9e523f5ddd19d372c856ec535e",
+    "experiments/research/jobs/tests/test_simplex_scale.py": "a210b0254bf824a88dd09481baf7bd6089a7e0a9eedd8036a8d6a4a01839086b"
+  },
+  "integration_complete": false,
+  "active_frozen_sources_changed": false,
+  "next_action": "Activate >8 dispatch in bigfive/fusion.py only after relevant frozen workers/contracts are terminal and snapshots retained; new supervisor contract and scale+legacy numerical checks. Never edit active frozen fusion.py or trim pool to8. Existing independent scientific jobs continue.",
+  "new_supervisor": false,
+  "human_dependencies": []
+}

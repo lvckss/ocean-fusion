@@ -1,0 +1,82 @@
+{
+  "updated": 1797082730.4797368,
+  "complete": false,
+  "records": [
+    {
+      "view": "selected",
+      "kind": "words",
+      "authors": 1611,
+      "fit_authors": 1030,
+      "heldout_authors": 258,
+      "outer_fold": 0,
+      "raw_preparation_seconds": 169.39792478299933,
+      "total_seconds": 179.52088037199974,
+      "reference": "existing exact old block cache",
+      "reference_block_file": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_autodesc_text_v5/kernels/blocks/4ad7608471b474c17b7c0383d51e77e2e4c2f33606555bb2fa4033fbb34d8a97.joblib",
+      "exact_original_Gram_and_transform_audit": true,
+      "count_manifest_sha256": "13072d7cafc6929a0bb3da63bbf8768e7431db4464ace7a0daeb39b3b6e8ce0d",
+      "count_matrix_shape": [
+        1611,
+        5613718
+      ],
+      "count_nnz": 24207893
+    },
+    {
+      "view": "selected",
+      "kind": "chars",
+      "authors": 1611,
+      "fit_authors": 1030,
+      "heldout_authors": 258,
+      "outer_fold": 0,
+      "raw_preparation_seconds": 411.2048754839998,
+      "total_seconds": 438.1560428069988,
+      "reference": "existing exact old block cache",
+      "reference_block_file": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_autodesc_text_v5/kernels/blocks/197b1c693407eb0beffbba21a5454937dc6186801634c2decfa8b995c0aa0ef7.joblib",
+      "exact_original_Gram_and_transform_audit": true,
+      "count_manifest_sha256": "c4823c0873e1b953481dce39aa43eb71fbc003facc51dd8be4b60e5fe1e926aa",
+      "count_matrix_shape": [
+        1611,
+        2298575
+      ],
+      "count_nnz": 34767716
+    },
+    {
+      "view": "matched",
+      "kind": "words",
+      "authors": 1611,
+      "fit_authors": 1030,
+      "heldout_authors": 258,
+      "outer_fold": 0,
+      "raw_preparation_seconds": 145.7419703029991,
+      "total_seconds": 154.10653753599945,
+      "reference": "existing exact old block cache",
+      "reference_block_file": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_autodesc_text_v5/kernels/blocks/d23abd991736c75b257c5104cb9d68d25213070077607c071b014c6f8c8d97fb.joblib",
+      "exact_original_Gram_and_transform_audit": true,
+      "count_manifest_sha256": "e399cb5afc8adcec6a4a945d9bc6f06302ac0187ca638c3d3b9ba190d02fcdf0",
+      "count_matrix_shape": [
+        1611,
+        5544540
+      ],
+      "count_nnz": 21426136
+    },
+    {
+      "view": "matched",
+      "kind": "chars",
+      "authors": 1611,
+      "fit_authors": 1030,
+      "heldout_authors": 258,
+      "outer_fold": 0,
+      "raw_preparation_seconds": 353.13173098100015,
+      "total_seconds": 374.439878109999,
+      "reference": "existing exact old block cache",
+      "reference_block_file": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/numerical_autodesc_text_v5/kernels/blocks/fed88b0971852f430701b4675a39d8fa827b9be3527d36a671831fb84430a6b6.joblib",
+      "exact_original_Gram_and_transform_audit": true,
+      "count_manifest_sha256": "17df75b1683d9e344be265597e5e4d23c2c7607776f5cd90e7512a931f85ce5e",
+      "count_matrix_shape": [
+        1611,
+        2535365
+      ],
+      "count_nnz": 33272859
+    }
+  ]
+}

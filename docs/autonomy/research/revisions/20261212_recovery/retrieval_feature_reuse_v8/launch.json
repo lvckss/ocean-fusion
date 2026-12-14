@@ -1,0 +1,17 @@
+{
+  "created": 1797102114.0990243,
+  "supervisor_pid": 1641947,
+  "command": [
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/.venv/bin/python",
+    "-u",
+    "-m",
+    "experiments.autonomy.run",
+    "run",
+    "--plan",
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/docs/autonomy/research/RETRIEVAL_FEATURE_REUSE_V8.md",
+    "--output",
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/retrieval_features_v8",
+    "--codex",
+    "codex"
+  ]
+}

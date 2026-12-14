@@ -1,0 +1,92 @@
+{
+  "created": 1797096761.285163,
+  "before": {
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "c0e00c562def9bed5b8cb812dd69e8997e32b6a24486634a311cbe12fcafe3d4",
+    "experiments/results/research_bigfive_v1/execution_status.json": "08409d96cafdba6ceb66be8bb3805aac37b5b3e74db4e8f017c78b8ca2d0e011",
+    "experiments/results/research_bigfive_v1/live_scientific_v5.json": "e08b0bb175e2c6bea343e33f115b5c9ce17235087e2bd74f1efc585cc2901023",
+    "docs/autonomy/research/EXECUTION_STATUS.md": "fba4973330433e4ab37558bcd42a0fae03a90aa325bb04225d345430c446bd99"
+  },
+  "after": {
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "604f653b78bac6dfa30aad7227d2ef5447c040a41eef8b506a9166b04ba12074",
+    "experiments/results/research_bigfive_v1/execution_status.json": "fb1cb35b86078853dc260416fce4ad44034b78032146501f9ed772859093fed6",
+    "experiments/results/research_bigfive_v1/live_scientific_v5.json": "f41573e6ae5d5ca2afcb9289e715d29dfb09f0c2a519d77ce79efa161ac5f74f",
+    "docs/autonomy/research/EXECUTION_STATUS.md": "25d16ecf8ea07e5d08137f0b29e767a8bb822c35745e842a9cdb58efae6baec2"
+  },
+  "actual_runs": [
+    {
+      "run": "autonomous_core_v6",
+      "status": "running",
+      "current": "attempts/p03-01",
+      "accepted": [
+        "p00",
+        "p01",
+        "p02"
+      ],
+      "actual_live_command_handles": [
+        {
+          "pid": 398921,
+          "identity": [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "1483099"
+          ],
+          "record": "experiments/results/research_bigfive_v1/autonomous_core_v6/attempts/p03-01/command.json",
+          "started": 1797086432.816436
+        }
+      ],
+      "reports": 17
+    },
+    {
+      "run": "rome_bfi2_v6",
+      "status": "running",
+      "current": "attempts/rome-bfi2-continuous-01",
+      "accepted": [],
+      "actual_live_command_handles": [
+        {
+          "pid": 972036,
+          "identity": [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "2136317"
+          ],
+          "record": "experiments/results/research_bigfive_v1/rome_bfi2_v6/attempts/rome-bfi2-continuous-01/command.json",
+          "started": 1797092964.999565
+        }
+      ],
+      "reports": 5
+    },
+    {
+      "run": "evidence_volume_v6",
+      "status": "complete",
+      "current": null,
+      "accepted": [
+        "evidence-volume"
+      ],
+      "actual_live_command_handles": [],
+      "reports": 4
+    },
+    {
+      "run": "autodescription_audit_summary_v8",
+      "status": "complete",
+      "current": null,
+      "accepted": [
+        "p04-autodescription-summary"
+      ],
+      "actual_live_command_handles": [],
+      "reports": 0
+    }
+  ],
+  "actual_ROME_partial_procedures": [
+    "base",
+    "Q0",
+    "Q2",
+    "Q3",
+    "Q3-P"
+  ],
+  "ROME_phase_native_accepted": false,
+  "E0_native_accepted": true,
+  "full_P08_complete": false,
+  "semantic37_plan_sha256": "b7a3c3ee2b9e0518b852d006e862d66d2928dda6197003e82666c60e96dd74cd",
+  "semantic37_run_started": false,
+  "selected_GPU_model_compatibility_sha256": "d8199b9f369f1ae90804d011d069e4432b5d115223e77b6321272943f0cf57ac",
+  "primitive_cache_reuse_sha256": "4dea4c3a531186f4c14923e028845d63779bd57fabd12df019e833c937565107",
+  "research_complete": false
+}

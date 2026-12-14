@@ -1,0 +1,25 @@
+{
+  "created": 1797099961.359411,
+  "scope": "prospective_full_P05_scientific_integration_not_executed",
+  "sources": {
+    "experiments/research/jobs/hybrid_semantics.py": "243c2b3bd13058688487e8ee2bfc604b92b1a39a80afdc1db8c607951d5a76e3",
+    "experiments/research/jobs/encoder_joint.py": "13aa66e73b3f074030f17e750c0789b4f003bd97a49199d32a7c6236be5a5cc5",
+    "experiments/research/diagnostics/test_hybrid_semantics.py": "fa8c4a356e52c0e3a4e7c5ab7423570d567a67c9b420a261a0862815e5241fac",
+    "experiments/research/diagnostics/test_encoder_joint.py": "969c0dfff6f8365edfbfb590f4d909106f34fa4a35447e55bc69cc5220a3018f"
+  },
+  "actual_CPU_synthetic_tests": 4,
+  "actual_tests_passed": 4,
+  "skipped": 0,
+  "actual_native_ridge_archive_replay_verified": true,
+  "actual_original_neural_fit_and_three_inner_search_executed_on_synthetic_data": true,
+  "actual_fusion_crossfit_branch_selection_contexts_verified": 4,
+  "actual_selection_branch_calibrations_verified": 8,
+  "test_log_sha256": "2d251a217102a589f6fb82c270e4b195f21c80b875d4fe5ca83e3a47c46e89f9",
+  "new_real_predictive_experiments": 0,
+  "production_contract_prepared": false,
+  "full_P05_not_complete": true,
+  "supervisor_changed": false,
+  "native_training_engine_changed": false,
+  "global_or_local_budget_changed": false,
+  "last_current_source_test_execution": 1797100039.1908143
+}

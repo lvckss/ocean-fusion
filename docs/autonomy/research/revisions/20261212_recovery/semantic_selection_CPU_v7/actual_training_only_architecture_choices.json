@@ -1,0 +1,339 @@
+{
+  "created": 1797100622.5617976,
+  "scope": "descriptive_internal_choices_not_used_to_change_the_procedure",
+  "encoders": {
+    "big5_mpnet": {
+      "outer_fold_selections": [
+        {
+          "outer_fold": 0,
+          "architecture": "mean_ridge",
+          "selected_hyperparameter": [
+            6,
+            6,
+            6,
+            5,
+            6
+          ],
+          "original_inner_scores": [
+            30.10434387018883,
+            30.58498812238516
+          ]
+        },
+        {
+          "outer_fold": 1,
+          "architecture": "mean_ridge",
+          "selected_hyperparameter": [
+            6,
+            6,
+            6,
+            5,
+            6
+          ],
+          "original_inner_scores": [
+            30.105062707242574,
+            30.31370542703006
+          ]
+        },
+        {
+          "outer_fold": 2,
+          "architecture": "mean_ridge",
+          "selected_hyperparameter": [
+            6,
+            6,
+            6,
+            5,
+            6
+          ],
+          "original_inner_scores": [
+            29.74296810308595,
+            30.079316756269613
+          ]
+        },
+        {
+          "outer_fold": 3,
+          "architecture": "mean_ridge",
+          "selected_hyperparameter": [
+            6,
+            6,
+            6,
+            5,
+            5
+          ],
+          "original_inner_scores": [
+            29.97226796218551,
+            30.23654116366051
+          ]
+        },
+        {
+          "outer_fold": 4,
+          "architecture": "mean_ridge",
+          "selected_hyperparameter": [
+            6,
+            6,
+            6,
+            5,
+            6
+          ],
+          "original_inner_scores": [
+            29.857835254087348,
+            30.151461515918005
+          ]
+        }
+      ],
+      "all20_training_context_counts": {
+        "mean_ridge": 20,
+        "mean_mlp": 0
+      }
+    },
+    "mpnet": {
+      "outer_fold_selections": [
+        {
+          "outer_fold": 0,
+          "architecture": "mean_ridge",
+          "selected_hyperparameter": [
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "original_inner_scores": [
+            30.17619040609418,
+            30.364245384115485
+          ]
+        },
+        {
+          "outer_fold": 1,
+          "architecture": "mean_ridge",
+          "selected_hyperparameter": [
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "original_inner_scores": [
+            30.141251444946988,
+            30.31092729059056
+          ]
+        },
+        {
+          "outer_fold": 2,
+          "architecture": "mean_ridge",
+          "selected_hyperparameter": [
+            6,
+            6,
+            6,
+            5,
+            6
+          ],
+          "original_inner_scores": [
+            29.79048146495117,
+            29.984166862575073
+          ]
+        },
+        {
+          "outer_fold": 3,
+          "architecture": "mean_ridge",
+          "selected_hyperparameter": [
+            6,
+            6,
+            6,
+            5,
+            6
+          ],
+          "original_inner_scores": [
+            30.01212497244964,
+            30.16999409696546
+          ]
+        },
+        {
+          "outer_fold": 4,
+          "architecture": "mean_ridge",
+          "selected_hyperparameter": [
+            6,
+            6,
+            6,
+            5,
+            6
+          ],
+          "original_inner_scores": [
+            29.84312979368217,
+            29.974218010220806
+          ]
+        }
+      ],
+      "all20_training_context_counts": {
+        "mean_ridge": 20,
+        "mean_mlp": 0
+      }
+    },
+    "luar": {
+      "outer_fold_selections": [
+        {
+          "outer_fold": 0,
+          "architecture": "mean_ridge",
+          "selected_hyperparameter": [
+            6,
+            6,
+            6,
+            5,
+            6
+          ],
+          "original_inner_scores": [
+            29.56749413679686,
+            29.828859438632936
+          ]
+        },
+        {
+          "outer_fold": 1,
+          "architecture": "mean_ridge",
+          "selected_hyperparameter": [
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "original_inner_scores": [
+            29.739693767767267,
+            29.95408067115814
+          ]
+        },
+        {
+          "outer_fold": 2,
+          "architecture": "mean_ridge",
+          "selected_hyperparameter": [
+            6,
+            6,
+            6,
+            5,
+            6
+          ],
+          "original_inner_scores": [
+            29.121677965674177,
+            29.46202797477695
+          ]
+        },
+        {
+          "outer_fold": 3,
+          "architecture": "mean_ridge",
+          "selected_hyperparameter": [
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "original_inner_scores": [
+            29.442533595969888,
+            29.57596903268071
+          ]
+        },
+        {
+          "outer_fold": 4,
+          "architecture": "mean_ridge",
+          "selected_hyperparameter": [
+            6,
+            6,
+            6,
+            5,
+            6
+          ],
+          "original_inner_scores": [
+            29.428773404766865,
+            29.57391981509316
+          ]
+        }
+      ],
+      "all20_training_context_counts": {
+        "mean_ridge": 20,
+        "mean_mlp": 0
+      }
+    },
+    "qwen3": {
+      "outer_fold_selections": [
+        {
+          "outer_fold": 0,
+          "architecture": "mean_ridge",
+          "selected_hyperparameter": [
+            6,
+            6,
+            6,
+            5,
+            6
+          ],
+          "original_inner_scores": [
+            29.974915982669398,
+            30.271243034797543
+          ]
+        },
+        {
+          "outer_fold": 1,
+          "architecture": "mean_ridge",
+          "selected_hyperparameter": [
+            6,
+            6,
+            6,
+            5,
+            6
+          ],
+          "original_inner_scores": [
+            30.08194181405677,
+            30.294664581231814
+          ]
+        },
+        {
+          "outer_fold": 2,
+          "architecture": "mean_ridge",
+          "selected_hyperparameter": [
+            6,
+            6,
+            6,
+            5,
+            6
+          ],
+          "original_inner_scores": [
+            29.659216094120005,
+            29.97267777809745
+          ]
+        },
+        {
+          "outer_fold": 3,
+          "architecture": "mean_ridge",
+          "selected_hyperparameter": [
+            6,
+            6,
+            6,
+            5,
+            6
+          ],
+          "original_inner_scores": [
+            29.865574432547515,
+            29.97024086692816
+          ]
+        },
+        {
+          "outer_fold": 4,
+          "architecture": "mean_ridge",
+          "selected_hyperparameter": [
+            6,
+            6,
+            6,
+            5,
+            5
+          ],
+          "original_inner_scores": [
+            29.765996874366728,
+            30.028402422634866
+          ]
+        }
+      ],
+      "all20_training_context_counts": {
+        "mean_ridge": 20,
+        "mean_mlp": 0
+      }
+    }
+  },
+  "external_scores_used": false
+}

@@ -1,0 +1,7 @@
+test_grid_cache_ignores_heldout_labels_but_rejects_changed_fit_labels_and_masks (experiments.research.diagnostics.test_baseline_grid_reuse.NativeGridReuseTests.test_grid_cache_ignores_heldout_labels_but_rejects_changed_fit_labels_and_masks) ... ok
+test_selected_grid_values_match_actual_native_refits_for_all_five_families (experiments.research.diagnostics.test_baseline_grid_reuse.NativeGridReuseTests.test_selected_grid_values_match_actual_native_refits_for_all_five_families) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 1.021s
+
+OK

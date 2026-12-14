@@ -1,0 +1,463 @@
+{
+  "time": 1796934655.3068182,
+  "scenarios_passed": 90,
+  "all_feasible": true,
+  "maximum_kkt_violation": 5.8881684888055735e-08,
+  "same_original_kkt_tolerance": 1e-07,
+  "real_study_fits": 0,
+  "pending_integration": true,
+  "reference_original_file_sha256": "5ac3874d9ec17e8c9ba5689fa76e24a8d875960349f6cfb05858574311ea6c27",
+  "current_fusion_file_unchanged": true,
+  "details": [
+    {
+      "branches": 12,
+      "rank": 1,
+      "kkt_violation": 1.0807378860040784e-19
+    },
+    {
+      "branches": 12,
+      "rank": 1,
+      "kkt_violation": 1.2933354607223148e-18
+    },
+    {
+      "branches": 12,
+      "rank": 1,
+      "kkt_violation": 7.526343307303968e-19
+    },
+    {
+      "branches": 12,
+      "rank": 1,
+      "kkt_violation": 1.5739103266582339e-18
+    },
+    {
+      "branches": 12,
+      "rank": 1,
+      "kkt_violation": 5.357728120582141e-19
+    },
+    {
+      "branches": 12,
+      "rank": 1,
+      "kkt_violation": 4.15738942035694e-17
+    },
+    {
+      "branches": 12,
+      "rank": 1,
+      "kkt_violation": 1.7074766062537984e-18
+    },
+    {
+      "branches": 12,
+      "rank": 1,
+      "kkt_violation": 1.0250167593710428e-16
+    },
+    {
+      "branches": 12,
+      "rank": 1,
+      "kkt_violation": 3.630124675748222e-18
+    },
+    {
+      "branches": 12,
+      "rank": 1,
+      "kkt_violation": 0.0
+    },
+    {
+      "branches": 12,
+      "rank": 4,
+      "kkt_violation": 2.1807902995739457e-17
+    },
+    {
+      "branches": 12,
+      "rank": 4,
+      "kkt_violation": 7.982179482093802e-09
+    },
+    {
+      "branches": 12,
+      "rank": 4,
+      "kkt_violation": 1.9325226098196313e-16
+    },
+    {
+      "branches": 12,
+      "rank": 4,
+      "kkt_violation": 2.8132795480584907e-17
+    },
+    {
+      "branches": 12,
+      "rank": 4,
+      "kkt_violation": 1.4813240551701057e-08
+    },
+    {
+      "branches": 12,
+      "rank": 4,
+      "kkt_violation": 7.201303954693564e-09
+    },
+    {
+      "branches": 12,
+      "rank": 4,
+      "kkt_violation": 3.755066461767764e-17
+    },
+    {
+      "branches": 12,
+      "rank": 4,
+      "kkt_violation": 1.3132036494176163e-18
+    },
+    {
+      "branches": 12,
+      "rank": 4,
+      "kkt_violation": 4.17358003665408e-09
+    },
+    {
+      "branches": 12,
+      "rank": 4,
+      "kkt_violation": 1.851388556916215e-08
+    },
+    {
+      "branches": 12,
+      "rank": 20,
+      "kkt_violation": 1.0518113748126619e-16
+    },
+    {
+      "branches": 12,
+      "rank": 20,
+      "kkt_violation": 7.094913747998324e-17
+    },
+    {
+      "branches": 12,
+      "rank": 20,
+      "kkt_violation": 1.3900796547544207e-16
+    },
+    {
+      "branches": 12,
+      "rank": 20,
+      "kkt_violation": 6.728745452949789e-17
+    },
+    {
+      "branches": 12,
+      "rank": 20,
+      "kkt_violation": 1.8767050263990578e-17
+    },
+    {
+      "branches": 12,
+      "rank": 20,
+      "kkt_violation": 1.0664287857407482e-16
+    },
+    {
+      "branches": 12,
+      "rank": 20,
+      "kkt_violation": 6.78801643099089e-17
+    },
+    {
+      "branches": 12,
+      "rank": 20,
+      "kkt_violation": 3.1615751031969718e-18
+    },
+    {
+      "branches": 12,
+      "rank": 20,
+      "kkt_violation": 6.7443524493892645e-18
+    },
+    {
+      "branches": 12,
+      "rank": 20,
+      "kkt_violation": 6.328319873570133e-17
+    },
+    {
+      "branches": 40,
+      "rank": 1,
+      "kkt_violation": 2.0782143349451488e-18
+    },
+    {
+      "branches": 40,
+      "rank": 1,
+      "kkt_violation": 5.446675070507086e-19
+    },
+    {
+      "branches": 40,
+      "rank": 1,
+      "kkt_violation": 1.47020501166581e-18
+    },
+    {
+      "branches": 40,
+      "rank": 1,
+      "kkt_violation": 1.5864870303205697e-18
+    },
+    {
+      "branches": 40,
+      "rank": 1,
+      "kkt_violation": 4.077648355650861e-19
+    },
+    {
+      "branches": 40,
+      "rank": 1,
+      "kkt_violation": 4.366721180973099e-18
+    },
+    {
+      "branches": 40,
+      "rank": 1,
+      "kkt_violation": 4.976224799121838e-18
+    },
+    {
+      "branches": 40,
+      "rank": 1,
+      "kkt_violation": 9.254286528932842e-19
+    },
+    {
+      "branches": 40,
+      "rank": 1,
+      "kkt_violation": 1.4017868398505848e-18
+    },
+    {
+      "branches": 40,
+      "rank": 1,
+      "kkt_violation": 5.446714337478727e-19
+    },
+    {
+      "branches": 40,
+      "rank": 4,
+      "kkt_violation": 9.169865514378878e-09
+    },
+    {
+      "branches": 40,
+      "rank": 4,
+      "kkt_violation": 3.8031062925901515e-17
+    },
+    {
+      "branches": 40,
+      "rank": 4,
+      "kkt_violation": 1.150507079382389e-17
+    },
+    {
+      "branches": 40,
+      "rank": 4,
+      "kkt_violation": 5.88476554757461e-09
+    },
+    {
+      "branches": 40,
+      "rank": 4,
+      "kkt_violation": 2.3936628402232565e-09
+    },
+    {
+      "branches": 40,
+      "rank": 4,
+      "kkt_violation": 8.432227347654744e-09
+    },
+    {
+      "branches": 40,
+      "rank": 4,
+      "kkt_violation": 3.684445497264775e-08
+    },
+    {
+      "branches": 40,
+      "rank": 4,
+      "kkt_violation": 3.918393340231732e-09
+    },
+    {
+      "branches": 40,
+      "rank": 4,
+      "kkt_violation": 3.0459317554475884e-09
+    },
+    {
+      "branches": 40,
+      "rank": 4,
+      "kkt_violation": 1.7820215724600485e-08
+    },
+    {
+      "branches": 40,
+      "rank": 20,
+      "kkt_violation": 3.6639903415664344e-17
+    },
+    {
+      "branches": 40,
+      "rank": 20,
+      "kkt_violation": 1.8028842172423606e-16
+    },
+    {
+      "branches": 40,
+      "rank": 20,
+      "kkt_violation": 5.298162682108015e-17
+    },
+    {
+      "branches": 40,
+      "rank": 20,
+      "kkt_violation": 1.9054905237390123e-08
+    },
+    {
+      "branches": 40,
+      "rank": 20,
+      "kkt_violation": 5.169774581511497e-17
+    },
+    {
+      "branches": 40,
+      "rank": 20,
+      "kkt_violation": 7.616520261710669e-17
+    },
+    {
+      "branches": 40,
+      "rank": 20,
+      "kkt_violation": 2.105743530955782e-08
+    },
+    {
+      "branches": 40,
+      "rank": 20,
+      "kkt_violation": 4.3684908499739633e-17
+    },
+    {
+      "branches": 40,
+      "rank": 20,
+      "kkt_violation": 4.712115358215211e-17
+    },
+    {
+      "branches": 40,
+      "rank": 20,
+      "kkt_violation": 1.399156839932097e-16
+    },
+    {
+      "branches": 100,
+      "rank": 1,
+      "kkt_violation": 1.3015059676592475e-18
+    },
+    {
+      "branches": 100,
+      "rank": 1,
+      "kkt_violation": 8.946988888762583e-19
+    },
+    {
+      "branches": 100,
+      "rank": 1,
+      "kkt_violation": 2.184906798461464e-18
+    },
+    {
+      "branches": 100,
+      "rank": 1,
+      "kkt_violation": 1.724601528262281e-18
+    },
+    {
+      "branches": 100,
+      "rank": 1,
+      "kkt_violation": 2.1891886746824053e-18
+    },
+    {
+      "branches": 100,
+      "rank": 1,
+      "kkt_violation": 4.3533691616628954e-18
+    },
+    {
+      "branches": 100,
+      "rank": 1,
+      "kkt_violation": 1.321699621079651e-18
+    },
+    {
+      "branches": 100,
+      "rank": 1,
+      "kkt_violation": 5.542661809659665e-18
+    },
+    {
+      "branches": 100,
+      "rank": 1,
+      "kkt_violation": 8.414187311854137e-19
+    },
+    {
+      "branches": 100,
+      "rank": 1,
+      "kkt_violation": 8.310765204294338e-18
+    },
+    {
+      "branches": 100,
+      "rank": 4,
+      "kkt_violation": 1.4964132013100035e-17
+    },
+    {
+      "branches": 100,
+      "rank": 4,
+      "kkt_violation": 2.7880194673111094e-08
+    },
+    {
+      "branches": 100,
+      "rank": 4,
+      "kkt_violation": 1.206375474241733e-17
+    },
+    {
+      "branches": 100,
+      "rank": 4,
+      "kkt_violation": 2.8977292736087185e-08
+    },
+    {
+      "branches": 100,
+      "rank": 4,
+      "kkt_violation": 6.242237426187893e-18
+    },
+    {
+      "branches": 100,
+      "rank": 4,
+      "kkt_violation": 6.990727974736984e-09
+    },
+    {
+      "branches": 100,
+      "rank": 4,
+      "kkt_violation": 7.535595636741263e-18
+    },
+    {
+      "branches": 100,
+      "rank": 4,
+      "kkt_violation": 1.2440307225167073e-09
+    },
+    {
+      "branches": 100,
+      "rank": 4,
+      "kkt_violation": 1.1927657242076396e-08
+    },
+    {
+      "branches": 100,
+      "rank": 4,
+      "kkt_violation": 2.552759901880897e-09
+    },
+    {
+      "branches": 100,
+      "rank": 20,
+      "kkt_violation": 1.0633023513260705e-08
+    },
+    {
+      "branches": 100,
+      "rank": 20,
+      "kkt_violation": 2.1499731241857865e-08
+    },
+    {
+      "branches": 100,
+      "rank": 20,
+      "kkt_violation": 2.2278029262390053e-08
+    },
+    {
+      "branches": 100,
+      "rank": 20,
+      "kkt_violation": 3.43388581869207e-08
+    },
+    {
+      "branches": 100,
+      "rank": 20,
+      "kkt_violation": 1.764601627505094e-08
+    },
+    {
+      "branches": 100,
+      "rank": 20,
+      "kkt_violation": 1.473247733060999e-08
+    },
+    {
+      "branches": 100,
+      "rank": 20,
+      "kkt_violation": 2.901775271613994e-08
+    },
+    {
+      "branches": 100,
+      "rank": 20,
+      "kkt_violation": 5.8881684888055735e-08
+    },
+    {
+      "branches": 100,
+      "rank": 20,
+      "kkt_violation": 1.6444386368550552e-08
+    },
+    {
+      "branches": 100,
+      "rank": 20,
+      "kkt_violation": 2.2806571293488098e-08
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "time": 1797072249.3118467,
+  "original_nested_baseline_predictions_reused_bit_exact": [
+    {
+      "outer_fold": 0,
+      "prediction_rows": 258,
+      "bit_exact": true,
+      "new_model_fits": 0
+    },
+    {
+      "outer_fold": 1,
+      "prediction_rows": 258,
+      "bit_exact": true,
+      "new_model_fits": 0
+    },
+    {
+      "outer_fold": 2,
+      "prediction_rows": 258,
+      "bit_exact": true,
+      "new_model_fits": 0
+    },
+    {
+      "outer_fold": 3,
+      "prediction_rows": 257,
+      "bit_exact": true,
+      "new_model_fits": 0
+    },
+    {
+      "outer_fold": 4,
+      "prediction_rows": 257,
+      "bit_exact": true,
+      "new_model_fits": 0
+    }
+  ],
+  "compatible_legacy_identities": 3,
+  "current_procedure_identity": "8f4ecdb40ac1b8229151cb40bc0afe780b3ced5be5aac87cea3b002f6588f44f",
+  "reference_prediction_sha256": "d5610225b81ce088aa7fc833608d99c65562d38fdbb438bab30a6a37ce0a5da2",
+  "source_snapshots_required_and_verified": true,
+  "training_or_external_score_optimization_performed": false,
+  "test_labels_used": false
+}

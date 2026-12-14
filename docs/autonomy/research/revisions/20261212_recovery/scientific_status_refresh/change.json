@@ -1,0 +1,16 @@
+{
+  "time": 1797077247.8444648,
+  "action": "Refresh scientific status against actual accepted receipts and launched job; archive stale prior snapshots",
+  "before": {
+    "docs/autonomy/research/EXECUTION_STATUS.md": "c56bdfe98a2159a8867ee79b3b56d164d3149624f7c2ceed1aad0301125c5b33",
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "590962a8e00ccfc7216e8d34f58fd44dfbbf986f8912baf077e57c21ec7a8f28",
+    "experiments/results/research_bigfive_v1/execution_status.json": "540999d963f9f4efedcc1c2b958612c6c4bdf6ec129497e7306fcdc1205d1151"
+  },
+  "after": {
+    "docs/autonomy/research/EXECUTION_STATUS.md": "426c28b6ddfaec1e8597391c4446274921c12611a15b9271bc4672bdcaa74d6f",
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "41ef8406abc3bc769e1174201f7cf287221ffca0415a111570a0a24e19a2fcfd",
+    "experiments/results/research_bigfive_v1/execution_status.json": "ebe1d415da7a643b164c4c79d434303c48f2698da89764ab4bdbe0e1e87942c7"
+  },
+  "full_study_complete": false,
+  "protocol_or_supervisor_changed": false
+}

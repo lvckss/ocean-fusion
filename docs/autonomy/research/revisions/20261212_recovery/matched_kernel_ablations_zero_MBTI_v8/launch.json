@@ -1,0 +1,24 @@
+{
+  "launched_at": 1797106973.525629,
+  "argv": [
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/.venv/bin/python",
+    "-u",
+    "-m",
+    "experiments.autonomy.run",
+    "run",
+    "--plan",
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/docs/autonomy/research/MATCHED_KERNEL_ABLATIONS_ZERO_MBTI_V8.md",
+    "--output",
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/matched_kernel_ablations_zero_mbti_v8",
+    "--codex",
+    "codex"
+  ],
+  "controller_pid": 1983735,
+  "controller_identity": [
+    "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+    "3537169"
+  ],
+  "protected_files": 114,
+  "log": "/home/lvcks/Documents/CUARTO/TECLIN/P5/docs/autonomy/research/revisions/20261212_recovery/matched_kernel_ablations_zero_MBTI_v8/supervisor.log",
+  "full_research_complete": false
+}

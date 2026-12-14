@@ -1,0 +1,11 @@
+{
+  "time": 1796932429.919721,
+  "plan": "docs/autonomy/research/MATCHED_KERNEL_LATE_V5.md",
+  "sha256": "f3405c434aef83c3d6ba1b3af23e0af40ffc9fef3ca4904ca5a8f514b6e421b5",
+  "job_sha256": "12d9d3a8c8e84233743509924c670c51df6ac49145f265ee15b5b6f97387ccc4",
+  "method": "Original preregistered F1/F2 grids and M4; both late modes kept; all individual and fixed-mode complementary contrasts.",
+  "order_reason": "CPU available while local LLM generates full roster; no choice based on observed predictive rank",
+  "adaptive_research_exploratory": true,
+  "frozen_core_changed": false,
+  "started": false
+}

@@ -1,0 +1,18 @@
+{
+  "time": 1797077608.9096408,
+  "previous_plan": "docs/autonomy/research/AUTODESC_TEXT_INDEPENDENT_V5.md",
+  "previous_plan_sha256": "306f6c5b2ca3a0a1ab81d6eb4d75532ceda01306122d5aea76f6a06608bb9bca",
+  "new_plan": "docs/autonomy/research/AUTODESC_TEXT_INDEPENDENT_V6.md",
+  "new_plan_sha256": "2779a3f5303a7b7b1b8a2f7090b19f0494a11f3bc437ca02c91bb1dba3886e49",
+  "sources": {
+    "experiments/research/jobs/autodesc_text.py": "409af86b96bf7adca9ae998e6e4f46d00c635cd416f5937f8b401c704c6efd7e",
+    "experiments/research/jobs/autodesc_text_exact.py": "4710024e7d952539ad1525aa6b43fc307f111a2d02b4bc6dbbd2a22e894e860d",
+    "experiments/research/jobs/text_controls.py": "1b0ec225b3553465648d4f8a25e384dec3c6c0573d3a87d361ace8ba14d76337",
+    "experiments/research/pipeline.py": "e3b0f044ac5a09e215fd06468de01947606266a55de48349041f3e54d65104e5"
+  },
+  "equivalence_sha256": "85891ab54cd39fed01dd32ea18fdbb2ca492ac3313b94a33fddf256214ddbf4b",
+  "protocol_or_supervisor_changed": false,
+  "original_preparation_cost_record": "experiments/results/research_bigfive_v1/autodesc_text_independent_v5/controlled_cancellation.json",
+  "same_all_seven_nested_procedures": true,
+  "external_scores_or_test_labels_used": false
+}

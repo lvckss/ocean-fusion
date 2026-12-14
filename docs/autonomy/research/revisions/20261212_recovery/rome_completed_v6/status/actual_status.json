@@ -1,0 +1,139 @@
+{
+  "updated": 1797106502.6174047,
+  "runs": {
+    "autonomous_core_v6": {
+      "run": "autonomous_core_v6",
+      "status": "running",
+      "current": "attempts/p03-01",
+      "accepted": [
+        "p00",
+        "p01",
+        "p02"
+      ],
+      "actual_live_command_handles": [
+        {
+          "pid": 398921,
+          "identity": [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "1483099"
+          ],
+          "started": 1797086432.816436,
+          "step": 0,
+          "actual_proc_state": "State:\tR (running)"
+        }
+      ],
+      "reports": 2
+    },
+    "rome_bfi2_v6": {
+      "run": "rome_bfi2_v6",
+      "status": "complete",
+      "current": null,
+      "accepted": [
+        "rome-bfi2-continuous"
+      ],
+      "actual_live_command_handles": [],
+      "reports": 19
+    },
+    "evidence_volume_v6": {
+      "run": "evidence_volume_v6",
+      "status": "complete",
+      "current": null,
+      "accepted": [
+        "evidence-volume"
+      ],
+      "actual_live_command_handles": [],
+      "reports": 4
+    },
+    "autodescription_audit_summary_v8": {
+      "run": "autodescription_audit_summary_v8",
+      "status": "complete",
+      "current": null,
+      "accepted": [
+        "p04-autodescription-summary"
+      ],
+      "actual_live_command_handles": [],
+      "reports": 0
+    },
+    "teacher_ipip50_train_v7": {
+      "run": "teacher_ipip50_train_v7",
+      "status": "running",
+      "current": "attempts/teacher-inventory-01",
+      "accepted": [],
+      "actual_live_command_handles": [
+        {
+          "pid": 1493759,
+          "identity": [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "2803541"
+          ],
+          "started": 1797099637.2370577,
+          "step": 0,
+          "actual_proc_state": "State:\tR (running)"
+        }
+      ],
+      "resource_state": "device_free"
+    },
+    "semantic_selection_cpu_v7": {
+      "run": "semantic_selection_cpu_v7",
+      "status": "complete",
+      "current": null,
+      "accepted": [
+        "cpu-architecture-selection"
+      ],
+      "actual_live_command_handles": [],
+      "reports": 13
+    },
+    "retrieval_features_v8": {
+      "run": "retrieval_features_v8",
+      "status": "complete",
+      "current": null,
+      "accepted": [
+        "retrieval-feature-reuse"
+      ],
+      "actual_live_command_handles": [],
+      "completed_entries": 6
+    },
+    "teacher_rome_mbti60_train_v7": {
+      "run": "teacher_rome_mbti60_train_v7",
+      "status": "running",
+      "current": "attempts/teacher-inventory-01",
+      "accepted": [],
+      "actual_live_command_handles": [
+        {
+          "pid": 1866351,
+          "identity": [
+            "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+            "3391514"
+          ],
+          "started": 1797105516.9751165,
+          "step": 0,
+          "actual_proc_state": "State:\tS (sleeping)"
+        }
+      ],
+      "resource_state": "waiting_for_gpu"
+    },
+    "matched_kernel_zero_mbti_v8": {
+      "run": "matched_kernel_zero_mbti_v8",
+      "status": "complete",
+      "current": null,
+      "accepted": [
+        "matched-kernel-late-zero-mbti"
+      ],
+      "actual_live_command_handles": [],
+      "reports": 16
+    }
+  },
+  "newly_accepted": {
+    "rome_bfi2_v6": {
+      "evidence": "rome_bfi2.json",
+      "evidence_sha256": "368a0455681f72242fd4d6d262b455b16dacfd1e75c4998519252528ea60fc37",
+      "complete_native_accepted": true
+    },
+    "matched_kernel_zero_mbti_v8": {
+      "evidence": "kernels_zero_mbti.json",
+      "evidence_sha256": "11e6de53039c5f8b5af54b39cc0cc7bce52b94cbb87f2a7132b7ce517f7a0eaa",
+      "complete_native_accepted": true
+    }
+  },
+  "research_complete": false
+}

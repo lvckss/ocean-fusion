@@ -1,0 +1,38 @@
+{
+  "updated": 1797081373.6785045,
+  "real_author_rows": 32,
+  "fit_authors": 24,
+  "all_four_views_exact": true,
+  "helper_sha256": "b34ce17b08bf70d2567b7d18a050cd6c67618c4508c85907cea4b76e6ff29818",
+  "results": [
+    {
+      "view": "selected",
+      "kind": "words",
+      "exact_reference_signature_transform_audit_CSR_and_Grams": true,
+      "new_fit_seconds": 0.06846061000032932,
+      "reference_fit_seconds": 1.9646675059993868
+    },
+    {
+      "view": "selected",
+      "kind": "chars",
+      "exact_reference_signature_transform_audit_CSR_and_Grams": true,
+      "new_fit_seconds": 0.1039024289984809,
+      "reference_fit_seconds": 5.447787230999893
+    },
+    {
+      "view": "matched",
+      "kind": "words",
+      "exact_reference_signature_transform_audit_CSR_and_Grams": true,
+      "new_fit_seconds": 0.0800823780009523,
+      "reference_fit_seconds": 2.007625914999153
+    },
+    {
+      "view": "matched",
+      "kind": "chars",
+      "exact_reference_signature_transform_audit_CSR_and_Grams": true,
+      "new_fit_seconds": 0.10707076399921789,
+      "reference_fit_seconds": 4.285412855000686
+    }
+  ],
+  "earlier_naive_sorted_counts_not_compatible": true
+}

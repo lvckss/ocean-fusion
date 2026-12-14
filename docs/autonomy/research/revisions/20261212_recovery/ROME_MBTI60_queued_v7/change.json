@@ -1,0 +1,19 @@
+{
+  "created": 1797105516.672571,
+  "previous_plan_sha256": "0a2938ca34ae603c7f64042d215b461b857df2ffcdd7fb7cbf05ae21693c5c10",
+  "new_plan": "docs/autonomy/research/TEACHER_ROME_MBTI60_TRAIN_V7.md",
+  "new_plan_sha256": "f6a6eb47739fd51427f974ecb8009d1e03dfb822b7844f70a62e5e05c22c55c0",
+  "predecessor_worker": {
+    "pid": 1493757,
+    "identity": [
+      "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+      "2803536"
+    ]
+  },
+  "original_inventory_implementation_unchanged_sha256": "a8fa96b6ba4a58011b5fb26ff3b6362a40583d9e3fdaf0270cf755208bcd264b",
+  "existing_supervisor_unchanged": true,
+  "existing_wait_helper_sha256": "5c1aefa835141ccc9571757ac9c54c82907c6d2045767a7414bacf9b6a04baf0",
+  "no_dependence_on_predecessor_success": true,
+  "test_labels_used": false,
+  "paid_spending": 0
+}

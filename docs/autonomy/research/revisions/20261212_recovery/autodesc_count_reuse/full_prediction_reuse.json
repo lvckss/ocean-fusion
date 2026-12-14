@@ -1,0 +1,22 @@
+{
+  "updated": 1797083095.971909,
+  "checks": [
+    {
+      "experiment": "base",
+      "all_five_outer_predictions_bit_exact": true,
+      "all_five_fit_receipts_bit_exact": true,
+      "predictions_sha256": "d5610225b81ce088aa7fc833608d99c65562d38fdbb438bab30a6a37ce0a5da2",
+      "fit_receipts_sha256": "28234f2076804400fad1ad212fc78b47e7c5fb3c28424f976c29a643b1597ee9"
+    },
+    {
+      "experiment": "tfidf-autodesc",
+      "all_five_outer_predictions_bit_exact": true,
+      "all_five_fit_receipts_bit_exact": true,
+      "predictions_sha256": "084d6a31c7413d75c90b6d477673534c3b7d9708cf1016042788ae5b5b5622da",
+      "fit_receipts_sha256": "92ae418a47937cf720cc93823003c8221d4b087f1691017fbf2435f9c49cddff"
+    }
+  ],
+  "new_count_run_native_accepted": false,
+  "old_all_partial_caches_preserved": true,
+  "not_independent_retraining_or_replication": true
+}

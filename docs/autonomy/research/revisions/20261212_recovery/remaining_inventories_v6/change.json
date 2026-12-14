@@ -1,0 +1,48 @@
+{
+  "created": 1797086009.585863,
+  "purpose": "Required remaining two inventory generation methods, reusing original jointly packed contexts and original teacher numerical backend. No new supervisor infrastructure or neural ROME implementation.",
+  "source_sha256": "a8fa96b6ba4a58011b5fb26ff3b6362a40583d9e3fdaf0270cf755208bcd264b",
+  "tests_source_sha256": "6f5ad569ce17f9a18d8b7433061578f1fa95661dab5606f13eea01a34474553e",
+  "observed_unit_test_run": {
+    "actual_tests": 4,
+    "failures": 0,
+    "result": "OK",
+    "elapsed_seconds": 0.1,
+    "command": ".venv/bin/python -m unittest discover -s experiments/research/inference/tests -p test_inventory_inference.py -v"
+  },
+  "actual_original32_pilot_context_schema_sha256": "e0e034ffea6f31f99f087e5e1c49190921f5e486a9b9e098b07e18ccf7d3914d",
+  "new_LLM_generations": 0,
+  "BFI2_recomputed": false,
+  "plans": [
+    {
+      "plan": "docs/autonomy/research/TEACHER_IPIP50_TRAIN_V6.md",
+      "sha256": "3f86ea5195ae79f89969c1dfc758bcac18312dbe4e3ef12404a1a07d594933a3",
+      "not_launched": true
+    },
+    {
+      "plan": "docs/autonomy/research/TEACHER_IPIP50_TEST_V6.md",
+      "sha256": "e50226781220627d00541a6437539d7a12ca8d53293f37d53e6903a6efc4479f",
+      "not_launched": true
+    },
+    {
+      "plan": "docs/autonomy/research/TEACHER_ROME_MBTI60_TRAIN_V6.md",
+      "sha256": "0a2938ca34ae603c7f64042d215b461b857df2ffcdd7fb7cbf05ae21693c5c10",
+      "not_launched": true
+    },
+    {
+      "plan": "docs/autonomy/research/TEACHER_ROME_MBTI60_TEST_V6.md",
+      "sha256": "b50467a143aab9642167839ac1079d6f51c4f1e9e327652d49e4cd1cf148822e",
+      "not_launched": true
+    }
+  ],
+  "must_wait_for_original_BFI2_context_scope_native_acceptance": true,
+  "one_GPU_job_at_a_time": true,
+  "prelaunch_diagnostic_correction": {
+    "incorrect_dictionary_length_was2_not_token_count": true,
+    "corrected_to_actual_input_ids_tensor_shape": true,
+    "production_generator_already_uses_tensor_shape": true,
+    "no_generation_or_training_occurred_with_bad_diagnostic": true,
+    "original_preserved_sha256": "e567d445187880f69756d9b492192ad8cab2001f94527da7990cfefa3a25ed63",
+    "before_change_sha256": "5f074b9980f3c24a3448715d883ba773d2ac26159d9b44455ddf2b22c2583757"
+  }
+}

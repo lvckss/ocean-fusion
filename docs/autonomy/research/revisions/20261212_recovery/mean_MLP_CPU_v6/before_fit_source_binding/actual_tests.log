@@ -1,0 +1,8 @@
+test_missing_native_fit_is_rejected_by_verifier_without_training (experiments.research.diagnostics.test_mean_mlp_cpu.MeanMLPCPUTests.test_missing_native_fit_is_rejected_by_verifier_without_training) ... ok
+test_prediction_overlap_is_rejected_before_native_fit (experiments.research.diagnostics.test_mean_mlp_cpu.MeanMLPCPUTests.test_prediction_overlap_is_rejected_before_native_fit) ... ok
+test_real_native_CPU_fit_cache_replay_mask_epochs_and_scope (experiments.research.diagnostics.test_mean_mlp_cpu.MeanMLPCPUTests.test_real_native_CPU_fit_cache_replay_mask_epochs_and_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 3.418s
+
+OK

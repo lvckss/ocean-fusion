@@ -1,0 +1,3 @@
+{"time": 1797107216.2840037, "event": "spawned", "job": "attempts/teacher-inventory-01", "pid": 2001700}
+{"time": 1797110022.1926658, "event": "experiment_finished", "task": "teacher-inventory", "attempt": 1, "result": {"started": 1797107216.3227065, "steps": [], "returncode": 1, "error": "InterruptedError('Worker interrupted by signal 15')", "ended": 1797110022.0872054}}
+{"time": 1797110022.2165847, "event": "spawned", "job": "attempts/teacher-inventory-01/review-01", "pid": 2184914}

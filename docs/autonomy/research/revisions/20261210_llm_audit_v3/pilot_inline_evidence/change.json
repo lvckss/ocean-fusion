@@ -1,0 +1,13 @@
+{
+  "time": 1796875550.1476495,
+  "files": {
+    "experiments/research/diagnostics/questionnaire_certificate.py": "710ee4a7184e081ae32e7ee1f1668076021a80e29a401edb328fcb62cb207bcc"
+  },
+  "reason": "The existing native reviewer sees only inline JSON, not files: inline all96 output checks, pinned asset hashes and585 nontext fragment hashes/offsets. Retain both prior vetoes and zero regenerations.",
+  "after": {
+    "experiments/research/diagnostics/questionnaire_certificate.py": "3d049aea2ee8f468cf2a8f2be9a3ca2adb1e410df1afbb3b86b4ab5e1485fff1"
+  },
+  "scientific_protocol_changed": false,
+  "generations_regenerated": 0,
+  "budgets_changed": false
+}

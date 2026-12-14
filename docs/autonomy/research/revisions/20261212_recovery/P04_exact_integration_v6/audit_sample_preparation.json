@@ -1,0 +1,13 @@
+{
+  "created": 1797086855.2337723,
+  "samples": 150,
+  "sample_csv": "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/autodescription_audit_v6/samples.csv",
+  "sha256": "bc088093238cfa1c2369acb68ae6ea614538eebe93a66d5bd162326594a0b54a",
+  "source_posts_sha256": "cf5b668e714e52ff22b92d9b4d46f5b1d39d6216aa8afc5b4e2a551688231c58",
+  "sampler_source_sha256": "e3b0f044ac5a09e215fd06468de01947606266a55de48349041f3e54d65104e5",
+  "original_deterministic_sampler_and_proposals": true,
+  "label_free_training_text_only": true,
+  "new_LLM_calls": 0,
+  "actual_LLM_votes_still_required": 300,
+  "not_phase_or_quality_acceptance": true
+}

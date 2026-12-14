@@ -1,0 +1,235 @@
+{
+  "created": 1797094603.8185952,
+  "scope": "one_original_outer0_meta0_context_only_not_all77_predictive_results",
+  "actual_cached_configurations_checked": 44,
+  "new_fits": 0,
+  "actual_original_training_authors": 686,
+  "actual_original_predict_authors": 344,
+  "point_implementation_sha256": "7b396b633d64e0f3e0dc01e01892fde0256d1241bcfe171facc6e3bc23b0500c",
+  "all_cached_values_equal_original_selected_procedure_calibration": true,
+  "other_inventory_feature_matrices_created": false,
+  "teacher_generation_labels_used": false,
+  "test_labels_read": false,
+  "checks": [
+    {
+      "candidate": "bfi2-60-raw-ridge-0.001",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "9fa194cf20693876ebd781b9335b7c726a4e240806e43a684abda9e556a058f4"
+    },
+    {
+      "candidate": "bfi2-60-raw-ridge-0.01",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "0bc3fce5b5f42395c412896a107b0846542bfaad723b4d542e05985a6460c522"
+    },
+    {
+      "candidate": "bfi2-60-raw-ridge-0.1",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "ddd1130367a4485dff326e36ff33bfbbf41d6ba2a063f179ee9bb485a65469e7"
+    },
+    {
+      "candidate": "bfi2-60-raw-ridge-1",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "9ba8f3b848f9adce6998a21f1372cac9c3c3badf1121fad52893398df139581f"
+    },
+    {
+      "candidate": "bfi2-60-raw-ridge-10",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "487d21f9cccbee4693be3f85cb6fa705cfa0a496007f3085cc5631be51dd1185"
+    },
+    {
+      "candidate": "bfi2-60-raw-ridge-100",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "af3f34ca2dd8637249f5385302546c681b2f0373caf34ea44bd7b1e1917735d6"
+    },
+    {
+      "candidate": "bfi2-60-raw-ridge-1000",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "6e7702909b8cf4fdd5747a2343575d6731465d996003bc28330c28fa106eab86"
+    },
+    {
+      "candidate": "bfi2-60-raw-catboost-0",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "2f5d1488550fc33e1a1e157f9d320655f6068f1b798d87bc3a493f1f2fc8a2b6"
+    },
+    {
+      "candidate": "bfi2-60-raw-catboost-1",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "eb558b597863e34bcbf6619f0cb537877e032052ba7c0b55a68efaf83feeff9c"
+    },
+    {
+      "candidate": "bfi2-60-raw-catboost-2",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "95a292e55380129694425838cb1f707bc35e7af969d89cd69793e5226ac83b18"
+    },
+    {
+      "candidate": "bfi2-60-raw-catboost-3",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "4670e0e94fd812f466e4d2ea47f6e4b1b58c42974300de68d2210be4b5fc4dba"
+    },
+    {
+      "candidate": "bfi2-60-raw+U-ridge-0.001",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "3c39f3e887e4542d9e43761cc0b9d9668a007f0c558e252e3a3d99cbe6768557"
+    },
+    {
+      "candidate": "bfi2-60-raw+U-ridge-0.01",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "b726266c1f6b20a7ea8df69a291a812c5dc66fadb67aa583eb3aafe1fa21b301"
+    },
+    {
+      "candidate": "bfi2-60-raw+U-ridge-0.1",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "6706a84c7ed1788a4694d0bee26fd19b03ab8a18f2335ec998fcd88aa94aff82"
+    },
+    {
+      "candidate": "bfi2-60-raw+U-ridge-1",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "241ba64841a3bb5a06750286f5d8ae20016da4eeb90a7188891af2dd4a1e81ee"
+    },
+    {
+      "candidate": "bfi2-60-raw+U-ridge-10",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "ff3e8e8ee42976a502c609b7e4dc6e7a6385e2137fb910a72644cb64a52d3aa0"
+    },
+    {
+      "candidate": "bfi2-60-raw+U-ridge-100",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "0722fbb0e6d722d6eca3edb0b7a8b02afb6d8b318c8833baae19a681b6bb7629"
+    },
+    {
+      "candidate": "bfi2-60-raw+U-ridge-1000",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "30652338413478750ee5884d4f056ad2d9d5f6799e9ae6be2763c614824848ad"
+    },
+    {
+      "candidate": "bfi2-60-raw+U-catboost-0",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "5a19b89e9fc8ae7601ed7106cce488eaad4901d120f53341fc069b07ad3d3ebd"
+    },
+    {
+      "candidate": "bfi2-60-raw+U-catboost-1",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "1e407afc2f5dea2b4810e40706a5af96a33457c887c1618068ab731f909e541b"
+    },
+    {
+      "candidate": "bfi2-60-raw+U-catboost-2",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "2e784d95379920ccc8e5243541a8d8fc1668768b921484e774c781ab699366ed"
+    },
+    {
+      "candidate": "bfi2-60-raw+U-catboost-3",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "fc07dd795adee00fbae2c8104d486e8f176ba81e778af5773bfd6ffa4bb4840d"
+    },
+    {
+      "candidate": "bfi2-60-aggregate-ridge-0.001",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "dce7c64059c9f7b9d98b5e87380f1bd54d04a508037ff18db80ffe7bf3f3dd3a"
+    },
+    {
+      "candidate": "bfi2-60-aggregate-ridge-0.01",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "ee221dda31c39d589022e3b0a579ae21cb2bb93eb4a4493107c76f4d546fb8fa"
+    },
+    {
+      "candidate": "bfi2-60-aggregate-ridge-0.1",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "9ce12c07dc9e42e060ee94f6de810fb8118aa19f6b77f6e069b5c9c3882dcd03"
+    },
+    {
+      "candidate": "bfi2-60-aggregate-ridge-1",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "be627154d91127a4b954d2de8f6514850a2d8f97eeae99b384bc8ca023d4a90c"
+    },
+    {
+      "candidate": "bfi2-60-aggregate-ridge-10",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "0dc7235fa0032dc2437c964174eefe6fe376e03ca6773fa3b9a6984e0e749cac"
+    },
+    {
+      "candidate": "bfi2-60-aggregate-ridge-100",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "9f43f944b46d35766adc0ad24143cad7477af010773a210b996e869e43b47c33"
+    },
+    {
+      "candidate": "bfi2-60-aggregate-ridge-1000",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "fd5b2447ebfa1ab3989793e2d1d61d0a1995adc26e53675c082585ad74564ba8"
+    },
+    {
+      "candidate": "bfi2-60-aggregate-catboost-0",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "4180ac8fae3d39272c6359fd6fed36679833ace9121d6008aa16b8debcacb9ea"
+    },
+    {
+      "candidate": "bfi2-60-aggregate-catboost-1",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "542ab3b0bd2b32caf4000895a24cbf40596747ca07a0a573225dc976cad47c4c"
+    },
+    {
+      "candidate": "bfi2-60-aggregate-catboost-2",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "46dd8897bde647d196d195e7deb2938e6bb9cef44f70005d4defc60c553029de"
+    },
+    {
+      "candidate": "bfi2-60-aggregate-catboost-3",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "ca5a0549104ac5e5859012b532bcdaf1ffe6bda8fd8ad208b5f44dca43f0fc9d"
+    },
+    {
+      "candidate": "bfi2-60-aggregate+U-ridge-0.001",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "a7b0b6a59271eb08d23dc165b76fdd7accac099f781d2a3f58aea1fd6b8202d5"
+    },
+    {
+      "candidate": "bfi2-60-aggregate+U-ridge-0.01",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "5c2d2d979afd68919e36af30a5cafbac7add72f7656f45345c37fb361d446175"
+    },
+    {
+      "candidate": "bfi2-60-aggregate+U-ridge-0.1",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "c0e4eb0ad5fb1cd5e246cb83857fd3db2acbc1287b12a61403bde56551b4164f"
+    },
+    {
+      "candidate": "bfi2-60-aggregate+U-ridge-1",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "9feb07b79365c671706c624fd077292c74d36b38cffef1cbe20c382ec3a961af"
+    },
+    {
+      "candidate": "bfi2-60-aggregate+U-ridge-10",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "878b3dc6b736cdff90daa73f0c6360e76806d0482ff215a3d8d9104455555bb7"
+    },
+    {
+      "candidate": "bfi2-60-aggregate+U-ridge-100",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "f6be72d3ddf8389d687beea57193349d1dd2325a0033ca6a09b1c896c3680fcb"
+    },
+    {
+      "candidate": "bfi2-60-aggregate+U-ridge-1000",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "cae55f7df65bf4b7ad6137cb66f7d01716fdc736c524ce194ff607c44a3afa41"
+    },
+    {
+      "candidate": "bfi2-60-aggregate+U-catboost-0",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "d578f4556f57097c0dbdd72affb457bc2c91a4d487dced6a0b9665ac37c90a08"
+    },
+    {
+      "candidate": "bfi2-60-aggregate+U-catboost-1",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "cd5a669ae422f62e698404e3ed2589dea5d00042bc1988ab23fafff067ecab15"
+    },
+    {
+      "candidate": "bfi2-60-aggregate+U-catboost-2",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "154e151106f52cc194554788257ee314a1af32d62969c47d77e756fce9fd9cd4"
+    },
+    {
+      "candidate": "bfi2-60-aggregate+U-catboost-3",
+      "exact_old_calibration_reproduced": true,
+      "predictions_sha256": "b0f6043e094528e8f7d1322d143d98de4671714d96400e8ac2ab20bc005ef998"
+    }
+  ]
+}

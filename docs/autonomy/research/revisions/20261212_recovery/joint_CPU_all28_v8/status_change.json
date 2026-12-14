@@ -1,0 +1,23 @@
+{
+  "created": 1797108145.3822863,
+  "before_sha256": {
+    "experiments/results/research_bigfive_v1/execution_status.json": "3b9c800147a77a36d9f4f578d90a8d36cbf00a851edf6396610d1811d8695463",
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "9b496200af23270377138a531723bb3bad6ba19ed8fa9339735e248af1fc7e44",
+    "docs/autonomy/research/EXECUTION_STATUS.md": "0582766dbd12aa79409a0d3ca6396a4a5a0ce85a30ce508c56a57b0a9e23b27b"
+  },
+  "after_sha256": {
+    "experiments/results/research_bigfive_v1/execution_status.json": "8abb26738e87c6257cf798f9af8d976ccf9c3eb242511b5f7a38f04cb304c954",
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "df83b22464b24ce6512850937ec9b645a356c3013971eb404b69719753915f7b",
+    "docs/autonomy/research/EXECUTION_STATUS.md": "cfb11d0d139595f19ceb3c74fb3a9097253f20086139f8931cf2fdedc98f5d5f"
+  },
+  "actual_live_command": {
+    "pid": 2056769,
+    "identity": [
+      "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+      "3648215"
+    ],
+    "started": 1797108083.9778864,
+    "step": 0
+  },
+  "original_supervisor_or_protocol_modified": false
+}

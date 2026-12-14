@@ -1,0 +1,122 @@
+{
+  "created": 1797110022.2743165,
+  "past_usage_before_sha256": "626a43dbc59340ca4a1b3c380e4b8a4b8554d46279818e3103e33f3affe2c990",
+  "original_created": 1796858587.6563814,
+  "original_limits": {
+    "cpu_job_hours_max": 160,
+    "cpu_threads_max": 4,
+    "cpu_core_hours_upper_bound": 640,
+    "gpu_hours_max": 60,
+    "active_wall_hours_max": 200,
+    "new_disk_gib_max": 60,
+    "elapsed_seconds_max": 2419200,
+    "rss_gib_max": 16,
+    "vram_gib_absolute_max": 10,
+    "vram_capacity_fraction_max": 0.85,
+    "gpu_processes_max": 1,
+    "codex_calls_max": 132,
+    "review_attempts": 2,
+    "codex_timeout_seconds": 600,
+    "api_spend_eur_max": 0,
+    "llm_input_tokens_max": 24000000,
+    "llm_output_tokens_max": 6000000,
+    "author_context_tokens_max": 16384,
+    "output_tokens_per_call_max": 1024,
+    "local_llm_tokens_advisory": true
+  },
+  "records": [
+    {
+      "run": "evidence_generation_v6",
+      "worker": {
+        "pid": 2004204,
+        "identity": [
+          "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+          "3564017"
+        ]
+      },
+      "command": {
+        "pid": 2004205,
+        "identity": [
+          "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+          "3564021"
+        ],
+        "started": 1797107242.036327,
+        "step": 0
+      },
+      "new_state": "running",
+      "worker_result": {
+        "started": 1797107242.0355859,
+        "steps": [],
+        "returncode": 1,
+        "error": "InterruptedError('Worker interrupted by signal 15')",
+        "ended": 1797110021.9756181
+      },
+      "source_preflight_absent": true,
+      "reason": "controlled stop of idle queue only; future waits charged globally, phase compute unchanged",
+      "old_plan_sha256": null
+    },
+    {
+      "run": "teacher_rome_mbti60_test_v7",
+      "worker": {
+        "pid": 2001700,
+        "identity": [
+          "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+          "3561445"
+        ]
+      },
+      "command": {
+        "pid": 2001701,
+        "identity": [
+          "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+          "3561449"
+        ],
+        "started": 1797107216.323504,
+        "step": 0
+      },
+      "new_state": "running",
+      "worker_result": {
+        "started": 1797107216.3227065,
+        "steps": [],
+        "returncode": 1,
+        "error": "InterruptedError('Worker interrupted by signal 15')",
+        "ended": 1797110022.0872054
+      },
+      "source_preflight_absent": true,
+      "reason": "controlled stop of idle queue only; future waits charged globally, phase compute unchanged",
+      "old_plan_sha256": null
+    },
+    {
+      "run": "teacher_ipip50_test_v7",
+      "worker": {
+        "pid": 1999518,
+        "identity": [
+          "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+          "3558321"
+        ]
+      },
+      "command": {
+        "pid": 1999519,
+        "identity": [
+          "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+          "3558325"
+        ],
+        "started": 1797107185.0781686,
+        "step": 0
+      },
+      "new_state": "stopped",
+      "worker_result": {
+        "started": 1797107185.0770273,
+        "steps": [],
+        "returncode": 1,
+        "error": "InterruptedError('Worker interrupted by signal 15')",
+        "ended": 1797110022.2441726
+      },
+      "source_preflight_absent": true,
+      "reason": "controlled stop of idle queue only; future waits charged globally, phase compute unchanged",
+      "old_plan_sha256": null
+    }
+  ],
+  "current_IPIP_and_MBTI_train_workers_untouched": true,
+  "no_model_or_response_or_embedding_deleted": true,
+  "original_supervisor_unchanged": true
+}

@@ -1,0 +1,30 @@
+{
+  "created": 1797095704.9746008,
+  "argv": [
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/.venv/bin/python",
+    "-u",
+    "-m",
+    "experiments.autonomy.run",
+    "run",
+    "--plan",
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/docs/autonomy/research/EVIDENCE_VOLUME_CPU_V6.md",
+    "--output",
+    "/home/lvcks/Documents/CUARTO/TECLIN/P5/experiments/results/research_bigfive_v1/evidence_volume_v6",
+    "--codex",
+    "codex"
+  ],
+  "controller_pid": 1151647,
+  "identity": [
+    "9e024d10-4eb5-440f-9cf9-808e43f06ef1",
+    "2410314"
+  ],
+  "plan_sha256": "e2446997bf5e7bc3b4e833eb1a7e87395e3bcbc51663a13d7d39442d2b16a6fb",
+  "job_sha256": "62db975be3e8a33d713d703f97ae830563356497ebcc913e964bf0cafe213225",
+  "actual_original_fixed_feature_shape": [
+    1611,
+    2
+  ],
+  "actual_original_author_and_post_counts_verified": true,
+  "old_frozen_contracts_unchanged": true,
+  "LLM_or_postencoder_calls": 0
+}

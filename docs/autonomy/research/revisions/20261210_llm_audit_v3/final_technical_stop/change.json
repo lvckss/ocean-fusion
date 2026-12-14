@@ -1,0 +1,22 @@
+{
+  "time": 1796875727.2471135,
+  "scope": "runtime_status_and_completion_audit_only_no_protocol_change",
+  "before": {
+    "docs/autonomy/research/EXECUTION_STATUS.md": "b90fb6cd8672a41035d0c0432772c9fec52578e1559239a637b4e97b95d692c0",
+    "experiments/results/research_bigfive_v1/execution_status.json": "9db62372ca5d7886b564c585975d81b8784f0384b66d05e695c052eca2f512ed",
+    "docs/audits/research_execution_autonomous_v3_20261210.json": "9db62372ca5d7886b564c585975d81b8784f0384b66d05e695c052eca2f512ed",
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "095a66f764f8daa32338382af46436378744074b48d49e1713d8095be5600e1f"
+  },
+  "after": {
+    "docs/autonomy/research/EXECUTION_STATUS.md": "d30030800db643889b94595ad48ad1eae7a89e02dd4b1a90d7e54a89697d2db0",
+    "experiments/results/research_bigfive_v1/execution_status.json": "dff40ce58b470984cdd484fa9d9ca150ca23dd780f652d13b538a54847929b84",
+    "docs/audits/research_execution_autonomous_v3_20261210.json": "dff40ce58b470984cdd484fa9d9ca150ca23dd780f652d13b538a54847929b84",
+    "experiments/results/research_bigfive_v1/agent_continuation.json": "53763a0cf05a6cddae9da88ac56144ecdfcd8f100cffe67cffaa9ea95cbd1a91"
+  },
+  "pilot_certificate_sha256": "1195d786c48aab9cc578be7a4d461145bcb293460b78a939b3c05fe9fc8c8d2a",
+  "completion_audit_sha256": "5a3e46832a50ada065518b88f74377a0d9fbf6f7beccfcafc52641068780858d",
+  "scientific_plan_specification_sha256": "fe2f15f477382d98a6e0d49877d512053e9029234c20941a0cfc5564ddcf4629",
+  "budget_limits_unchanged": true,
+  "goal_complete": false,
+  "no_numerical_restart_authorized": true
+}

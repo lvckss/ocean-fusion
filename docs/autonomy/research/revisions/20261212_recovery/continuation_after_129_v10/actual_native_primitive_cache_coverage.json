@@ -1,0 +1,25 @@
+{
+  "created": 1797109923.6716132,
+  "coverage": {
+    "style/fits": {
+      "target_files_at_snapshot": 25605,
+      "distinct_missing_existing_private_files": 0,
+      "missing": {}
+    },
+    "lexical_cv": {
+      "target_files_at_snapshot": 1683,
+      "distinct_missing_existing_private_files": 0,
+      "missing": {}
+    },
+    "lexical_grams": {
+      "target_files_at_snapshot": 2,
+      "distinct_missing_existing_private_files": 0,
+      "missing": {}
+    }
+  },
+  "new_links_or_fits": 0,
+  "scientific_sources_modified": false,
+  "scope": "filename coverage of existing complete native primitive caches; no numerical equivalence or speedup claim",
+  "native_source_sha256": "ea5fe7c9894179af24d5fe099a0840f413a764d27e6b8e78c34333055f8bcdb5",
+  "lexical_source_sha256": "a16bb6ecc56a11cc9b740e3608168db1323673f11827b29f41bb9baabfe779df"
+}

@@ -1,0 +1,15 @@
+{
+  "updated": 1797082060.4857516,
+  "action": "Prepare exact first-occurrence count reuse for existing7 text procedures; no transition or newfits until complete fullfold proof passes",
+  "old_plan_sha256": "2779a3f5303a7b7b1b8a2f7090b19f0494a11f3bc437ca02c91bb1dba3886e49",
+  "new_plan_sha256": "fa36c1ac26ba663dbb9293ad089e30f55e117543851c9c2256817174e860a138",
+  "source_sha256": "933eeee244ef4bdacfa25cda59fe869fcd678b97ba6ed79c9bf9d957e5e09ef5",
+  "count_helper_sha256": "b34ce17b08bf70d2567b7d18a050cd6c67618c4508c85907cea4b76e6ff29818",
+  "tests_source_sha256": "348d77e5fb74576134e9013f55aa0bf28417d4c27699d7e37c23caed253fdcc2",
+  "tests_passed": 4,
+  "full_preparation_session_handle": 80769,
+  "naive_sorted_Gram_incompatibility_preserved": true,
+  "old_live_run_not_stopped": true,
+  "scientific_method_or_budget_limits_changed": false,
+  "supervisor_changed": false
+}

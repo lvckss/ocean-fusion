@@ -1,0 +1,11 @@
+{
+  "time": 1796932276.944955,
+  "plan": "docs/autonomy/research/INDEPENDENT_MBTI_V5.md",
+  "sha256": "52e33c5af39b79e4c115889ce2a883fb13dd6c625631e97d37264f0f2e837b43",
+  "job_sha256": "9c3513e8b971746f5808c588cb42cb2c5a825acc91459f13908c3a1c76c13e32",
+  "reason": "Prioritize planned scientific CPU contrasts while local BFI2 generation proceeds. No metric-driven feature selection or change to frozen core.",
+  "new_supervisor": false,
+  "original_sources_modified": false,
+  "semantic_validity_claimed": false,
+  "human_dependencies": []
+}

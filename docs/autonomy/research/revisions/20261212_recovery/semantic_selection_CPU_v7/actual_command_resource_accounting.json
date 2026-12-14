@@ -1,0 +1,13 @@
+{
+  "created": 1797100621.2903717,
+  "native_receipt_sha256": "f9ec3e0321143054e8bd578b70494db6d391cee894910fd0b1efc1c7a3877242",
+  "actual_training_and_verification_command_seconds": 41.91501998901367,
+  "original_measured_sections_seconds": 12.986534327999887,
+  "actual_startup_source_hashing_and_setup_seconds_added": 28.928485661013784,
+  "reason": "All measured command lifetime is local CPU job time, including setup and exhaustive compatibility hashing outside the original measured sections. Add once without changing accepted numerical proof or old usage snapshots.",
+  "original_created_preserved": true,
+  "original_limits_preserved": true,
+  "new_primitive_fits": 0,
+  "gpu_seconds": 0,
+  "costs_of_other_phases_not_attributed": true
+}
